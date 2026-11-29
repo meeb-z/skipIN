@@ -1,14 +1,14 @@
 # Hand Analysis: `pin_check` Instruction-Skip Experiment
 
-**Build:** GCC, ARM Cortex-M4  
-**Success condition:** Granted means `r0 != 0` at function return.  
-**Method:** Manual instruction-by-instruction tracing.
+**Build:** GCC, ARM Cortex-M4
+**Success condition:** Granted means `r0 != 0` at function return.
+**Method:** Manual instruction-by-instruction tracing on paper.
 
 ---
 
 ## Part 1: -O2 Analysis
 
-### Instruction Listing
+### Instruction listing
 
 | Address | Instruction |
 |---|---|
@@ -19,9 +19,7 @@
 
 ### Input 1: entered = 1234, stored = 4321
 
-Initial state:
-- r0 = 1234
-- r1 = 4321
+Initial state: r0 = 1234, r1 = 4321
 
 **Normal execution**
 
@@ -40,7 +38,7 @@ Initial state:
 |---|---|---|
 | Start | 1234 | Initial value |
 | SUBS | 1234 | Skipped |
-| CLZ | 21 | 32 - 11 |
+| CLZ | 21 | 32 - 11 (1234 needs 11 bits) |
 | LSRS | 0 | 21 >> 5 = 0 |
 
 **Result: Denied**
@@ -69,22 +67,28 @@ Initial state:
 
 ### Input 2: entered = 4321, stored = 1234
 
-Normal execution:
-- SUBS: 4321 - 1234 = 3087
-- CLZ: 32 - 12 = 20
-- LSRS: 20 >> 5 = 0
+Initial state: r0 = 4321, r1 = 1234
+
+**Normal execution**
+
+| After | r0 | Reason |
+|---|---|---|
+| Start | 4321 | Initial value |
+| SUBS | 3087 | 4321 - 1234 |
+| CLZ | 20 | 32 - 12 (3087 needs 12 bits) |
+| LSRS | 0 | 20 >> 5 = 0 |
 
 **Result: Denied**
 
 **Skip analysis**
 
-| Skipped instruction | Final r0 | Result |
-|---|---:|---|
-| SUBS | 0 | Denied |
-| CLZ | 96 | Granted |
-| LSRS | 20 | Granted |
+| Skipped instruction | Working | Final r0 | Result |
+|---|---|---:|---|
+| SUBS | r0 stays 4321, CLZ = 32 - 13 = 19, 19 >> 5 = 0 | 0 | Denied |
+| CLZ | SUBS gives 3087, CLZ skipped, 3087 >> 5 | 96 | Granted |
+| LSRS | SUBS gives 3087, CLZ gives 20, LSRS skipped | 20 | Granted |
 
-### -O2 Summary
+### -O2 summary
 
 | Skipped instruction | Input 1 | Input 2 |
 |---|---|---|
@@ -96,7 +100,7 @@ Normal execution:
 
 ## Part 2: -O0 Analysis
 
-### Instruction Listing
+### Instruction listing
 
 Generated using:
 
@@ -125,17 +129,21 @@ arm-none-eabi-objdump -d build/pin_check_gcc_cortex-m4_O0.o
   20:   4770       bx      lr
 ```
 
-### Important Register and Flag Rules
+### Register and flag rules
 
-- `CMP r2, r3` sets Z = 1 when the values are equal.
-- `CMP r2, r3` sets Z = 0 when the values are different.
+- `CMP r2, r3` sets Z = 1 when the values are equal, and Z = 0 when they are different.
 - `BNE` branches when Z = 0.
-- If CMP is skipped, the previous Z flag remains unchanged.
-- `MOVS r3, #0` sets r3 to zero.
-- `MOVS r3, #1` sets r3 to one.
+- If CMP is skipped, the previous Z flag stays unchanged.
+- `MOVS` also sets the flags from its result: Z = 1 if the result is 0, otherwise Z = 0.
+- `MOV r0, r3` does not change the flags.
+- `MOVS r3, #0` sets r3 to zero. `MOVS r3, #1` sets r3 to one.
 - `MOV r0, r3` transfers the result into the return register.
 
-### Normal Execution: Input 1
+### Instructions not traced
+
+`push`, `sub sp`, `add r7`, the two `str` instructions, and the final `adds`, `mov sp`, `pop` do not change r0-r3 or Z in the normal run, so they are left out of the tables. Skipping them is not analysed here.
+
+### Normal execution: Input 1
 
 Entered = 1234, stored = 4321.
 
@@ -146,14 +154,14 @@ Entered = 1234, stored = 4321.
 | LDR r3 | 1234 | 4321 | 1234 | 4321 | Unknown | 0xE |
 | CMP | 1234 | 4321 | 1234 | 4321 | 0 | 0x10 |
 | BNE | 1234 | 4321 | 1234 | 4321 | 0 | 0x16 |
-| MOVS r3,#0 | 1234 | 4321 | 1234 | 0 | 0 | 0x18 |
-| MOV r0,r3 | 0 | 4321 | 1234 | 0 | 0 | 0x1A |
+| MOVS r3,#0 | 1234 | 4321 | 1234 | 0 | 1 | 0x18 |
+| MOV r0,r3 | 0 | 4321 | 1234 | 0 | 1 | 0x1A |
 
 **Result: Denied (r0 = 0)**
 
 ### Skip BNE (0x10)
 
-Skipping BNE prevents the branch to the failure block. Execution continues to the success block.
+Skipping BNE prevents the branch to the failure block, so execution continues into the success block.
 
 | After | r0 | r1 | r2 | r3 | Z | Next |
 |---|---:|---:|---:|---:|---:|---|
@@ -162,15 +170,15 @@ Skipping BNE prevents the branch to the failure block. Execution continues to th
 | LDR r3 | 1234 | 4321 | 1234 | 4321 | Unknown | 0xE |
 | CMP | 1234 | 4321 | 1234 | 4321 | 0 | 0x10 |
 | BNE | 1234 | 4321 | 1234 | 4321 | 0 | 0x12 (skipped) |
-| MOVS r3,#1 | 1234 | 4321 | 1234 | 1 | 1 | 0x14 |
-| B.n | 1234 | 4321 | 1234 | 1 | 1 | 0x18 |
-| MOV r0,r3 | 1 | 4321 | 1234 | 1 | 1 | 0x1A |
+| MOVS r3,#1 | 1234 | 4321 | 1234 | 1 | 0 | 0x14 |
+| B.n | 1234 | 4321 | 1234 | 1 | 0 | 0x18 |
+| MOV r0,r3 | 1 | 4321 | 1234 | 1 | 0 | 0x1A |
 
 **Result: Granted (r0 = 1)**
 
 ### Skip CMP (0xE)
 
-CMP is skipped, so the initial Z flag is preserved.
+CMP is skipped, so the initial Z flag is kept.
 
 **Case 1: Initial Z = 0**
 
@@ -181,8 +189,8 @@ CMP is skipped, so the initial Z flag is preserved.
 | LDR r3 | 1234 | 4321 | 1234 | 4321 | 0 | 0xE |
 | CMP | 1234 | 4321 | 1234 | 4321 | 0 | 0x10 (skipped) |
 | BNE | 1234 | 4321 | 1234 | 4321 | 0 | 0x16 |
-| MOVS r3,#0 | 1234 | 4321 | 1234 | 0 | 0 | 0x18 |
-| MOV r0,r3 | 0 | 4321 | 1234 | 0 | 0 | 0x1A |
+| MOVS r3,#0 | 1234 | 4321 | 1234 | 0 | 1 | 0x18 |
+| MOV r0,r3 | 0 | 4321 | 1234 | 0 | 1 | 0x1A |
 
 **Result: Denied (r0 = 0)**
 
@@ -195,15 +203,15 @@ CMP is skipped, so the initial Z flag is preserved.
 | LDR r3 | 1234 | 4321 | 1234 | 4321 | 1 | 0xE |
 | CMP | 1234 | 4321 | 1234 | 4321 | 1 | 0x10 (skipped) |
 | BNE | 1234 | 4321 | 1234 | 4321 | 1 | 0x12 |
-| MOVS r3,#1 | 1234 | 4321 | 1234 | 1 | 1 | 0x14 |
-| B.n | 1234 | 4321 | 1234 | 1 | 1 | 0x18 |
-| MOV r0,r3 | 1 | 4321 | 1234 | 1 | 1 | 0x1A |
+| MOVS r3,#1 | 1234 | 4321 | 1234 | 1 | 0 | 0x14 |
+| B.n | 1234 | 4321 | 1234 | 1 | 0 | 0x18 |
+| MOV r0,r3 | 1 | 4321 | 1234 | 1 | 0 | 0x1A |
 
 **Result: Granted (r0 = 1)**
 
 ### Skip MOVS r3,#0 (0x16)
 
-The instruction is skipped, so r3 retains its previous value of 4321.
+The instruction is skipped, so r3 keeps its earlier value of 4321.
 
 | After | r0 | r1 | r2 | r3 | Z | Next |
 |---|---:|---:|---:|---:|---:|---|
@@ -219,7 +227,7 @@ The instruction is skipped, so r3 retains its previous value of 4321.
 
 ### Skip MOV r0,r3 (0x18)
 
-The return-value transfer is skipped, so r0 retains its original value.
+The return-value transfer is skipped, so r0 keeps its original value.
 
 | After | r0 | r1 | r2 | r3 | Z | Next |
 |---|---:|---:|---:|---:|---:|---|
@@ -228,8 +236,8 @@ The return-value transfer is skipped, so r0 retains its original value.
 | LDR r3 | 1234 | 4321 | 1234 | 4321 | Unknown | 0xE |
 | CMP | 1234 | 4321 | 1234 | 4321 | 0 | 0x10 |
 | BNE | 1234 | 4321 | 1234 | 4321 | 0 | 0x16 |
-| MOVS r3,#0 | 1234 | 4321 | 1234 | 0 | 0 | 0x18 |
-| MOV r0,r3 | 1234 | 4321 | 1234 | 0 | 0 | 0x1A (skipped) |
+| MOVS r3,#0 | 1234 | 4321 | 1234 | 0 | 1 | 0x18 |
+| MOV r0,r3 | 1234 | 4321 | 1234 | 0 | 1 | 0x1A (skipped) |
 
 **Result: Granted (r0 = 1234)**
 
@@ -237,7 +245,7 @@ The return-value transfer is skipped, so r0 retains its original value.
 
 ## Part 3: -O0 Results for Both Inputs
 
-Input 1: entered = 1234, stored = 4321.  
+Input 1: entered = 1234, stored = 4321.
 Input 2: entered = 4321, stored = 1234.
 
 | Skipped instruction | Input 1 | Input 2 |
@@ -250,25 +258,40 @@ Input 2: entered = 4321, stored = 1234.
 
 ---
 
-## Part 4: Final Comparison
+## Part 4: Extra inputs (edge cases)
 
-### -O2 Results
+Two inputs were not enough to judge every skip, so I tested edge cases.
 
-| Skipped instruction | Input 1 | Input 2 |
+### -O2: skip SUBS, entered = 0, stored = 5
+
+| After | r0 | Reason |
 |---|---|---|
-| SUBS | Denied | Denied |
-| CLZ | Granted | Granted |
-| LSRS | Denied | Granted |
+| Start | 0 | Initial value |
+| SUBS | 0 | Skipped |
+| CLZ | 32 | CLZ of zero is 32 |
+| LSRS | 1 | 32 >> 5 = 1 |
 
-### -O0 Results
+**Result: Granted**
 
-| Skipped instruction | Input 1 | Input 2 |
-|---|---|---|
-| BNE | Granted | Granted |
-| CMP (Z = 0) | Denied | Denied |
-| CMP (Z = 1) | Granted | Granted |
-| MOVS r3,#0 | Granted | Granted |
-| MOV r0,r3 | Granted | Granted |
+### -O0: skip MOVS r3,#0, entered = 5, stored = 0
+
+| After | r0 | r3 | Reason |
+|---|---|---|---|
+| Start | 5 | - | Initial value |
+| LDR r2 | 5 | - | Load entered |
+| LDR r3 | 5 | 0 | Load stored |
+| CMP | 5 | 0 | Z = 0 |
+| BNE | 5 | 0 | Branch to 0x16 |
+| MOVS r3,#0 | 5 | 0 | Skipped; r3 remains 0 |
+| MOV r0,r3 | 0 | 0 | Copy r3 into r0 |
+
+**Result: Denied**
+
+### What I learned from the edge cases
+
+- At -O2, skipping SUBS grants access only when the entered value is 0, because CLZ of 0 is 32 and 32 >> 5 is 1.
+- At -O0, skipping MOVS r3,#0 grants access unless the stored PIN is 0, because r3 still holds the stored PIN and that value is returned.
+- An entered value of 0 is realistic, since 0 is often what an empty or default input looks like.
 
 ---
 
@@ -280,30 +303,32 @@ Skipping BNE, MOVS r3,#0, and MOV r0,r3 granted access for both inputs. Skipping
 
 **2. Which skips granted access at -O2?**
 
-Skipping CLZ granted access for both inputs, while skipping LSRS granted access only for the second input.
+Skipping CLZ granted access for both inputs, while skipping LSRS granted access only for the second input. Skipping SUBS granted access only for entered = 0.
 
 **3. Did any answer depend on the input or flags?**
 
-At -O0, skipping CMP depended on the initial Z flag. At -O2, skipping LSRS depended on the input values.
+At -O0, skipping CMP depended on the initial Z flag, and skipping MOVS r3,#0 depended on the stored PIN. At -O2, skipping LSRS and SUBS depended on the input values.
 
 **4. What is different between -O0 and -O2?**
 
--O0 uses additional registers, conditional branching, and separate instructions for the equality check. -O2 simplifies the check into subtraction, leading-zero counting, and shifting. Consequently, different instruction skips produce different security outcomes.
+-O0 uses additional registers, a conditional branch, and separate instructions for the equality check. -O2 has no branch at all: it turns the check into subtraction, leading-zero counting, and a shift. Consequently, different instruction skips produce different security outcomes.
 
-### Main Research Observation
+**5. Were two inputs enough?**
 
-Compiler optimization changes the structure of security checks at the assembly level. The same source-level security condition can have different instruction sequences and different instruction-skip outcomes depending on compiler optimization settings.
+No. Two inputs showed different skip outcomes, but the edge cases revealed that some skips depend on the actual input values. More test cases are needed for a reliable assessment, so the simulator will test a fixed set of wrong inputs. A skip will count as vulnerable if any wrong input from the set is granted, and the fraction of inputs granted will also be reported.
 
-This demonstrates the importance of analyzing compiled machine code rather than relying only on source-code inspection.
+### Main research observation
 
-### Experimental Limitation
+Compiler optimization changes the structure of security checks at the assembly level. The same source-level condition can have different instruction sequences and different instruction-skip outcomes depending on compiler optimization settings. This shows why compiled machine code must be analysed, not only the source code.
 
-These results are based on manual instruction-skip simulation. They demonstrate the logical consequences of skipping individual instructions but do not establish that physical fault injection on a Cortex-M4 will necessarily produce identical behavior. Hardware validation is required for that conclusion.
+### Limitation
+
+These results come from manual tracing. They show the logical consequence of skipping individual instructions, but they do not prove that physical fault injection on a Cortex-M4 would behave identically. Hardware validation is needed for that.
 
 ---
 
-**Compiler:** GCC  
-**Architecture:** ARM Cortex-M4  
-**Optimization levels:** -O0 and -O2  
-**Analysis type:** Manual instruction-level tracing  
+**Compiler:** GCC
+**Architecture:** ARM Cortex-M4
+**Optimization levels:** -O0 and -O2
+**Analysis type:** Manual instruction-level tracing
 **Success criterion:** Non-zero return value in r0
