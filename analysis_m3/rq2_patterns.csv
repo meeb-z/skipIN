@@ -1,0 +1,10 @@
+pattern,clang,gcc,gcchard,total
+arithmetic / logic,304,142,226,672
+compare,61,115,0,176
+move to register (r0),48,45,48,141
+load / store / stack,56,32,22,110
+conditional instruction (in IT),4,62,29,95
+IT instruction,38,49,0,87
+conditional branch,36,45,0,81
+move to other register,12,31,27,70
+branch / return,19,15,9,43
