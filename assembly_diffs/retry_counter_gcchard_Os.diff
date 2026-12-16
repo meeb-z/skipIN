@@ -1,0 +1,35 @@
+--- Cortex-M3
++++ Cortex-M4
+@@ -1,5 +1,5 @@
+
+-build/retry_counter_gcchard_cortex-m3_Os.o:     file format elf32-littlearm
++build/retry_counter_gcchard_cortex-m4_Os.o:     file format elf32-littlearm
+
+
+ Disassembly of section .text:
+@@ -16,14 +16,15 @@
+   12:	deff      	udf	#255	@ 0xff
+   14:	2802      	cmp	r0, #2
+   16:	4603      	mov	r3, r0
+-  18:	bfcc      	ite	gt
++  18:	bfc8      	it	gt
+   1a:	2000      	movgt	r0, #0
+-  1c:	2001      	movle	r0, #1
+-  1e:	2b02      	cmp	r3, #2
+-  20:	bfd4      	ite	le
+-  22:	2300      	movle	r3, #0
+-  24:	2301      	movgt	r3, #1
+-  26:	4283      	cmp	r3, r0
+-  28:	d0f3      	beq.n	12 <retry_counter+0x12>
+-  2a:	4008      	ands	r0, r1
+-  2c:	4770      	bx	lr
++  1c:	bfd8      	it	le
++  1e:	2001      	movle	r0, #1
++  20:	2b02      	cmp	r3, #2
++  22:	bfd4      	ite	le
++  24:	2300      	movle	r3, #0
++  26:	2301      	movgt	r3, #1
++  28:	4283      	cmp	r3, r0
++  2a:	d0f2      	beq.n	12 <retry_counter+0x12>
++  2c:	4008      	ands	r0, r1
++  2e:	4770      	bx	lr

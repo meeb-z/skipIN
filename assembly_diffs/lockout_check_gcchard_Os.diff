@@ -1,0 +1,53 @@
+--- Cortex-M3
++++ Cortex-M4
+@@ -1,5 +1,5 @@
+
+-build/lockout_check_gcchard_cortex-m3_Os.o:     file format elf32-littlearm
++build/lockout_check_gcchard_cortex-m4_Os.o:     file format elf32-littlearm
+
+
+ Disassembly of section .text:
+@@ -7,23 +7,24 @@
+ 00000000 <lockout_check>:
+    0:	2804      	cmp	r0, #4
+    2:	4603      	mov	r3, r0
+-   4:	bfcc      	ite	gt
++   4:	bfc8      	it	gt
+    6:	2000      	movgt	r0, #0
+-   8:	2001      	movle	r0, #1
+-   a:	2b04      	cmp	r3, #4
+-   c:	bfd4      	ite	le
+-   e:	2300      	movle	r3, #0
+-  10:	2301      	movgt	r3, #1
+-  12:	4283      	cmp	r3, r0
+-  14:	d100      	bne.n	18 <lockout_check+0x18>
+-  16:	deff      	udf	#255	@ 0xff
+-  18:	460b      	mov	r3, r1
+-  1a:	fab1 f181 	clz	r1, r1
+-  1e:	3b00      	subs	r3, #0
+-  20:	bf18      	it	ne
+-  22:	2301      	movne	r3, #1
+-  24:	0949      	lsrs	r1, r1, #5
+-  26:	428b      	cmp	r3, r1
+-  28:	d0f5      	beq.n	16 <lockout_check+0x16>
+-  2a:	4008      	ands	r0, r1
+-  2c:	4770      	bx	lr
++   8:	bfd8      	it	le
++   a:	2001      	movle	r0, #1
++   c:	2b04      	cmp	r3, #4
++   e:	bfd4      	ite	le
++  10:	2300      	movle	r3, #0
++  12:	2301      	movgt	r3, #1
++  14:	4283      	cmp	r3, r0
++  16:	d100      	bne.n	1a <lockout_check+0x1a>
++  18:	deff      	udf	#255	@ 0xff
++  1a:	460b      	mov	r3, r1
++  1c:	fab1 f181 	clz	r1, r1
++  20:	3b00      	subs	r3, #0
++  22:	ea4f 1151 	mov.w	r1, r1, lsr #5
++  26:	bf18      	it	ne
++  28:	2301      	movne	r3, #1
++  2a:	428b      	cmp	r3, r1
++  2c:	d0f4      	beq.n	18 <lockout_check+0x18>
++  2e:	4008      	ands	r0, r1
++  30:	4770      	bx	lr

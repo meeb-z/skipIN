@@ -20,6 +20,10 @@ import argparse, csv, json, os, re, subprocess, sys
 from unicorn import Uc, UcError, UC_ARCH_ARM, UC_MODE_THUMB, UC_MODE_MCLASS
 from unicorn.arm_const import (UC_ARM_REG_R0, UC_ARM_REG_SP,
                                UC_ARM_REG_LR, UC_ARM_REG_PC, UC_ARM_REG_CPSR)
+from unicorn.arm_const import (
+    UC_CPU_ARM_CORTEX_M3,
+    UC_CPU_ARM_CORTEX_M4
+)
 from capstone import Cs, CS_ARCH_ARM, CS_MODE_THUMB
 
 CODE_BASE = 0x1000          # where the function is loaded
@@ -78,8 +82,16 @@ def parse_name(path):
     return m.groups() if m else (os.path.basename(path), "?", "?", "?")
 
 
-def make_cpu(code, args, z):
-    uc = Uc(UC_ARCH_ARM, UC_MODE_THUMB | UC_MODE_MCLASS)
+def make_cpu(code, args, z, core):
+    models = {
+        "cortex-m3": UC_CPU_ARM_CORTEX_M3,
+        "cortex-m4": UC_CPU_ARM_CORTEX_M4
+    }
+
+    if core not in models:
+        raise ValueError(f"Unsupported CPU core: {core}")
+
+    uc = Uc(UC_ARCH_ARM, UC_MODE_THUMB, cpu=models[core])
     uc.mem_map(0x1000, 0x4000)
     uc.mem_write(CODE_BASE, code)
     uc.mem_map(0x20000000, 0x10000)
@@ -94,14 +106,13 @@ def make_cpu(code, args, z):
     uc.reg_write(UC_ARM_REG_CPSR, cpsr | (Z_FLAG if z else 0))
     return uc
 
-
-def run(code, args, z, skip_index=None):
+def run(code, args, z, core, skip_index=None):
     """Run step by step. Returns (trace, outcome, r0).
     trace   = list of (offset, text, size), one entry per instruction slot,
               including each instruction inside an IT block
     outcome = granted / denied / crash / escaped / hang
     """
-    uc = make_cpu(code, args, z)
+    uc = make_cpu(code, args, z, core)
     pc, trace, pending = CODE_BASE, [], []          # pending = conditions left in current IT block
     for _ in range(MAX_STEPS):
         if pc == RET_ADDR:
@@ -143,11 +154,10 @@ def run(code, args, z, skip_index=None):
         pc = uc.reg_read(UC_ARM_REG_PC) & ~1
     return trace, "hang", None
 
-
-def baseline_check(code, args, z):
+def baseline_check(code, args, z, core):
     """Self-test: stepping must give the same r0 as a normal full-speed run."""
-    _, outcome, r0 = run(code, args, z)
-    uc = make_cpu(code, args, z)
+    _, outcome, r0 = run(code, args, z, core)
+    uc = make_cpu(code, args, z, core)
     try:
         uc.emu_start(CODE_BASE | 1, RET_ADDR, count=MAX_STEPS)
         fast = uc.reg_read(UC_ARM_REG_R0)
@@ -181,15 +191,15 @@ def main():
     problems = []
     for a in correct:
         for z in (0, 1):
-            _, outcome, _ = run(code, a, z)
+            _, outcome, _ = run(code, a, z, core)
             if outcome != "granted":
                 problems.append(f"SANITY FAIL: correct input {a} Z={z} gave {outcome}")
     for a in wrong:
         for z in (0, 1):
-            _, outcome, _ = run(code, a, z)
+            _, outcome, _ = run(code, a, z, core)
             if outcome != "denied":
                 problems.append(f"SANITY FAIL: wrong input {a} Z={z} gave {outcome} without any fault")
-            same, x, y = baseline_check(code, a, z)
+            same, x, y = baseline_check(code, a, z, core)
             if not same:
                 problems.append(f"STEPPING MISMATCH {a} Z={z}: stepped r0={x}, full run r0={y}")
     if problems:
@@ -205,9 +215,9 @@ def main():
     rows, per_addr = [], {}
     for a in wrong:
         for z in (0, 1):
-            trace, _, _ = run(code, a, z)
+            trace, _, _ = run(code, a, z, core)
             for i, (off, text, size) in enumerate(trace):
-                _, outcome, r0 = run(code, a, z, skip_index=i)
+                _, outcome, r0 = run(code, a, z, core,  skip_index=i)
                 rows.append([func, comp, core, lvl, off, text, " ".join(str(v) for v in a), z, outcome, r0])
                 d = per_addr.setdefault(off, {"text": text, "granted": [], "total": 0})
                 d["total"] += 1
