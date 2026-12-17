@@ -1,0 +1,8 @@
+compiler,clang,clang,clang,clang,clang,gcc,gcc,gcc,gcc,gcc
+level,O0,O1,O2,O3,Os,O0,O1,O2,O3,Os
+function,,,,,,,,,,
+complement_check,2.0,3.0,3.0,3.0,3.0,2.0,3.0,3.0,3.0,2.0
+double_check,2.0,3.0,3.0,3.0,3.0,2.0,3.0,3.0,3.0,2.0
+inverted_compare,1.0,3.0,3.0,3.0,3.0,1.0,3.0,3.0,3.0,2.0
+magic_success,4.0,3.0,3.0,3.0,3.0,4.0,2.0,2.0,2.0,2.0
+pin_check,4.0,3.0,3.0,3.0,3.0,4.0,3.0,3.0,3.0,2.0

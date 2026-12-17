@@ -1,0 +1,28 @@
+pattern,function,compiler,level,offset,instruction
+load / store / stack,admin_mode,clang,O0,4,"str r1, [sp]"
+load / store / stack,admin_mode,clang,O0,14,"ldr r0, [sp]"
+conditional branch,admin_mode,clang,O0,16,"cbz r0, #0x101a"
+load / store / stack,admin_mode,clang,O0,30,"str r0, [sp, #8]"
+conditional branch,admin_mode,clang,O0,10,bne #0x101c
+move to register (r0),admin_mode,clang,O0,28,"movs r0, #0"
+compare,admin_mode,clang,O0,8,"cmp r0, #3"
+compare,admin_mode,clang,O1,8,"cmp r1, #0"
+IT instruction,admin_mode,clang,O1,10,it ne
+arithmetic / logic,admin_mode,clang,O1,14,"ands r0, r1"
+arithmetic / logic,admin_mode,clang,O1,2,"clz r0, r0"
+arithmetic / logic,admin_mode,clang,O1,6,"lsrs r0, r0, #5"
+compare,admin_mode,clang,O2,8,"cmp r1, #0"
+IT instruction,admin_mode,clang,O2,10,it ne
+IT instruction,admin_mode,clang,O3,10,it ne
+conditional branch,admin_mode,gcc,O0,20,beq #0x101a
+move to register (r0),admin_mode,gcc,O0,28,"mov r0, r3"
+move to other register,admin_mode,gcc,O0,26,"movs r3, #0"
+conditional instruction (in IT),admin_mode,gcc,O1,12,"[ne] movs r0, #0"
+conditional instruction (in IT),admin_mode,gcc,O2,12,"[ne] movs r0, #0"
+conditional instruction (in IT),admin_mode,gcc,O3,12,"[ne] movs r0, #0"
+move to register (r0),admin_mode,gcchard,O0,56,"mov r0, r3"
+move to other register,admin_mode,gcchard,O0,54,"movs r3, #0"
+move to other register,auth_flag,gcc,O0,18,"movs r3, #0"
+branch / return,lockout_check,clang,O0,16,b #0x1026
+branch / return,lockout_check,clang,O0,30,b #0x1026
+branch / return,lockout_check,gcc,O0,18,b #0x1020

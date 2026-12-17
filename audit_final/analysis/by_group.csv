@@ -1,0 +1,7 @@
+group,clang,gcc,gcchard
+A comparison,58.7,54.6,27.4
+B flags,66.1,46.6,15.7
+C verification,60.9,53.0,17.9
+D counters,53.6,52.4,12.0
+E multi-cond,61.2,45.9,13.6
+F hand-hardened,60.1,49.7,13.4
