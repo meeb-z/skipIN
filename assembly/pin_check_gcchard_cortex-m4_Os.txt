@@ -1,0 +1,19 @@
+
+build/pin_check_gcchard_cortex-m4_Os.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <pin_check>:
+   0:	460a      	mov	r2, r1
+   2:	1a41      	subs	r1, r0, r1
+   4:	4603      	mov	r3, r0
+   6:	4248      	negs	r0, r1
+   8:	4148      	adcs	r0, r1
+   a:	1a9b      	subs	r3, r3, r2
+   c:	bf18      	it	ne
+   e:	2301      	movne	r3, #1
+  10:	4283      	cmp	r3, r0
+  12:	d100      	bne.n	16 <pin_check+0x16>
+  14:	deff      	udf	#255	@ 0xff
+  16:	4770      	bx	lr

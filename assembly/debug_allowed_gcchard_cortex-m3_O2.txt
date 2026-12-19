@@ -1,0 +1,26 @@
+
+build/debug_allowed_gcchard_cortex-m3_O2.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <debug_allowed>:
+   0:	460b      	mov	r3, r1
+   2:	3900      	subs	r1, #0
+   4:	fab3 f383 	clz	r3, r3
+   8:	bf18      	it	ne
+   a:	2101      	movne	r1, #1
+   c:	095b      	lsrs	r3, r3, #5
+   e:	428b      	cmp	r3, r1
+  10:	d00a      	beq.n	28 <debug_allowed+0x28>
+  12:	fab0 f280 	clz	r2, r0
+  16:	1e03      	subs	r3, r0, #0
+  18:	bf18      	it	ne
+  1a:	2301      	movne	r3, #1
+  1c:	0952      	lsrs	r2, r2, #5
+  1e:	4293      	cmp	r3, r2
+  20:	d002      	beq.n	28 <debug_allowed+0x28>
+  22:	ea01 0002 	and.w	r0, r1, r2
+  26:	4770      	bx	lr
+  28:	deff      	udf	#255	@ 0xff
+  2a:	bf00      	nop

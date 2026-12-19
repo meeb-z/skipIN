@@ -1,0 +1,15 @@
+
+build/debug_allowed_gcc_cortex-m4_Os.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <debug_allowed>:
+   0:	4603      	mov	r3, r0
+   2:	1e08      	subs	r0, r1, #0
+   4:	bf18      	it	ne
+   6:	2001      	movne	r0, #1
+   8:	2b00      	cmp	r3, #0
+   a:	bf18      	it	ne
+   c:	2000      	movne	r0, #0
+   e:	4770      	bx	lr

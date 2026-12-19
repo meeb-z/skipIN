@@ -1,0 +1,29 @@
+
+build/pin_4digit_loop_gcchard_cortex-m4_O2.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <pin_4digit_loop>:
+   0:	4048      	eors	r0, r1
+   2:	2300      	movs	r3, #0
+   4:	fa20 f203 	lsr.w	r2, r0, r3
+   8:	f002 020f 	and.w	r2, r2, #15
+   c:	4611      	mov	r1, r2
+   e:	b95a      	cbnz	r2, 28 <pin_4digit_loop+0x28>
+  10:	b929      	cbnz	r1, 1e <pin_4digit_loop+0x1e>
+  12:	3304      	adds	r3, #4
+  14:	2b10      	cmp	r3, #16
+  16:	461a      	mov	r2, r3
+  18:	d002      	beq.n	20 <pin_4digit_loop+0x20>
+  1a:	2a10      	cmp	r2, #16
+  1c:	d1f2      	bne.n	4 <pin_4digit_loop+0x4>
+  1e:	deff      	udf	#255	@ 0xff
+  20:	2a10      	cmp	r2, #16
+  22:	d1fc      	bne.n	1e <pin_4digit_loop+0x1e>
+  24:	2001      	movs	r0, #1
+  26:	4770      	bx	lr
+  28:	2900      	cmp	r1, #0
+  2a:	d0f8      	beq.n	1e <pin_4digit_loop+0x1e>
+  2c:	2000      	movs	r0, #0
+  2e:	4770      	bx	lr

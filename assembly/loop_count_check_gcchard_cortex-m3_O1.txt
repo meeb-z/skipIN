@@ -1,0 +1,43 @@
+
+build/loop_count_check_gcchard_cortex-m3_O1.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <loop_count_check>:
+   0:	4603      	mov	r3, r0
+   2:	2800      	cmp	r0, #0
+   4:	dd0a      	ble.n	1c <loop_count_check+0x1c>
+   6:	2b00      	cmp	r3, #0
+   8:	dd0d      	ble.n	26 <loop_count_check+0x26>
+   a:	2300      	movs	r3, #0
+   c:	4684      	mov	ip, r0
+   e:	3301      	adds	r3, #1
+  10:	461a      	mov	r2, r3
+  12:	4298      	cmp	r0, r3
+  14:	d008      	beq.n	28 <loop_count_check+0x28>
+  16:	4594      	cmp	ip, r2
+  18:	d1f9      	bne.n	e <loop_count_check+0xe>
+  1a:	deff      	udf	#255	@ 0xff
+  1c:	2b00      	cmp	r3, #0
+  1e:	bfd8      	it	le
+  20:	2000      	movle	r0, #0
+  22:	dd03      	ble.n	2c <loop_count_check+0x2c>
+  24:	deff      	udf	#255	@ 0xff
+  26:	deff      	udf	#255	@ 0xff
+  28:	4594      	cmp	ip, r2
+  2a:	d10b      	bne.n	44 <loop_count_check+0x44>
+  2c:	460b      	mov	r3, r1
+  2e:	4602      	mov	r2, r0
+  30:	4281      	cmp	r1, r0
+  32:	bf14      	ite	ne
+  34:	2000      	movne	r0, #0
+  36:	2001      	moveq	r0, #1
+  38:	1a9b      	subs	r3, r3, r2
+  3a:	bf18      	it	ne
+  3c:	2301      	movne	r3, #1
+  3e:	4283      	cmp	r3, r0
+  40:	d001      	beq.n	46 <loop_count_check+0x46>
+  42:	4770      	bx	lr
+  44:	deff      	udf	#255	@ 0xff
+  46:	deff      	udf	#255	@ 0xff

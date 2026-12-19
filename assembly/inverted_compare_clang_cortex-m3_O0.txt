@@ -1,0 +1,37 @@
+
+build/inverted_compare_clang_cortex-m3_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <inverted_compare>:
+   0:	b085      	sub	sp, #20
+   2:	9003      	str	r0, [sp, #12]
+   4:	9102      	str	r1, [sp, #8]
+   6:	9803      	ldr	r0, [sp, #12]
+   8:	9902      	ldr	r1, [sp, #8]
+   a:	1a40      	subs	r0, r0, r1
+   c:	fab0 f080 	clz	r0, r0
+  10:	0940      	lsrs	r0, r0, #5
+  12:	9001      	str	r0, [sp, #4]
+  14:	9803      	ldr	r0, [sp, #12]
+  16:	9902      	ldr	r1, [sp, #8]
+  18:	1a40      	subs	r0, r0, r1
+  1a:	bf18      	it	ne
+  1c:	2001      	movne	r0, #1
+  1e:	9000      	str	r0, [sp, #0]
+  20:	9801      	ldr	r0, [sp, #4]
+  22:	b130      	cbz	r0, 32 <inverted_compare+0x32>
+  24:	e7ff      	b.n	26 <inverted_compare+0x26>
+  26:	9800      	ldr	r0, [sp, #0]
+  28:	b918      	cbnz	r0, 32 <inverted_compare+0x32>
+  2a:	e7ff      	b.n	2c <inverted_compare+0x2c>
+  2c:	2001      	movs	r0, #1
+  2e:	9004      	str	r0, [sp, #16]
+  30:	e002      	b.n	38 <inverted_compare+0x38>
+  32:	2000      	movs	r0, #0
+  34:	9004      	str	r0, [sp, #16]
+  36:	e7ff      	b.n	38 <inverted_compare+0x38>
+  38:	9804      	ldr	r0, [sp, #16]
+  3a:	b005      	add	sp, #20
+  3c:	4770      	bx	lr

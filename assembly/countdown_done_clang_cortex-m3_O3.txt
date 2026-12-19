@@ -1,0 +1,12 @@
+
+build/countdown_done_clang_cortex-m3_O3.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <countdown_done>:
+   0:	4288      	cmp	r0, r1
+   2:	f04f 0000 	mov.w	r0, #0
+   6:	bfa8      	it	ge
+   8:	2001      	movge	r0, #1
+   a:	4770      	bx	lr

@@ -1,3 +1,10 @@
 arm-none-eabi-gcc (15:15.3.rel1-3) 15.3.1 20260627
 Debian clang version 21.1.8 (13)
+GNU objdump (2.47-2+33) 2.47
 Python 3.14.10
+capstone        5.0.9
+matplotlib      3.11.2
+pandas          3.1.1
+unicorn         2.1.4
+Linux kali 7.2.15+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 7.2.15-1kali1 (2026-11-03) x86_64 GNU/Linux
+base commit before these additions: 7b6c321

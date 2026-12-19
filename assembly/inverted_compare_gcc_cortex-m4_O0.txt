@@ -1,0 +1,42 @@
+
+build/inverted_compare_gcc_cortex-m4_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <inverted_compare>:
+   0:	b480      	push	{r7}
+   2:	b085      	sub	sp, #20
+   4:	af00      	add	r7, sp, #0
+   6:	6078      	str	r0, [r7, #4]
+   8:	6039      	str	r1, [r7, #0]
+   a:	687a      	ldr	r2, [r7, #4]
+   c:	683b      	ldr	r3, [r7, #0]
+   e:	429a      	cmp	r2, r3
+  10:	bf0c      	ite	eq
+  12:	2301      	moveq	r3, #1
+  14:	2300      	movne	r3, #0
+  16:	b2db      	uxtb	r3, r3
+  18:	60fb      	str	r3, [r7, #12]
+  1a:	687a      	ldr	r2, [r7, #4]
+  1c:	683b      	ldr	r3, [r7, #0]
+  1e:	429a      	cmp	r2, r3
+  20:	bf14      	ite	ne
+  22:	2301      	movne	r3, #1
+  24:	2300      	moveq	r3, #0
+  26:	b2db      	uxtb	r3, r3
+  28:	60bb      	str	r3, [r7, #8]
+  2a:	68fb      	ldr	r3, [r7, #12]
+  2c:	2b00      	cmp	r3, #0
+  2e:	d004      	beq.n	3a <inverted_compare+0x3a>
+  30:	68bb      	ldr	r3, [r7, #8]
+  32:	2b00      	cmp	r3, #0
+  34:	d101      	bne.n	3a <inverted_compare+0x3a>
+  36:	2301      	movs	r3, #1
+  38:	e000      	b.n	3c <inverted_compare+0x3c>
+  3a:	2300      	movs	r3, #0
+  3c:	4618      	mov	r0, r3
+  3e:	3714      	adds	r7, #20
+  40:	46bd      	mov	sp, r7
+  42:	bc80      	pop	{r7}
+  44:	4770      	bx	lr

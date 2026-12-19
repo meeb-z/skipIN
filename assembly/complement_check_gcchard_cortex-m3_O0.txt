@@ -1,0 +1,52 @@
+
+build/complement_check_gcchard_cortex-m3_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <complement_check>:
+   0:	b480      	push	{r7}
+   2:	b085      	sub	sp, #20
+   4:	af00      	add	r7, sp, #0
+   6:	6078      	str	r0, [r7, #4]
+   8:	6039      	str	r1, [r7, #0]
+   a:	687b      	ldr	r3, [r7, #4]
+   c:	60fb      	str	r3, [r7, #12]
+   e:	687b      	ldr	r3, [r7, #4]
+  10:	43db      	mvns	r3, r3
+  12:	60bb      	str	r3, [r7, #8]
+  14:	68fb      	ldr	r3, [r7, #12]
+  16:	461a      	mov	r2, r3
+  18:	683b      	ldr	r3, [r7, #0]
+  1a:	68f8      	ldr	r0, [r7, #12]
+  1c:	6839      	ldr	r1, [r7, #0]
+  1e:	4288      	cmp	r0, r1
+  20:	d10f      	bne.n	42 <complement_check+0x42>
+  22:	429a      	cmp	r2, r3
+  24:	d000      	beq.n	28 <complement_check+0x28>
+  26:	deff      	udf	#255	@ 0xff
+  28:	683b      	ldr	r3, [r7, #0]
+  2a:	43d9      	mvns	r1, r3
+  2c:	68bb      	ldr	r3, [r7, #8]
+  2e:	461a      	mov	r2, r3
+  30:	460b      	mov	r3, r1
+  32:	68b8      	ldr	r0, [r7, #8]
+  34:	4288      	cmp	r0, r1
+  36:	d107      	bne.n	48 <complement_check+0x48>
+  38:	429a      	cmp	r2, r3
+  3a:	d000      	beq.n	3e <complement_check+0x3e>
+  3c:	deff      	udf	#255	@ 0xff
+  3e:	2301      	movs	r3, #1
+  40:	e006      	b.n	50 <complement_check+0x50>
+  42:	429a      	cmp	r2, r3
+  44:	d103      	bne.n	4e <complement_check+0x4e>
+  46:	deff      	udf	#255	@ 0xff
+  48:	429a      	cmp	r2, r3
+  4a:	d100      	bne.n	4e <complement_check+0x4e>
+  4c:	deff      	udf	#255	@ 0xff
+  4e:	2300      	movs	r3, #0
+  50:	4618      	mov	r0, r3
+  52:	3714      	adds	r7, #20
+  54:	46bd      	mov	sp, r7
+  56:	bc80      	pop	{r7}
+  58:	4770      	bx	lr

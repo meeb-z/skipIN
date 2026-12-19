@@ -1,0 +1,17 @@
+
+build/verify_error_code_gcchard_cortex-m4_O2.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <verify_error_code>:
+   0:	4603      	mov	r3, r0
+   2:	fab0 f080 	clz	r0, r0
+   6:	3b00      	subs	r3, #0
+   8:	ea4f 1050 	mov.w	r0, r0, lsr #5
+   c:	bf18      	it	ne
+   e:	2301      	movne	r3, #1
+  10:	4283      	cmp	r3, r0
+  12:	d000      	beq.n	16 <verify_error_code+0x16>
+  14:	4770      	bx	lr
+  16:	deff      	udf	#255	@ 0xff

@@ -1,0 +1,20 @@
+
+build/magic_success_gcchard_cortex-m3_Os.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <magic_success>:
+   0:	4288      	cmp	r0, r1
+   2:	4602      	mov	r2, r0
+   4:	460b      	mov	r3, r1
+   6:	d002      	beq.n	e <magic_success+0xe>
+   8:	429a      	cmp	r2, r3
+   a:	d105      	bne.n	18 <magic_success+0x18>
+   c:	deff      	udf	#255	@ 0xff
+   e:	429a      	cmp	r2, r3
+  10:	d1fc      	bne.n	c <magic_success+0xc>
+  12:	f04f 305a 	mov.w	r0, #1515870810	@ 0x5a5a5a5a
+  16:	4770      	bx	lr
+  18:	2000      	movs	r0, #0
+  1a:	4770      	bx	lr

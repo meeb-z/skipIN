@@ -1,0 +1,29 @@
+
+build/lockout_check_clang_cortex-m3_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <lockout_check>:
+   0:	b083      	sub	sp, #12
+   2:	9001      	str	r0, [sp, #4]
+   4:	9100      	str	r1, [sp, #0]
+   6:	9800      	ldr	r0, [sp, #0]
+   8:	b118      	cbz	r0, 12 <lockout_check+0x12>
+   a:	e7ff      	b.n	c <lockout_check+0xc>
+   c:	2000      	movs	r0, #0
+   e:	9002      	str	r0, [sp, #8]
+  10:	e009      	b.n	26 <lockout_check+0x26>
+  12:	9801      	ldr	r0, [sp, #4]
+  14:	2805      	cmp	r0, #5
+  16:	db03      	blt.n	20 <lockout_check+0x20>
+  18:	e7ff      	b.n	1a <lockout_check+0x1a>
+  1a:	2000      	movs	r0, #0
+  1c:	9002      	str	r0, [sp, #8]
+  1e:	e002      	b.n	26 <lockout_check+0x26>
+  20:	2001      	movs	r0, #1
+  22:	9002      	str	r0, [sp, #8]
+  24:	e7ff      	b.n	26 <lockout_check+0x26>
+  26:	9802      	ldr	r0, [sp, #8]
+  28:	b003      	add	sp, #12
+  2a:	4770      	bx	lr

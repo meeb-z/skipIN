@@ -1,0 +1,30 @@
+
+build/range_check_clang_cortex-m3_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <range_check>:
+   0:	b084      	sub	sp, #16
+   2:	9002      	str	r0, [sp, #8]
+   4:	9101      	str	r1, [sp, #4]
+   6:	9200      	str	r2, [sp, #0]
+   8:	9802      	ldr	r0, [sp, #8]
+   a:	9901      	ldr	r1, [sp, #4]
+   c:	4288      	cmp	r0, r1
+   e:	db08      	blt.n	22 <range_check+0x22>
+  10:	e7ff      	b.n	12 <range_check+0x12>
+  12:	9802      	ldr	r0, [sp, #8]
+  14:	9900      	ldr	r1, [sp, #0]
+  16:	4288      	cmp	r0, r1
+  18:	dc03      	bgt.n	22 <range_check+0x22>
+  1a:	e7ff      	b.n	1c <range_check+0x1c>
+  1c:	2001      	movs	r0, #1
+  1e:	9003      	str	r0, [sp, #12]
+  20:	e002      	b.n	28 <range_check+0x28>
+  22:	2000      	movs	r0, #0
+  24:	9003      	str	r0, [sp, #12]
+  26:	e7ff      	b.n	28 <range_check+0x28>
+  28:	9803      	ldr	r0, [sp, #12]
+  2a:	b004      	add	sp, #16
+  2c:	4770      	bx	lr

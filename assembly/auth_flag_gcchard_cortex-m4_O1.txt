@@ -1,0 +1,19 @@
+
+build/auth_flag_gcchard_cortex-m4_O1.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <auth_flag>:
+   0:	4603      	mov	r3, r0
+   2:	28a5      	cmp	r0, #165	@ 0xa5
+   4:	bf14      	ite	ne
+   6:	2000      	movne	r0, #0
+   8:	2001      	moveq	r0, #1
+   a:	3ba5      	subs	r3, #165	@ 0xa5
+   c:	bf18      	it	ne
+   e:	2301      	movne	r3, #1
+  10:	4283      	cmp	r3, r0
+  12:	d000      	beq.n	16 <auth_flag+0x16>
+  14:	4770      	bx	lr
+  16:	deff      	udf	#255	@ 0xff

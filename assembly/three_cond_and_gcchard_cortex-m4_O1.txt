@@ -1,0 +1,41 @@
+
+build/three_cond_and_gcchard_cortex-m4_O1.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <three_cond_and>:
+   0:	4603      	mov	r3, r0
+   2:	2801      	cmp	r0, #1
+   4:	d004      	beq.n	10 <three_cond_and+0x10>
+   6:	2b01      	cmp	r3, #1
+   8:	d001      	beq.n	e <three_cond_and+0xe>
+   a:	2000      	movs	r0, #0
+   c:	4770      	bx	lr
+   e:	deff      	udf	#255	@ 0xff
+  10:	2b01      	cmp	r3, #1
+  12:	d107      	bne.n	24 <three_cond_and+0x24>
+  14:	460b      	mov	r3, r1
+  16:	2902      	cmp	r1, #2
+  18:	d006      	beq.n	28 <three_cond_and+0x28>
+  1a:	2b02      	cmp	r3, #2
+  1c:	bf18      	it	ne
+  1e:	2000      	movne	r0, #0
+  20:	d001      	beq.n	26 <three_cond_and+0x26>
+  22:	4770      	bx	lr
+  24:	deff      	udf	#255	@ 0xff
+  26:	deff      	udf	#255	@ 0xff
+  28:	2b02      	cmp	r3, #2
+  2a:	d10a      	bne.n	42 <three_cond_and+0x42>
+  2c:	4613      	mov	r3, r2
+  2e:	2a03      	cmp	r2, #3
+  30:	bf14      	ite	ne
+  32:	2000      	movne	r0, #0
+  34:	2001      	moveq	r0, #1
+  36:	3b03      	subs	r3, #3
+  38:	bf18      	it	ne
+  3a:	2301      	movne	r3, #1
+  3c:	4283      	cmp	r3, r0
+  3e:	d1f0      	bne.n	22 <three_cond_and+0x22>
+  40:	deff      	udf	#255	@ 0xff
+  42:	deff      	udf	#255	@ 0xff

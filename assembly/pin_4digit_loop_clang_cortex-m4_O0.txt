@@ -1,0 +1,42 @@
+
+build/pin_4digit_loop_clang_cortex-m4_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <pin_4digit_loop>:
+   0:	b084      	sub	sp, #16
+   2:	9002      	str	r0, [sp, #8]
+   4:	9101      	str	r1, [sp, #4]
+   6:	2000      	movs	r0, #0
+   8:	9000      	str	r0, [sp, #0]
+   a:	e7ff      	b.n	c <pin_4digit_loop+0xc>
+   c:	9800      	ldr	r0, [sp, #0]
+   e:	2803      	cmp	r0, #3
+  10:	dc15      	bgt.n	3e <pin_4digit_loop+0x3e>
+  12:	e7ff      	b.n	14 <pin_4digit_loop+0x14>
+  14:	9802      	ldr	r0, [sp, #8]
+  16:	9900      	ldr	r1, [sp, #0]
+  18:	008a      	lsls	r2, r1, #2
+  1a:	40d0      	lsrs	r0, r2
+  1c:	f000 000f 	and.w	r0, r0, #15
+  20:	9901      	ldr	r1, [sp, #4]
+  22:	40d1      	lsrs	r1, r2
+  24:	f001 010f 	and.w	r1, r1, #15
+  28:	4288      	cmp	r0, r1
+  2a:	d003      	beq.n	34 <pin_4digit_loop+0x34>
+  2c:	e7ff      	b.n	2e <pin_4digit_loop+0x2e>
+  2e:	2000      	movs	r0, #0
+  30:	9003      	str	r0, [sp, #12]
+  32:	e007      	b.n	44 <pin_4digit_loop+0x44>
+  34:	e7ff      	b.n	36 <pin_4digit_loop+0x36>
+  36:	9800      	ldr	r0, [sp, #0]
+  38:	3001      	adds	r0, #1
+  3a:	9000      	str	r0, [sp, #0]
+  3c:	e7e6      	b.n	c <pin_4digit_loop+0xc>
+  3e:	2001      	movs	r0, #1
+  40:	9003      	str	r0, [sp, #12]
+  42:	e7ff      	b.n	44 <pin_4digit_loop+0x44>
+  44:	9803      	ldr	r0, [sp, #12]
+  46:	b004      	add	sp, #16
+  48:	4770      	bx	lr

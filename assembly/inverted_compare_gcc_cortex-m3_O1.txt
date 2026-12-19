@@ -1,0 +1,12 @@
+
+build/inverted_compare_gcc_cortex-m3_O1.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <inverted_compare>:
+   0:	4288      	cmp	r0, r1
+   2:	bf14      	ite	ne
+   4:	2000      	movne	r0, #0
+   6:	2001      	moveq	r0, #1
+   8:	4770      	bx	lr

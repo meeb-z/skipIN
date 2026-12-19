@@ -1,0 +1,20 @@
+
+build/loop_count_check_gcchard_cortex-m4_O3.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <loop_count_check>:
+   0:	ea20 70e0 	bic.w	r0, r0, r0, asr #31
+   4:	4602      	mov	r2, r0
+   6:	1a08      	subs	r0, r1, r0
+   8:	460b      	mov	r3, r1
+   a:	fab0 f080 	clz	r0, r0
+   e:	1a9b      	subs	r3, r3, r2
+  10:	ea4f 1050 	mov.w	r0, r0, lsr #5
+  14:	bf18      	it	ne
+  16:	2301      	movne	r3, #1
+  18:	4283      	cmp	r3, r0
+  1a:	d000      	beq.n	1e <loop_count_check+0x1e>
+  1c:	4770      	bx	lr
+  1e:	deff      	udf	#255	@ 0xff

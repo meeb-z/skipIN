@@ -1,0 +1,32 @@
+
+build/short_circuit_clang_cortex-m3_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <short_circuit>:
+   0:	b084      	sub	sp, #16
+   2:	9002      	str	r0, [sp, #8]
+   4:	9101      	str	r1, [sp, #4]
+   6:	9200      	str	r2, [sp, #0]
+   8:	9802      	ldr	r0, [sp, #8]
+   a:	2801      	cmp	r0, #1
+   c:	d10b      	bne.n	26 <short_circuit+0x26>
+   e:	e7ff      	b.n	10 <short_circuit+0x10>
+  10:	9801      	ldr	r0, [sp, #4]
+  12:	2802      	cmp	r0, #2
+  14:	d004      	beq.n	20 <short_circuit+0x20>
+  16:	e7ff      	b.n	18 <short_circuit+0x18>
+  18:	9800      	ldr	r0, [sp, #0]
+  1a:	2803      	cmp	r0, #3
+  1c:	d103      	bne.n	26 <short_circuit+0x26>
+  1e:	e7ff      	b.n	20 <short_circuit+0x20>
+  20:	2001      	movs	r0, #1
+  22:	9003      	str	r0, [sp, #12]
+  24:	e002      	b.n	2c <short_circuit+0x2c>
+  26:	2000      	movs	r0, #0
+  28:	9003      	str	r0, [sp, #12]
+  2a:	e7ff      	b.n	2c <short_circuit+0x2c>
+  2c:	9803      	ldr	r0, [sp, #12]
+  2e:	b004      	add	sp, #16
+  30:	4770      	bx	lr

@@ -1,0 +1,11 @@
+
+build/complement_check_clang_cortex-m4_O1.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <complement_check>:
+   0:	1a40      	subs	r0, r0, r1
+   2:	fab0 f080 	clz	r0, r0
+   6:	0940      	lsrs	r0, r0, #5
+   8:	4770      	bx	lr

@@ -1,0 +1,34 @@
+
+build/three_cond_and_gcchard_cortex-m4_Os.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <three_cond_and>:
+   0:	2801      	cmp	r0, #1
+   2:	4603      	mov	r3, r0
+   4:	d003      	beq.n	e <three_cond_and+0xe>
+   6:	2b01      	cmp	r3, #1
+   8:	d003      	beq.n	12 <three_cond_and+0x12>
+   a:	2000      	movs	r0, #0
+   c:	e012      	b.n	34 <three_cond_and+0x34>
+   e:	2b01      	cmp	r3, #1
+  10:	d000      	beq.n	14 <three_cond_and+0x14>
+  12:	deff      	udf	#255	@ 0xff
+  14:	2902      	cmp	r1, #2
+  16:	460b      	mov	r3, r1
+  18:	d001      	beq.n	1e <three_cond_and+0x1e>
+  1a:	2b02      	cmp	r3, #2
+  1c:	e7f4      	b.n	8 <three_cond_and+0x8>
+  1e:	2b02      	cmp	r3, #2
+  20:	d1f7      	bne.n	12 <three_cond_and+0x12>
+  22:	4613      	mov	r3, r2
+  24:	3a03      	subs	r2, #3
+  26:	4250      	negs	r0, r2
+  28:	4150      	adcs	r0, r2
+  2a:	3b03      	subs	r3, #3
+  2c:	bf18      	it	ne
+  2e:	2301      	movne	r3, #1
+  30:	4283      	cmp	r3, r0
+  32:	d0ee      	beq.n	12 <three_cond_and+0x12>
+  34:	4770      	bx	lr

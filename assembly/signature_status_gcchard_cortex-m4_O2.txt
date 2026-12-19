@@ -1,0 +1,25 @@
+
+build/signature_status_gcchard_cortex-m4_O2.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <signature_status>:
+   0:	f1a1 0201 	sub.w	r2, r1, #1
+   4:	fab2 f282 	clz	r2, r2
+   8:	3901      	subs	r1, #1
+   a:	ea4f 1252 	mov.w	r2, r2, lsr #5
+   e:	bf18      	it	ne
+  10:	2101      	movne	r1, #1
+  12:	4291      	cmp	r1, r2
+  14:	d00b      	beq.n	2e <signature_status+0x2e>
+  16:	fab0 f380 	clz	r3, r0
+  1a:	3800      	subs	r0, #0
+  1c:	ea4f 1353 	mov.w	r3, r3, lsr #5
+  20:	bf18      	it	ne
+  22:	2001      	movne	r0, #1
+  24:	4298      	cmp	r0, r3
+  26:	d002      	beq.n	2e <signature_status+0x2e>
+  28:	ea02 0003 	and.w	r0, r2, r3
+  2c:	4770      	bx	lr
+  2e:	deff      	udf	#255	@ 0xff

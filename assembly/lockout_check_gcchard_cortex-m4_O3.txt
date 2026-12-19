@@ -1,0 +1,29 @@
+
+build/lockout_check_gcchard_cortex-m4_O3.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <lockout_check>:
+   0:	2804      	cmp	r0, #4
+   2:	bfc8      	it	gt
+   4:	2200      	movgt	r2, #0
+   6:	bfd8      	it	le
+   8:	2201      	movle	r2, #1
+   a:	2804      	cmp	r0, #4
+   c:	bfd4      	ite	le
+   e:	2000      	movle	r0, #0
+  10:	2001      	movgt	r0, #1
+  12:	4290      	cmp	r0, r2
+  14:	d00a      	beq.n	2c <lockout_check+0x2c>
+  16:	fab1 f081 	clz	r0, r1
+  1a:	3900      	subs	r1, #0
+  1c:	ea4f 1050 	mov.w	r0, r0, lsr #5
+  20:	bf18      	it	ne
+  22:	2101      	movne	r1, #1
+  24:	4281      	cmp	r1, r0
+  26:	d001      	beq.n	2c <lockout_check+0x2c>
+  28:	4010      	ands	r0, r2
+  2a:	4770      	bx	lr
+  2c:	deff      	udf	#255	@ 0xff
+  2e:	bf00      	nop

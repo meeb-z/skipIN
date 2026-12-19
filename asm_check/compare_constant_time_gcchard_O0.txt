@@ -1,0 +1,50 @@
+=== compare_constant_time | gcchard | cortex-m4 | -O0 ===
+
+build/compare_constant_time_gcchard_cortex-m4_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <compare_constant_time>:
+   0:	b480      	push	{r7}
+   2:	b085      	sub	sp, #20
+   4:	af00      	add	r7, sp, #0
+   6:	6078      	str	r0, [r7, #4]
+   8:	6039      	str	r1, [r7, #0]
+   a:	687a      	ldr	r2, [r7, #4]
+   c:	683b      	ldr	r3, [r7, #0]
+   e:	4053      	eors	r3, r2
+  10:	60fb      	str	r3, [r7, #12]
+  12:	68fb      	ldr	r3, [r7, #12]
+  14:	0c1b      	lsrs	r3, r3, #16
+  16:	68fa      	ldr	r2, [r7, #12]
+  18:	4313      	orrs	r3, r2
+  1a:	60fb      	str	r3, [r7, #12]
+  1c:	68fb      	ldr	r3, [r7, #12]
+  1e:	0a1b      	lsrs	r3, r3, #8
+  20:	68fa      	ldr	r2, [r7, #12]
+  22:	4313      	orrs	r3, r2
+  24:	60fb      	str	r3, [r7, #12]
+  26:	68fb      	ldr	r3, [r7, #12]
+  28:	091b      	lsrs	r3, r3, #4
+  2a:	68fa      	ldr	r2, [r7, #12]
+  2c:	4313      	orrs	r3, r2
+  2e:	60fb      	str	r3, [r7, #12]
+  30:	68fb      	ldr	r3, [r7, #12]
+  32:	089b      	lsrs	r3, r3, #2
+  34:	68fa      	ldr	r2, [r7, #12]
+  36:	4313      	orrs	r3, r2
+  38:	60fb      	str	r3, [r7, #12]
+  3a:	68fb      	ldr	r3, [r7, #12]
+  3c:	085b      	lsrs	r3, r3, #1
+  3e:	68fa      	ldr	r2, [r7, #12]
+  40:	4313      	orrs	r3, r2
+  42:	60fb      	str	r3, [r7, #12]
+  44:	68fb      	ldr	r3, [r7, #12]
+  46:	43db      	mvns	r3, r3
+  48:	f003 0301 	and.w	r3, r3, #1
+  4c:	4618      	mov	r0, r3
+  4e:	3714      	adds	r7, #20
+  50:	46bd      	mov	sp, r7
+  52:	bc80      	pop	{r7}
+  54:	4770      	bx	lr

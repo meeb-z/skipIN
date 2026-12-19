@@ -1,0 +1,13 @@
+
+build/lock_state_ready_clang_cortex-m4_O3.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <lock_state_ready>:
+   0:	f080 0002 	eor.w	r0, r0, #2
+   4:	f081 0155 	eor.w	r1, r1, #85	@ 0x55
+   8:	4308      	orrs	r0, r1
+   a:	fab0 f080 	clz	r0, r0
+   e:	0940      	lsrs	r0, r0, #5
+  10:	4770      	bx	lr

@@ -1,0 +1,28 @@
+
+build/retry_counter_gcc_cortex-m4_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <retry_counter>:
+   0:	b480      	push	{r7}
+   2:	b083      	sub	sp, #12
+   4:	af00      	add	r7, sp, #0
+   6:	6078      	str	r0, [r7, #4]
+   8:	6039      	str	r1, [r7, #0]
+   a:	687b      	ldr	r3, [r7, #4]
+   c:	2b02      	cmp	r3, #2
+   e:	dd01      	ble.n	14 <retry_counter+0x14>
+  10:	2300      	movs	r3, #0
+  12:	e005      	b.n	20 <retry_counter+0x20>
+  14:	683b      	ldr	r3, [r7, #0]
+  16:	2b00      	cmp	r3, #0
+  18:	d001      	beq.n	1e <retry_counter+0x1e>
+  1a:	2301      	movs	r3, #1
+  1c:	e000      	b.n	20 <retry_counter+0x20>
+  1e:	2300      	movs	r3, #0
+  20:	4618      	mov	r0, r3
+  22:	370c      	adds	r7, #12
+  24:	46bd      	mov	sp, r7
+  26:	bc80      	pop	{r7}
+  28:	4770      	bx	lr

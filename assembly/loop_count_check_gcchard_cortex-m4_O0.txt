@@ -1,0 +1,57 @@
+
+build/loop_count_check_gcchard_cortex-m4_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <loop_count_check>:
+   0:	b480      	push	{r7}
+   2:	b085      	sub	sp, #20
+   4:	af00      	add	r7, sp, #0
+   6:	6078      	str	r0, [r7, #4]
+   8:	6039      	str	r1, [r7, #0]
+   a:	2300      	movs	r3, #0
+   c:	60fb      	str	r3, [r7, #12]
+   e:	2300      	movs	r3, #0
+  10:	60bb      	str	r3, [r7, #8]
+  12:	e008      	b.n	26 <loop_count_check+0x26>
+  14:	429a      	cmp	r2, r3
+  16:	db00      	blt.n	1a <loop_count_check+0x1a>
+  18:	deff      	udf	#255	@ 0xff
+  1a:	68fb      	ldr	r3, [r7, #12]
+  1c:	3301      	adds	r3, #1
+  1e:	60fb      	str	r3, [r7, #12]
+  20:	68bb      	ldr	r3, [r7, #8]
+  22:	3301      	adds	r3, #1
+  24:	60bb      	str	r3, [r7, #8]
+  26:	68bb      	ldr	r3, [r7, #8]
+  28:	461a      	mov	r2, r3
+  2a:	687b      	ldr	r3, [r7, #4]
+  2c:	68b8      	ldr	r0, [r7, #8]
+  2e:	6879      	ldr	r1, [r7, #4]
+  30:	4288      	cmp	r0, r1
+  32:	dbef      	blt.n	14 <loop_count_check+0x14>
+  34:	429a      	cmp	r2, r3
+  36:	da00      	bge.n	3a <loop_count_check+0x3a>
+  38:	deff      	udf	#255	@ 0xff
+  3a:	68fb      	ldr	r3, [r7, #12]
+  3c:	461a      	mov	r2, r3
+  3e:	683b      	ldr	r3, [r7, #0]
+  40:	68f8      	ldr	r0, [r7, #12]
+  42:	6839      	ldr	r1, [r7, #0]
+  44:	4288      	cmp	r0, r1
+  46:	d104      	bne.n	52 <loop_count_check+0x52>
+  48:	429a      	cmp	r2, r3
+  4a:	d000      	beq.n	4e <loop_count_check+0x4e>
+  4c:	deff      	udf	#255	@ 0xff
+  4e:	2301      	movs	r3, #1
+  50:	e003      	b.n	5a <loop_count_check+0x5a>
+  52:	429a      	cmp	r2, r3
+  54:	d100      	bne.n	58 <loop_count_check+0x58>
+  56:	deff      	udf	#255	@ 0xff
+  58:	2300      	movs	r3, #0
+  5a:	4618      	mov	r0, r3
+  5c:	3714      	adds	r7, #20
+  5e:	46bd      	mov	sp, r7
+  60:	bc80      	pop	{r7}
+  62:	4770      	bx	lr

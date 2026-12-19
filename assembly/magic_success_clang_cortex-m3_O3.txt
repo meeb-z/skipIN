@@ -1,0 +1,12 @@
+
+build/magic_success_clang_cortex-m3_O3.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <magic_success>:
+   0:	4288      	cmp	r0, r1
+   2:	f04f 0000 	mov.w	r0, #0
+   6:	bf08      	it	eq
+   8:	f04f 305a 	moveq.w	r0, #1515870810	@ 0x5a5a5a5a
+   c:	4770      	bx	lr

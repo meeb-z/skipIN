@@ -1,0 +1,33 @@
+
+build/range_check_gcchard_cortex-m4_O2.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <range_check>:
+   0:	4290      	cmp	r0, r2
+   2:	4694      	mov	ip, r2
+   4:	4603      	mov	r3, r0
+   6:	bfcc      	ite	gt
+   8:	2200      	movgt	r2, #0
+   a:	2201      	movle	r2, #1
+   c:	4563      	cmp	r3, ip
+   e:	bfd4      	ite	le
+  10:	f04f 0c00 	movle.w	ip, #0
+  14:	f04f 0c01 	movgt.w	ip, #1
+  18:	4594      	cmp	ip, r2
+  1a:	d00b      	beq.n	34 <range_check+0x34>
+  1c:	4288      	cmp	r0, r1
+  1e:	bfb4      	ite	lt
+  20:	2000      	movlt	r0, #0
+  22:	2001      	movge	r0, #1
+  24:	428b      	cmp	r3, r1
+  26:	bfac      	ite	ge
+  28:	2300      	movge	r3, #0
+  2a:	2301      	movlt	r3, #1
+  2c:	4283      	cmp	r3, r0
+  2e:	d001      	beq.n	34 <range_check+0x34>
+  30:	4010      	ands	r0, r2
+  32:	4770      	bx	lr
+  34:	deff      	udf	#255	@ 0xff
+  36:	bf00      	nop

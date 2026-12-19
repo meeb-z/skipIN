@@ -1,0 +1,12 @@
+
+build/loop_count_check_clang_cortex-m3_O2.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <loop_count_check>:
+   0:	ea20 70e0 	bic.w	r0, r0, r0, asr #31
+   4:	1a40      	subs	r0, r0, r1
+   6:	fab0 f080 	clz	r0, r0
+   a:	0940      	lsrs	r0, r0, #5
+   c:	4770      	bx	lr

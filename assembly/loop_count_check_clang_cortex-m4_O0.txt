@@ -1,0 +1,41 @@
+
+build/loop_count_check_clang_cortex-m4_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <loop_count_check>:
+   0:	b085      	sub	sp, #20
+   2:	9003      	str	r0, [sp, #12]
+   4:	9102      	str	r1, [sp, #8]
+   6:	2000      	movs	r0, #0
+   8:	9001      	str	r0, [sp, #4]
+   a:	9000      	str	r0, [sp, #0]
+   c:	e7ff      	b.n	e <loop_count_check+0xe>
+   e:	9800      	ldr	r0, [sp, #0]
+  10:	9903      	ldr	r1, [sp, #12]
+  12:	4288      	cmp	r0, r1
+  14:	da08      	bge.n	28 <loop_count_check+0x28>
+  16:	e7ff      	b.n	18 <loop_count_check+0x18>
+  18:	9801      	ldr	r0, [sp, #4]
+  1a:	3001      	adds	r0, #1
+  1c:	9001      	str	r0, [sp, #4]
+  1e:	e7ff      	b.n	20 <loop_count_check+0x20>
+  20:	9800      	ldr	r0, [sp, #0]
+  22:	3001      	adds	r0, #1
+  24:	9000      	str	r0, [sp, #0]
+  26:	e7f2      	b.n	e <loop_count_check+0xe>
+  28:	9801      	ldr	r0, [sp, #4]
+  2a:	9902      	ldr	r1, [sp, #8]
+  2c:	4288      	cmp	r0, r1
+  2e:	d103      	bne.n	38 <loop_count_check+0x38>
+  30:	e7ff      	b.n	32 <loop_count_check+0x32>
+  32:	2001      	movs	r0, #1
+  34:	9004      	str	r0, [sp, #16]
+  36:	e002      	b.n	3e <loop_count_check+0x3e>
+  38:	2000      	movs	r0, #0
+  3a:	9004      	str	r0, [sp, #16]
+  3c:	e7ff      	b.n	3e <loop_count_check+0x3e>
+  3e:	9804      	ldr	r0, [sp, #16]
+  40:	b005      	add	sp, #20
+  42:	4770      	bx	lr

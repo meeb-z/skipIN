@@ -1,0 +1,17 @@
+
+build/compare_constant_time_gcchard_cortex-m3_O3.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <compare_constant_time>:
+   0:	4048      	eors	r0, r1
+   2:	ea40 4010 	orr.w	r0, r0, r0, lsr #16
+   6:	ea40 2010 	orr.w	r0, r0, r0, lsr #8
+   a:	ea40 1010 	orr.w	r0, r0, r0, lsr #4
+   e:	ea40 0090 	orr.w	r0, r0, r0, lsr #2
+  12:	ea40 0050 	orr.w	r0, r0, r0, lsr #1
+  16:	43c0      	mvns	r0, r0
+  18:	f000 0001 	and.w	r0, r0, #1
+  1c:	4770      	bx	lr
+  1e:	bf00      	nop

@@ -1,0 +1,34 @@
+
+build/compare_constant_time_clang_cortex-m4_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <compare_constant_time>:
+   0:	b083      	sub	sp, #12
+   2:	9002      	str	r0, [sp, #8]
+   4:	9101      	str	r1, [sp, #4]
+   6:	9802      	ldr	r0, [sp, #8]
+   8:	9901      	ldr	r1, [sp, #4]
+   a:	4048      	eors	r0, r1
+   c:	9000      	str	r0, [sp, #0]
+   e:	9800      	ldr	r0, [sp, #0]
+  10:	ea40 4010 	orr.w	r0, r0, r0, lsr #16
+  14:	9000      	str	r0, [sp, #0]
+  16:	9800      	ldr	r0, [sp, #0]
+  18:	ea40 2010 	orr.w	r0, r0, r0, lsr #8
+  1c:	9000      	str	r0, [sp, #0]
+  1e:	9800      	ldr	r0, [sp, #0]
+  20:	ea40 1010 	orr.w	r0, r0, r0, lsr #4
+  24:	9000      	str	r0, [sp, #0]
+  26:	9800      	ldr	r0, [sp, #0]
+  28:	ea40 0090 	orr.w	r0, r0, r0, lsr #2
+  2c:	9000      	str	r0, [sp, #0]
+  2e:	9800      	ldr	r0, [sp, #0]
+  30:	ea40 0050 	orr.w	r0, r0, r0, lsr #1
+  34:	9000      	str	r0, [sp, #0]
+  36:	9900      	ldr	r1, [sp, #0]
+  38:	2001      	movs	r0, #1
+  3a:	4388      	bics	r0, r1
+  3c:	b003      	add	sp, #12
+  3e:	4770      	bx	lr

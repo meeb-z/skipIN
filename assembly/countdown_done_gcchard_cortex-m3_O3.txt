@@ -1,0 +1,21 @@
+
+build/countdown_done_gcchard_cortex-m3_O3.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <countdown_done>:
+   0:	4288      	cmp	r0, r1
+   2:	4603      	mov	r3, r0
+   4:	bfb4      	ite	lt
+   6:	2000      	movlt	r0, #0
+   8:	2001      	movge	r0, #1
+   a:	460a      	mov	r2, r1
+   c:	4293      	cmp	r3, r2
+   e:	bfac      	ite	ge
+  10:	2300      	movge	r3, #0
+  12:	2301      	movlt	r3, #1
+  14:	4283      	cmp	r3, r0
+  16:	d000      	beq.n	1a <countdown_done+0x1a>
+  18:	4770      	bx	lr
+  1a:	deff      	udf	#255	@ 0xff

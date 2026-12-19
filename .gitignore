@@ -3,3 +3,10 @@ build/
 __pycache__/
 *.pyc
 .vscode/
+
+tune_test/
+*.bak
+asm_check.zip
+skipsim_original.py
+skipsim.py.before_baseline_fix
+patch_skipsim.py

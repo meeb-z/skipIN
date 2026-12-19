@@ -1,0 +1,31 @@
+
+build/or_check_gcchard_cortex-m3_O1.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <or_check>:
+   0:	460b      	mov	r3, r1
+   2:	2922      	cmp	r1, #34	@ 0x22
+   4:	bf14      	ite	ne
+   6:	2100      	movne	r1, #0
+   8:	2101      	moveq	r1, #1
+   a:	3b22      	subs	r3, #34	@ 0x22
+   c:	bf18      	it	ne
+   e:	2301      	movne	r3, #1
+  10:	428b      	cmp	r3, r1
+  12:	d00b      	beq.n	2c <or_check+0x2c>
+  14:	4603      	mov	r3, r0
+  16:	2811      	cmp	r0, #17
+  18:	bf14      	ite	ne
+  1a:	2000      	movne	r0, #0
+  1c:	2001      	moveq	r0, #1
+  1e:	3b11      	subs	r3, #17
+  20:	bf18      	it	ne
+  22:	2301      	movne	r3, #1
+  24:	4283      	cmp	r3, r0
+  26:	d002      	beq.n	2e <or_check+0x2e>
+  28:	4308      	orrs	r0, r1
+  2a:	4770      	bx	lr
+  2c:	deff      	udf	#255	@ 0xff
+  2e:	deff      	udf	#255	@ 0xff

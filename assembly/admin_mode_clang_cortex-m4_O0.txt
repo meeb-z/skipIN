@@ -1,0 +1,27 @@
+
+build/admin_mode_clang_cortex-m4_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <admin_mode>:
+   0:	b083      	sub	sp, #12
+   2:	9001      	str	r0, [sp, #4]
+   4:	9100      	str	r1, [sp, #0]
+   6:	9801      	ldr	r0, [sp, #4]
+   8:	2803      	cmp	r0, #3
+   a:	d107      	bne.n	1c <admin_mode+0x1c>
+   c:	e7ff      	b.n	e <admin_mode+0xe>
+   e:	9800      	ldr	r0, [sp, #0]
+  10:	b118      	cbz	r0, 1a <admin_mode+0x1a>
+  12:	e7ff      	b.n	14 <admin_mode+0x14>
+  14:	2001      	movs	r0, #1
+  16:	9002      	str	r0, [sp, #8]
+  18:	e003      	b.n	22 <admin_mode+0x22>
+  1a:	e7ff      	b.n	1c <admin_mode+0x1c>
+  1c:	2000      	movs	r0, #0
+  1e:	9002      	str	r0, [sp, #8]
+  20:	e7ff      	b.n	22 <admin_mode+0x22>
+  22:	9802      	ldr	r0, [sp, #8]
+  24:	b003      	add	sp, #12
+  26:	4770      	bx	lr

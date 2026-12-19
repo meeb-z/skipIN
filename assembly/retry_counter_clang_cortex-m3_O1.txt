@@ -1,0 +1,16 @@
+
+build/retry_counter_clang_cortex-m3_O1.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <retry_counter>:
+   0:	2803      	cmp	r0, #3
+   2:	f04f 0000 	mov.w	r0, #0
+   6:	bfb8      	it	lt
+   8:	2001      	movlt	r0, #1
+   a:	2900      	cmp	r1, #0
+   c:	bf18      	it	ne
+   e:	2101      	movne	r1, #1
+  10:	4008      	ands	r0, r1
+  12:	4770      	bx	lr

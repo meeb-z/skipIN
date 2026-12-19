@@ -1,0 +1,24 @@
+
+build/magic_success_clang_cortex-m4_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <magic_success>:
+   0:	b083      	sub	sp, #12
+   2:	9001      	str	r0, [sp, #4]
+   4:	9100      	str	r1, [sp, #0]
+   6:	9801      	ldr	r0, [sp, #4]
+   8:	9900      	ldr	r1, [sp, #0]
+   a:	4288      	cmp	r0, r1
+   c:	d104      	bne.n	18 <magic_success+0x18>
+   e:	e7ff      	b.n	10 <magic_success+0x10>
+  10:	f04f 305a 	mov.w	r0, #1515870810	@ 0x5a5a5a5a
+  14:	9002      	str	r0, [sp, #8]
+  16:	e002      	b.n	1e <magic_success+0x1e>
+  18:	2000      	movs	r0, #0
+  1a:	9002      	str	r0, [sp, #8]
+  1c:	e7ff      	b.n	1e <magic_success+0x1e>
+  1e:	9802      	ldr	r0, [sp, #8]
+  20:	b003      	add	sp, #12
+  22:	4770      	bx	lr

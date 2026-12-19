@@ -1,0 +1,15 @@
+
+build/lockout_check_gcc_cortex-m3_O3.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <lockout_check>:
+   0:	2804      	cmp	r0, #4
+   2:	bfd8      	it	le
+   4:	2900      	cmple	r1, #0
+   6:	bf0c      	ite	eq
+   8:	2001      	moveq	r0, #1
+   a:	2000      	movne	r0, #0
+   c:	4770      	bx	lr
+   e:	bf00      	nop

@@ -1,0 +1,20 @@
+
+build/boot_verify_ok_gcchard_cortex-m3_O1.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <boot_verify_ok>:
+   0:	4603      	mov	r3, r0
+   2:	f645 225a 	movw	r2, #23130	@ 0x5a5a
+   6:	4290      	cmp	r0, r2
+   8:	bf14      	ite	ne
+   a:	2000      	movne	r0, #0
+   c:	2001      	moveq	r0, #1
+   e:	1a9b      	subs	r3, r3, r2
+  10:	bf18      	it	ne
+  12:	2301      	movne	r3, #1
+  14:	4283      	cmp	r3, r0
+  16:	d000      	beq.n	1a <boot_verify_ok+0x1a>
+  18:	4770      	bx	lr
+  1a:	deff      	udf	#255	@ 0xff

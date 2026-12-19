@@ -1,0 +1,29 @@
+
+build/retry_counter_clang_cortex-m4_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <retry_counter>:
+   0:	b083      	sub	sp, #12
+   2:	9001      	str	r0, [sp, #4]
+   4:	9100      	str	r1, [sp, #0]
+   6:	9801      	ldr	r0, [sp, #4]
+   8:	2803      	cmp	r0, #3
+   a:	db03      	blt.n	14 <retry_counter+0x14>
+   c:	e7ff      	b.n	e <retry_counter+0xe>
+   e:	2000      	movs	r0, #0
+  10:	9002      	str	r0, [sp, #8]
+  12:	e008      	b.n	26 <retry_counter+0x26>
+  14:	9800      	ldr	r0, [sp, #0]
+  16:	b118      	cbz	r0, 20 <retry_counter+0x20>
+  18:	e7ff      	b.n	1a <retry_counter+0x1a>
+  1a:	2001      	movs	r0, #1
+  1c:	9002      	str	r0, [sp, #8]
+  1e:	e002      	b.n	26 <retry_counter+0x26>
+  20:	2000      	movs	r0, #0
+  22:	9002      	str	r0, [sp, #8]
+  24:	e7ff      	b.n	26 <retry_counter+0x26>
+  26:	9802      	ldr	r0, [sp, #8]
+  28:	b003      	add	sp, #12
+  2a:	4770      	bx	lr

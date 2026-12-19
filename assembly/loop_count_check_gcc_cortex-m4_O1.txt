@@ -1,0 +1,20 @@
+
+build/loop_count_check_gcc_cortex-m4_O1.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <loop_count_check>:
+   0:	2800      	cmp	r0, #0
+   2:	dd08      	ble.n	16 <loop_count_check+0x16>
+   4:	2300      	movs	r3, #0
+   6:	3301      	adds	r3, #1
+   8:	4298      	cmp	r0, r3
+   a:	d1fc      	bne.n	6 <loop_count_check+0x6>
+   c:	4281      	cmp	r1, r0
+   e:	bf14      	ite	ne
+  10:	2000      	movne	r0, #0
+  12:	2001      	moveq	r0, #1
+  14:	4770      	bx	lr
+  16:	2000      	movs	r0, #0
+  18:	e7f8      	b.n	c <loop_count_check+0xc>

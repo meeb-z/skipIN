@@ -1,0 +1,26 @@
+
+build/two_factor_gcchard_cortex-m4_O3.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <two_factor>:
+   0:	f1a1 0201 	sub.w	r2, r1, #1
+   4:	fab2 f282 	clz	r2, r2
+   8:	3901      	subs	r1, #1
+   a:	ea4f 1252 	mov.w	r2, r2, lsr #5
+   e:	bf18      	it	ne
+  10:	2101      	movne	r1, #1
+  12:	4291      	cmp	r1, r2
+  14:	d00d      	beq.n	32 <two_factor+0x32>
+  16:	f1a0 0301 	sub.w	r3, r0, #1
+  1a:	fab3 f383 	clz	r3, r3
+  1e:	3801      	subs	r0, #1
+  20:	ea4f 1353 	mov.w	r3, r3, lsr #5
+  24:	bf18      	it	ne
+  26:	2001      	movne	r0, #1
+  28:	4298      	cmp	r0, r3
+  2a:	d002      	beq.n	32 <two_factor+0x32>
+  2c:	ea02 0003 	and.w	r0, r2, r3
+  30:	4770      	bx	lr
+  32:	deff      	udf	#255	@ 0xff

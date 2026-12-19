@@ -1,0 +1,15 @@
+
+build/lock_state_ready_gcc_cortex-m4_O2.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <lock_state_ready>:
+   0:	2955      	cmp	r1, #85	@ 0x55
+   2:	bf08      	it	eq
+   4:	2802      	cmpeq	r0, #2
+   6:	bf0c      	ite	eq
+   8:	2001      	moveq	r0, #1
+   a:	2000      	movne	r0, #0
+   c:	4770      	bx	lr
+   e:	bf00      	nop

@@ -1,0 +1,15 @@
+
+build/lockout_check_clang_cortex-m4_O1.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <lockout_check>:
+   0:	fab1 f181 	clz	r1, r1
+   4:	2805      	cmp	r0, #5
+   6:	f04f 0000 	mov.w	r0, #0
+   a:	ea4f 1151 	mov.w	r1, r1, lsr #5
+   e:	bfb8      	it	lt
+  10:	2001      	movlt	r0, #1
+  12:	4008      	ands	r0, r1
+  14:	4770      	bx	lr

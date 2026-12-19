@@ -1,0 +1,27 @@
+
+build/or_check_clang_cortex-m3_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <or_check>:
+   0:	b083      	sub	sp, #12
+   2:	9001      	str	r0, [sp, #4]
+   4:	9100      	str	r1, [sp, #0]
+   6:	9801      	ldr	r0, [sp, #4]
+   8:	2811      	cmp	r0, #17
+   a:	d004      	beq.n	16 <or_check+0x16>
+   c:	e7ff      	b.n	e <or_check+0xe>
+   e:	9800      	ldr	r0, [sp, #0]
+  10:	2822      	cmp	r0, #34	@ 0x22
+  12:	d103      	bne.n	1c <or_check+0x1c>
+  14:	e7ff      	b.n	16 <or_check+0x16>
+  16:	2001      	movs	r0, #1
+  18:	9002      	str	r0, [sp, #8]
+  1a:	e002      	b.n	22 <or_check+0x22>
+  1c:	2000      	movs	r0, #0
+  1e:	9002      	str	r0, [sp, #8]
+  20:	e7ff      	b.n	22 <or_check+0x22>
+  22:	9802      	ldr	r0, [sp, #8]
+  24:	b003      	add	sp, #12
+  26:	4770      	bx	lr

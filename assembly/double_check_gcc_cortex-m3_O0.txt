@@ -1,0 +1,28 @@
+
+build/double_check_gcc_cortex-m3_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <double_check>:
+   0:	b480      	push	{r7}
+   2:	b083      	sub	sp, #12
+   4:	af00      	add	r7, sp, #0
+   6:	6078      	str	r0, [r7, #4]
+   8:	6039      	str	r1, [r7, #0]
+   a:	687a      	ldr	r2, [r7, #4]
+   c:	683b      	ldr	r3, [r7, #0]
+   e:	429a      	cmp	r2, r3
+  10:	d105      	bne.n	1e <double_check+0x1e>
+  12:	687a      	ldr	r2, [r7, #4]
+  14:	683b      	ldr	r3, [r7, #0]
+  16:	429a      	cmp	r2, r3
+  18:	d101      	bne.n	1e <double_check+0x1e>
+  1a:	2301      	movs	r3, #1
+  1c:	e000      	b.n	20 <double_check+0x20>
+  1e:	2300      	movs	r3, #0
+  20:	4618      	mov	r0, r3
+  22:	370c      	adds	r7, #12
+  24:	46bd      	mov	sp, r7
+  26:	bc80      	pop	{r7}
+  28:	4770      	bx	lr

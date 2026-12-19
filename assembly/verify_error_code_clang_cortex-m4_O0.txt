@@ -1,0 +1,21 @@
+
+build/verify_error_code_clang_cortex-m4_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <verify_error_code>:
+   0:	b082      	sub	sp, #8
+   2:	9000      	str	r0, [sp, #0]
+   4:	9800      	ldr	r0, [sp, #0]
+   6:	b118      	cbz	r0, 10 <verify_error_code+0x10>
+   8:	e7ff      	b.n	a <verify_error_code+0xa>
+   a:	2000      	movs	r0, #0
+   c:	9001      	str	r0, [sp, #4]
+   e:	e002      	b.n	16 <verify_error_code+0x16>
+  10:	2001      	movs	r0, #1
+  12:	9001      	str	r0, [sp, #4]
+  14:	e7ff      	b.n	16 <verify_error_code+0x16>
+  16:	9801      	ldr	r0, [sp, #4]
+  18:	b002      	add	sp, #8
+  1a:	4770      	bx	lr

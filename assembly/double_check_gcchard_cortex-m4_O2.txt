@@ -1,0 +1,19 @@
+
+build/double_check_gcchard_cortex-m4_O2.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <double_check>:
+   0:	4603      	mov	r3, r0
+   2:	1a40      	subs	r0, r0, r1
+   4:	460a      	mov	r2, r1
+   6:	fab0 f080 	clz	r0, r0
+   a:	1a9b      	subs	r3, r3, r2
+   c:	ea4f 1050 	mov.w	r0, r0, lsr #5
+  10:	bf18      	it	ne
+  12:	2301      	movne	r3, #1
+  14:	4283      	cmp	r3, r0
+  16:	d000      	beq.n	1a <double_check+0x1a>
+  18:	4770      	bx	lr
+  1a:	deff      	udf	#255	@ 0xff

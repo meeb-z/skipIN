@@ -1,0 +1,51 @@
+
+build/three_cond_and_gcchard_cortex-m3_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <three_cond_and>:
+   0:	b480      	push	{r7}
+   2:	b085      	sub	sp, #20
+   4:	af00      	add	r7, sp, #0
+   6:	60f8      	str	r0, [r7, #12]
+   8:	60b9      	str	r1, [r7, #8]
+   a:	607a      	str	r2, [r7, #4]
+   c:	68fb      	ldr	r3, [r7, #12]
+   e:	68fa      	ldr	r2, [r7, #12]
+  10:	2a01      	cmp	r2, #1
+  12:	d112      	bne.n	3a <three_cond_and+0x3a>
+  14:	2b01      	cmp	r3, #1
+  16:	d000      	beq.n	1a <three_cond_and+0x1a>
+  18:	deff      	udf	#255	@ 0xff
+  1a:	68bb      	ldr	r3, [r7, #8]
+  1c:	68ba      	ldr	r2, [r7, #8]
+  1e:	2a02      	cmp	r2, #2
+  20:	d10e      	bne.n	40 <three_cond_and+0x40>
+  22:	2b02      	cmp	r3, #2
+  24:	d000      	beq.n	28 <three_cond_and+0x28>
+  26:	deff      	udf	#255	@ 0xff
+  28:	687b      	ldr	r3, [r7, #4]
+  2a:	687a      	ldr	r2, [r7, #4]
+  2c:	2a03      	cmp	r2, #3
+  2e:	d10a      	bne.n	46 <three_cond_and+0x46>
+  30:	2b03      	cmp	r3, #3
+  32:	d000      	beq.n	36 <three_cond_and+0x36>
+  34:	deff      	udf	#255	@ 0xff
+  36:	2301      	movs	r3, #1
+  38:	e009      	b.n	4e <three_cond_and+0x4e>
+  3a:	2b01      	cmp	r3, #1
+  3c:	d106      	bne.n	4c <three_cond_and+0x4c>
+  3e:	deff      	udf	#255	@ 0xff
+  40:	2b02      	cmp	r3, #2
+  42:	d103      	bne.n	4c <three_cond_and+0x4c>
+  44:	deff      	udf	#255	@ 0xff
+  46:	2b03      	cmp	r3, #3
+  48:	d100      	bne.n	4c <three_cond_and+0x4c>
+  4a:	deff      	udf	#255	@ 0xff
+  4c:	2300      	movs	r3, #0
+  4e:	4618      	mov	r0, r3
+  50:	3714      	adds	r7, #20
+  52:	46bd      	mov	sp, r7
+  54:	bc80      	pop	{r7}
+  56:	4770      	bx	lr

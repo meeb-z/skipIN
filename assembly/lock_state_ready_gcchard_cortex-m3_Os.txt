@@ -1,0 +1,28 @@
+
+build/lock_state_ready_gcchard_cortex-m3_Os.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <lock_state_ready>:
+   0:	f1a1 0c55 	sub.w	ip, r1, #85	@ 0x55
+   4:	460b      	mov	r3, r1
+   6:	f1dc 0100 	rsbs	r1, ip, #0
+   a:	eb41 010c 	adc.w	r1, r1, ip
+   e:	3b55      	subs	r3, #85	@ 0x55
+  10:	bf18      	it	ne
+  12:	2301      	movne	r3, #1
+  14:	428b      	cmp	r3, r1
+  16:	d100      	bne.n	1a <lock_state_ready+0x1a>
+  18:	deff      	udf	#255	@ 0xff
+  1a:	1e82      	subs	r2, r0, #2
+  1c:	4603      	mov	r3, r0
+  1e:	4250      	negs	r0, r2
+  20:	4150      	adcs	r0, r2
+  22:	3b02      	subs	r3, #2
+  24:	bf18      	it	ne
+  26:	2301      	movne	r3, #1
+  28:	4283      	cmp	r3, r0
+  2a:	d0f5      	beq.n	18 <lock_state_ready+0x18>
+  2c:	4008      	ands	r0, r1
+  2e:	4770      	bx	lr

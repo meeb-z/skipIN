@@ -1,0 +1,29 @@
+
+build/admin_mode_gcchard_cortex-m3_O1.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <admin_mode>:
+   0:	460b      	mov	r3, r1
+   2:	3900      	subs	r1, #0
+   4:	bf18      	it	ne
+   6:	2101      	movne	r1, #1
+   8:	fab3 f383 	clz	r3, r3
+   c:	095b      	lsrs	r3, r3, #5
+   e:	428b      	cmp	r3, r1
+  10:	d00b      	beq.n	2a <admin_mode+0x2a>
+  12:	4603      	mov	r3, r0
+  14:	2803      	cmp	r0, #3
+  16:	bf14      	ite	ne
+  18:	2000      	movne	r0, #0
+  1a:	2001      	moveq	r0, #1
+  1c:	3b03      	subs	r3, #3
+  1e:	bf18      	it	ne
+  20:	2301      	movne	r3, #1
+  22:	4283      	cmp	r3, r0
+  24:	d002      	beq.n	2c <admin_mode+0x2c>
+  26:	4008      	ands	r0, r1
+  28:	4770      	bx	lr
+  2a:	deff      	udf	#255	@ 0xff
+  2c:	deff      	udf	#255	@ 0xff

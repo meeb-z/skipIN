@@ -1,0 +1,30 @@
+
+build/double_check_clang_cortex-m4_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <double_check>:
+   0:	b083      	sub	sp, #12
+   2:	9001      	str	r0, [sp, #4]
+   4:	9100      	str	r1, [sp, #0]
+   6:	9801      	ldr	r0, [sp, #4]
+   8:	9900      	ldr	r1, [sp, #0]
+   a:	4288      	cmp	r0, r1
+   c:	d109      	bne.n	22 <double_check+0x22>
+   e:	e7ff      	b.n	10 <double_check+0x10>
+  10:	9801      	ldr	r0, [sp, #4]
+  12:	9900      	ldr	r1, [sp, #0]
+  14:	4288      	cmp	r0, r1
+  16:	d103      	bne.n	20 <double_check+0x20>
+  18:	e7ff      	b.n	1a <double_check+0x1a>
+  1a:	2001      	movs	r0, #1
+  1c:	9002      	str	r0, [sp, #8]
+  1e:	e003      	b.n	28 <double_check+0x28>
+  20:	e7ff      	b.n	22 <double_check+0x22>
+  22:	2000      	movs	r0, #0
+  24:	9002      	str	r0, [sp, #8]
+  26:	e7ff      	b.n	28 <double_check+0x28>
+  28:	9802      	ldr	r0, [sp, #8]
+  2a:	b003      	add	sp, #12
+  2c:	4770      	bx	lr

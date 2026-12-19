@@ -1,0 +1,25 @@
+
+build/debug_allowed_clang_cortex-m3_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <debug_allowed>:
+   0:	b083      	sub	sp, #12
+   2:	9001      	str	r0, [sp, #4]
+   4:	9100      	str	r1, [sp, #0]
+   6:	9801      	ldr	r0, [sp, #4]
+   8:	b930      	cbnz	r0, 18 <debug_allowed+0x18>
+   a:	e7ff      	b.n	c <debug_allowed+0xc>
+   c:	9800      	ldr	r0, [sp, #0]
+   e:	b118      	cbz	r0, 18 <debug_allowed+0x18>
+  10:	e7ff      	b.n	12 <debug_allowed+0x12>
+  12:	2001      	movs	r0, #1
+  14:	9002      	str	r0, [sp, #8]
+  16:	e002      	b.n	1e <debug_allowed+0x1e>
+  18:	2000      	movs	r0, #0
+  1a:	9002      	str	r0, [sp, #8]
+  1c:	e7ff      	b.n	1e <debug_allowed+0x1e>
+  1e:	9802      	ldr	r0, [sp, #8]
+  20:	b003      	add	sp, #12
+  22:	4770      	bx	lr

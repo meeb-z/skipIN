@@ -1,0 +1,12 @@
+
+build/boot_verify_ok_clang_cortex-m4_O2.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <boot_verify_ok>:
+   0:	f645 215a 	movw	r1, #23130	@ 0x5a5a
+   4:	1a40      	subs	r0, r0, r1
+   6:	fab0 f080 	clz	r0, r0
+   a:	0940      	lsrs	r0, r0, #5
+   c:	4770      	bx	lr

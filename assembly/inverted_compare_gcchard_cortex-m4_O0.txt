@@ -1,0 +1,80 @@
+
+build/inverted_compare_gcchard_cortex-m4_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <inverted_compare>:
+   0:	b480      	push	{r7}
+   2:	b085      	sub	sp, #20
+   4:	af00      	add	r7, sp, #0
+   6:	6078      	str	r0, [r7, #4]
+   8:	6039      	str	r1, [r7, #0]
+   a:	687b      	ldr	r3, [r7, #4]
+   c:	4618      	mov	r0, r3
+   e:	683b      	ldr	r3, [r7, #0]
+  10:	4619      	mov	r1, r3
+  12:	687a      	ldr	r2, [r7, #4]
+  14:	683b      	ldr	r3, [r7, #0]
+  16:	429a      	cmp	r2, r3
+  18:	bf0c      	ite	eq
+  1a:	2301      	moveq	r3, #1
+  1c:	2300      	movne	r3, #0
+  1e:	b2db      	uxtb	r3, r3
+  20:	4288      	cmp	r0, r1
+  22:	bf14      	ite	ne
+  24:	2201      	movne	r2, #1
+  26:	2200      	moveq	r2, #0
+  28:	b2d2      	uxtb	r2, r2
+  2a:	4293      	cmp	r3, r2
+  2c:	d100      	bne.n	30 <inverted_compare+0x30>
+  2e:	deff      	udf	#255	@ 0xff
+  30:	60fb      	str	r3, [r7, #12]
+  32:	687b      	ldr	r3, [r7, #4]
+  34:	4618      	mov	r0, r3
+  36:	683b      	ldr	r3, [r7, #0]
+  38:	4619      	mov	r1, r3
+  3a:	687a      	ldr	r2, [r7, #4]
+  3c:	683b      	ldr	r3, [r7, #0]
+  3e:	429a      	cmp	r2, r3
+  40:	bf14      	ite	ne
+  42:	2301      	movne	r3, #1
+  44:	2300      	moveq	r3, #0
+  46:	b2db      	uxtb	r3, r3
+  48:	4288      	cmp	r0, r1
+  4a:	bf0c      	ite	eq
+  4c:	2201      	moveq	r2, #1
+  4e:	2200      	movne	r2, #0
+  50:	b2d2      	uxtb	r2, r2
+  52:	4293      	cmp	r3, r2
+  54:	d100      	bne.n	58 <inverted_compare+0x58>
+  56:	deff      	udf	#255	@ 0xff
+  58:	60bb      	str	r3, [r7, #8]
+  5a:	68fb      	ldr	r3, [r7, #12]
+  5c:	68fa      	ldr	r2, [r7, #12]
+  5e:	2a00      	cmp	r2, #0
+  60:	d00b      	beq.n	7a <inverted_compare+0x7a>
+  62:	2b00      	cmp	r3, #0
+  64:	d100      	bne.n	68 <inverted_compare+0x68>
+  66:	deff      	udf	#255	@ 0xff
+  68:	68bb      	ldr	r3, [r7, #8]
+  6a:	68ba      	ldr	r2, [r7, #8]
+  6c:	2a00      	cmp	r2, #0
+  6e:	d107      	bne.n	80 <inverted_compare+0x80>
+  70:	2b00      	cmp	r3, #0
+  72:	d000      	beq.n	76 <inverted_compare+0x76>
+  74:	deff      	udf	#255	@ 0xff
+  76:	2301      	movs	r3, #1
+  78:	e006      	b.n	88 <inverted_compare+0x88>
+  7a:	2b00      	cmp	r3, #0
+  7c:	d003      	beq.n	86 <inverted_compare+0x86>
+  7e:	deff      	udf	#255	@ 0xff
+  80:	2b00      	cmp	r3, #0
+  82:	d100      	bne.n	86 <inverted_compare+0x86>
+  84:	deff      	udf	#255	@ 0xff
+  86:	2300      	movs	r3, #0
+  88:	4618      	mov	r0, r3
+  8a:	3714      	adds	r7, #20
+  8c:	46bd      	mov	sp, r7
+  8e:	bc80      	pop	{r7}
+  90:	4770      	bx	lr

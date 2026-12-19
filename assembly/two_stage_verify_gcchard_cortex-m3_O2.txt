@@ -1,0 +1,26 @@
+
+build/two_stage_verify_gcchard_cortex-m3_O2.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <two_stage_verify>:
+   0:	f1a1 0c55 	sub.w	ip, r1, #85	@ 0x55
+   4:	fabc fc8c 	clz	ip, ip
+   8:	3955      	subs	r1, #85	@ 0x55
+   a:	bf18      	it	ne
+   c:	2101      	movne	r1, #1
+   e:	ea4f 1c5c 	mov.w	ip, ip, lsr #5
+  12:	4561      	cmp	r1, ip
+  14:	d00d      	beq.n	32 <two_stage_verify+0x32>
+  16:	f1a0 02aa 	sub.w	r2, r0, #170	@ 0xaa
+  1a:	fab2 f282 	clz	r2, r2
+  1e:	f1b0 03aa 	subs.w	r3, r0, #170	@ 0xaa
+  22:	bf18      	it	ne
+  24:	2301      	movne	r3, #1
+  26:	0952      	lsrs	r2, r2, #5
+  28:	4293      	cmp	r3, r2
+  2a:	d002      	beq.n	32 <two_stage_verify+0x32>
+  2c:	ea0c 0002 	and.w	r0, ip, r2
+  30:	4770      	bx	lr
+  32:	deff      	udf	#255	@ 0xff

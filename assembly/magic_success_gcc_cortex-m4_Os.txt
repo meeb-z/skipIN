@@ -1,0 +1,12 @@
+
+build/magic_success_gcc_cortex-m4_Os.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <magic_success>:
+   0:	4288      	cmp	r0, r1
+   2:	bf0c      	ite	eq
+   4:	f04f 305a 	moveq.w	r0, #1515870810	@ 0x5a5a5a5a
+   8:	2000      	movne	r0, #0
+   a:	4770      	bx	lr

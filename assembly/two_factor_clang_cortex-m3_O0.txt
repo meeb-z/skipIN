@@ -1,0 +1,27 @@
+
+build/two_factor_clang_cortex-m3_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <two_factor>:
+   0:	b083      	sub	sp, #12
+   2:	9001      	str	r0, [sp, #4]
+   4:	9100      	str	r1, [sp, #0]
+   6:	9801      	ldr	r0, [sp, #4]
+   8:	2801      	cmp	r0, #1
+   a:	d107      	bne.n	1c <two_factor+0x1c>
+   c:	e7ff      	b.n	e <two_factor+0xe>
+   e:	9800      	ldr	r0, [sp, #0]
+  10:	2801      	cmp	r0, #1
+  12:	d103      	bne.n	1c <two_factor+0x1c>
+  14:	e7ff      	b.n	16 <two_factor+0x16>
+  16:	2001      	movs	r0, #1
+  18:	9002      	str	r0, [sp, #8]
+  1a:	e002      	b.n	22 <two_factor+0x22>
+  1c:	2000      	movs	r0, #0
+  1e:	9002      	str	r0, [sp, #8]
+  20:	e7ff      	b.n	22 <two_factor+0x22>
+  22:	9802      	ldr	r0, [sp, #8]
+  24:	b003      	add	sp, #12
+  26:	4770      	bx	lr

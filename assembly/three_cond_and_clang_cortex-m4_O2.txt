@@ -1,0 +1,15 @@
+
+build/three_cond_and_clang_cortex-m4_O2.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <three_cond_and>:
+   0:	f080 0001 	eor.w	r0, r0, #1
+   4:	f081 0102 	eor.w	r1, r1, #2
+   8:	4308      	orrs	r0, r1
+   a:	f082 0103 	eor.w	r1, r2, #3
+   e:	4308      	orrs	r0, r1
+  10:	fab0 f080 	clz	r0, r0
+  14:	0940      	lsrs	r0, r0, #5
+  16:	4770      	bx	lr

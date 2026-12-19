@@ -1,0 +1,47 @@
+
+build/range_check_gcchard_cortex-m4_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <range_check>:
+   0:	b480      	push	{r7}
+   2:	b085      	sub	sp, #20
+   4:	af00      	add	r7, sp, #0
+   6:	60f8      	str	r0, [r7, #12]
+   8:	60b9      	str	r1, [r7, #8]
+   a:	607a      	str	r2, [r7, #4]
+   c:	68fb      	ldr	r3, [r7, #12]
+   e:	461a      	mov	r2, r3
+  10:	68bb      	ldr	r3, [r7, #8]
+  12:	68f8      	ldr	r0, [r7, #12]
+  14:	68b9      	ldr	r1, [r7, #8]
+  16:	4288      	cmp	r0, r1
+  18:	db0e      	blt.n	38 <range_check+0x38>
+  1a:	429a      	cmp	r2, r3
+  1c:	da00      	bge.n	20 <range_check+0x20>
+  1e:	deff      	udf	#255	@ 0xff
+  20:	68fb      	ldr	r3, [r7, #12]
+  22:	461a      	mov	r2, r3
+  24:	687b      	ldr	r3, [r7, #4]
+  26:	68f8      	ldr	r0, [r7, #12]
+  28:	6879      	ldr	r1, [r7, #4]
+  2a:	4288      	cmp	r0, r1
+  2c:	dc07      	bgt.n	3e <range_check+0x3e>
+  2e:	429a      	cmp	r2, r3
+  30:	dd00      	ble.n	34 <range_check+0x34>
+  32:	deff      	udf	#255	@ 0xff
+  34:	2301      	movs	r3, #1
+  36:	e006      	b.n	46 <range_check+0x46>
+  38:	429a      	cmp	r2, r3
+  3a:	db03      	blt.n	44 <range_check+0x44>
+  3c:	deff      	udf	#255	@ 0xff
+  3e:	429a      	cmp	r2, r3
+  40:	dc00      	bgt.n	44 <range_check+0x44>
+  42:	deff      	udf	#255	@ 0xff
+  44:	2300      	movs	r3, #0
+  46:	4618      	mov	r0, r3
+  48:	3714      	adds	r7, #20
+  4a:	46bd      	mov	sp, r7
+  4c:	bc80      	pop	{r7}
+  4e:	4770      	bx	lr

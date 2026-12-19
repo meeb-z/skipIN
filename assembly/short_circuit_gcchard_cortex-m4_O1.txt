@@ -1,0 +1,39 @@
+
+build/short_circuit_gcchard_cortex-m4_O1.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <short_circuit>:
+   0:	4603      	mov	r3, r0
+   2:	2801      	cmp	r0, #1
+   4:	d005      	beq.n	12 <short_circuit+0x12>
+   6:	2b01      	cmp	r3, #1
+   8:	bf18      	it	ne
+   a:	2000      	movne	r0, #0
+   c:	d000      	beq.n	10 <short_circuit+0x10>
+   e:	4770      	bx	lr
+  10:	deff      	udf	#255	@ 0xff
+  12:	2b01      	cmp	r3, #1
+  14:	d10f      	bne.n	36 <short_circuit+0x36>
+  16:	460b      	mov	r3, r1
+  18:	2902      	cmp	r1, #2
+  1a:	d00d      	beq.n	38 <short_circuit+0x38>
+  1c:	2b02      	cmp	r3, #2
+  1e:	d00e      	beq.n	3e <short_circuit+0x3e>
+  20:	4613      	mov	r3, r2
+  22:	2a03      	cmp	r2, #3
+  24:	bf14      	ite	ne
+  26:	2000      	movne	r0, #0
+  28:	2001      	moveq	r0, #1
+  2a:	3b03      	subs	r3, #3
+  2c:	bf18      	it	ne
+  2e:	2301      	movne	r3, #1
+  30:	4283      	cmp	r3, r0
+  32:	d1ec      	bne.n	e <short_circuit+0xe>
+  34:	deff      	udf	#255	@ 0xff
+  36:	deff      	udf	#255	@ 0xff
+  38:	2b02      	cmp	r3, #2
+  3a:	d0e8      	beq.n	e <short_circuit+0xe>
+  3c:	deff      	udf	#255	@ 0xff
+  3e:	deff      	udf	#255	@ 0xff

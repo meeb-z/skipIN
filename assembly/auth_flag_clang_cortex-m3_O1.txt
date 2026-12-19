@@ -1,0 +1,11 @@
+
+build/auth_flag_clang_cortex-m3_O1.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <auth_flag>:
+   0:	38a5      	subs	r0, #165	@ 0xa5
+   2:	fab0 f080 	clz	r0, r0
+   6:	0940      	lsrs	r0, r0, #5
+   8:	4770      	bx	lr

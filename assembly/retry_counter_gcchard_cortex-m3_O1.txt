@@ -1,0 +1,30 @@
+
+build/retry_counter_gcchard_cortex-m3_O1.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <retry_counter>:
+   0:	460b      	mov	r3, r1
+   2:	3900      	subs	r1, #0
+   4:	bf18      	it	ne
+   6:	2101      	movne	r1, #1
+   8:	fab3 f383 	clz	r3, r3
+   c:	095b      	lsrs	r3, r3, #5
+   e:	428b      	cmp	r3, r1
+  10:	d00c      	beq.n	2c <retry_counter+0x2c>
+  12:	4603      	mov	r3, r0
+  14:	2802      	cmp	r0, #2
+  16:	bfcc      	ite	gt
+  18:	2000      	movgt	r0, #0
+  1a:	2001      	movle	r0, #1
+  1c:	2b02      	cmp	r3, #2
+  1e:	bfd4      	ite	le
+  20:	2300      	movle	r3, #0
+  22:	2301      	movgt	r3, #1
+  24:	4283      	cmp	r3, r0
+  26:	d002      	beq.n	2e <retry_counter+0x2e>
+  28:	4008      	ands	r0, r1
+  2a:	4770      	bx	lr
+  2c:	deff      	udf	#255	@ 0xff
+  2e:	deff      	udf	#255	@ 0xff

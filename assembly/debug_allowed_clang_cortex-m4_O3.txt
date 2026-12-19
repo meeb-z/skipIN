@@ -1,0 +1,14 @@
+
+build/debug_allowed_clang_cortex-m4_O3.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <debug_allowed>:
+   0:	fab0 f080 	clz	r0, r0
+   4:	0940      	lsrs	r0, r0, #5
+   6:	2900      	cmp	r1, #0
+   8:	bf18      	it	ne
+   a:	2101      	movne	r1, #1
+   c:	4008      	ands	r0, r1
+   e:	4770      	bx	lr

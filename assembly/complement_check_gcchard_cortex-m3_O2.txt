@@ -1,0 +1,20 @@
+
+build/complement_check_gcchard_cortex-m3_O2.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <complement_check>:
+   0:	4603      	mov	r3, r0
+   2:	1a40      	subs	r0, r0, r1
+   4:	460a      	mov	r2, r1
+   6:	fab0 f080 	clz	r0, r0
+   a:	1a9b      	subs	r3, r3, r2
+   c:	bf18      	it	ne
+   e:	2301      	movne	r3, #1
+  10:	0940      	lsrs	r0, r0, #5
+  12:	4283      	cmp	r3, r0
+  14:	d000      	beq.n	18 <complement_check+0x18>
+  16:	4770      	bx	lr
+  18:	deff      	udf	#255	@ 0xff
+  1a:	bf00      	nop

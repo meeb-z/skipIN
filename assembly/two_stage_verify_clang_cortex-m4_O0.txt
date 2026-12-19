@@ -1,0 +1,30 @@
+
+build/two_stage_verify_clang_cortex-m4_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <two_stage_verify>:
+   0:	b083      	sub	sp, #12
+   2:	9001      	str	r0, [sp, #4]
+   4:	9100      	str	r1, [sp, #0]
+   6:	9801      	ldr	r0, [sp, #4]
+   8:	28aa      	cmp	r0, #170	@ 0xaa
+   a:	d003      	beq.n	14 <two_stage_verify+0x14>
+   c:	e7ff      	b.n	e <two_stage_verify+0xe>
+   e:	2000      	movs	r0, #0
+  10:	9002      	str	r0, [sp, #8]
+  12:	e009      	b.n	28 <two_stage_verify+0x28>
+  14:	9800      	ldr	r0, [sp, #0]
+  16:	2855      	cmp	r0, #85	@ 0x55
+  18:	d003      	beq.n	22 <two_stage_verify+0x22>
+  1a:	e7ff      	b.n	1c <two_stage_verify+0x1c>
+  1c:	2000      	movs	r0, #0
+  1e:	9002      	str	r0, [sp, #8]
+  20:	e002      	b.n	28 <two_stage_verify+0x28>
+  22:	2001      	movs	r0, #1
+  24:	9002      	str	r0, [sp, #8]
+  26:	e7ff      	b.n	28 <two_stage_verify+0x28>
+  28:	9802      	ldr	r0, [sp, #8]
+  2a:	b003      	add	sp, #12
+  2c:	4770      	bx	lr

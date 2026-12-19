@@ -1,0 +1,46 @@
+
+build/double_check_gcchard_cortex-m4_O0.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <double_check>:
+   0:	b480      	push	{r7}
+   2:	b083      	sub	sp, #12
+   4:	af00      	add	r7, sp, #0
+   6:	6078      	str	r0, [r7, #4]
+   8:	6039      	str	r1, [r7, #0]
+   a:	687b      	ldr	r3, [r7, #4]
+   c:	461a      	mov	r2, r3
+   e:	683b      	ldr	r3, [r7, #0]
+  10:	6878      	ldr	r0, [r7, #4]
+  12:	6839      	ldr	r1, [r7, #0]
+  14:	4288      	cmp	r0, r1
+  16:	d10e      	bne.n	36 <double_check+0x36>
+  18:	429a      	cmp	r2, r3
+  1a:	d000      	beq.n	1e <double_check+0x1e>
+  1c:	deff      	udf	#255	@ 0xff
+  1e:	687b      	ldr	r3, [r7, #4]
+  20:	461a      	mov	r2, r3
+  22:	683b      	ldr	r3, [r7, #0]
+  24:	6878      	ldr	r0, [r7, #4]
+  26:	6839      	ldr	r1, [r7, #0]
+  28:	4288      	cmp	r0, r1
+  2a:	d107      	bne.n	3c <double_check+0x3c>
+  2c:	429a      	cmp	r2, r3
+  2e:	d000      	beq.n	32 <double_check+0x32>
+  30:	deff      	udf	#255	@ 0xff
+  32:	2301      	movs	r3, #1
+  34:	e006      	b.n	44 <double_check+0x44>
+  36:	429a      	cmp	r2, r3
+  38:	d103      	bne.n	42 <double_check+0x42>
+  3a:	deff      	udf	#255	@ 0xff
+  3c:	429a      	cmp	r2, r3
+  3e:	d100      	bne.n	42 <double_check+0x42>
+  40:	deff      	udf	#255	@ 0xff
+  42:	2300      	movs	r3, #0
+  44:	4618      	mov	r0, r3
+  46:	370c      	adds	r7, #12
+  48:	46bd      	mov	sp, r7
+  4a:	bc80      	pop	{r7}
+  4c:	4770      	bx	lr
