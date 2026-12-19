@@ -132,6 +132,11 @@ The appropriate interpretation is that target-specific code generation can
 affect the simulated instruction-skip vulnerability profile of compiled
 security checks.
 
+The differences are caused by GCC's per-core default tuning. Building each
+core's source with the CPU of one core and the tuning (-mtune) of the other
+reproduced the other core's build in 250 of 250 GCC and hardened-GCC cases
+(tune_all.sh, tune_all_result.txt). No Clang build differs between the cores.
+
 ## 7. Limitations
 
 - The experiment uses software simulation rather than physical fault
