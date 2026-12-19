@@ -128,13 +128,17 @@ Provenance: `results.csv`, `results_m3.csv`, `audit_final/` came from the origin
 | | Cortex-M4 | Cortex-M3 |
 |---|---|---|
 | Total crash rows | 5,349 | 5,617 |
-| gcc: unmapped-memory fault | 264 | 264 |
+| gcc: invalid memory write (`UC_ERR_WRITE_UNMAPPED`) | 264 | 264 |
 | gcc: udf trap | 0 | 0 |
-| gcchard: unmapped-memory fault | 298 | 298 |
+| gcchard: invalid memory write (`UC_ERR_WRITE_UNMAPPED`) | 264 | 264 |
+| gcchard: CPU exception (`UC_ERR_EXCEPTION`) | 34 | 34 |
 | gcchard: udf trap | 4,787 | 5,055 |
 | clang: crashes | 0 | 0 |
 
-- Memory faults: 264 come from skipping `add r7, sp, #0` at -O0 (gcc and gcchard each); 34 come from skipping `push {r4, lr}` at -Os (gcchard only). The cause of the 34 has not been investigated.
+(Counts taken from `end_kind` in `results_logged_m4.csv` and `results_logged_m3.csv`; corrected on 19 Dec 2026, an earlier version of this table merged the 264 + 34 as "298 unmapped-memory fault".)
+
+- Invalid memory writes: 528 (264 in gcc and 264 in gcchard) come from skipping `add r7, sp, #0` at -O0.
+- CPU exceptions: 34 come from skipping `push {r4, lr}` at -Os (gcchard only). The cause has not been investigated.
 - Hardened builds contain a `udf #255` trap instruction (confirmed in the disassembly). This matches the GCC manual's description that the hardening flags trap when the redundant check mismatches.
 - In hardened builds, 722 trap crashes per core come from skipping `bx lr`. Execution falls through into the trailing `udf`. In plain GCC the same skip is recorded as `escaped`. This is a code-layout effect, not a fault detected by the check. Trap crashes excluding these: 4,065 (M4) and 4,333 (M3).
 - Crashes are never counted as vulnerable points.
@@ -164,7 +168,7 @@ Cause: GCC's per-core tuning. Compiling for M4 with `-mtune=cortex-m3` reproduce
 ## 13. Additional Limitations
 
 - A vulnerable point means a skip after which the function returns a non-zero value for a wrong input or Z-start; it does not prove the caller is deceived.
-- Registers and stack start at 0xA5A5A5A5, and the Z flag starts at 0 and at 1. Sensitivity to these choices has not been tested.
+- Registers and stack start at 0xA5A5A5A5, and the Z flag starts at 0 and at 1. Sensitivity to these two choices was tested on Cortex-M4 (section 15); sensitivity to the wrong-input sets has not been tested.
 - Hardening increases the number of instructions, so percentages fall partly because the denominator grows. Report counts, totals and percentages together.
 - Results depend on the compiler version (arm-none-eabi-gcc 15.3.1, Clang 21.1.8; see `versions.txt`).
 - Compiled objects and listings are in `objects/` and `assembly/`; hashes are in `build_hashes.txt`.
@@ -174,5 +178,37 @@ Cause: GCC's per-core tuning. Compiling for M4 with `-mtune=cortex-m3` reproduce
 - Inspect `double_check` and `complement_check` for merged redundancy.
 - Check whether other functions with hardening increases follow the or_check pattern.
 - Map vulnerable instructions to source lines.
-- Test sensitivity to register fill and Z-start.
+- Test sensitivity to the wrong-input sets (register fill and Z-start are done, section 15).
+- Find out why the register fill value changes the vulnerable offsets of some builds (section 15).
+- Add a LICENSE file to the repository.
 - Physical validation is future work.
+
+## 15. Sensitivity Analysis (Cortex-M4, 375 builds)
+
+Script: `sensitivity.py`. Outputs: `sensitivity_builds.csv` (per build and variant), `sensitivity_summary.csv`, `sensitivity_report.txt`, `sensitivity_log.txt`. Run from the repository root: `python3 sensitivity.py`.
+
+The baseline variant reproduces `summary.csv` exactly (375 builds compared, 0 differ). Z-only variants are taken from the baseline runs by keeping only runs with that starting Z flag. Total instruction offsets (denominators) did not change in any variant.
+
+| Variant | Vulnerable points | GCC | Hardened GCC | Clang | Builds with different offset set |
+|---|---:|---:|---:|---:|---:|
+| Baseline (fill 0xA5A5A5A5, Z = 0 and 1) | 1,472 | 537 | 357 | 578 | 0 |
+| Fill 0x00000000 | 1,544 | 587 | 385 | 572 | 98 |
+| Fill 0xFFFFFFFF | 1,493 | 544 | 364 | 585 | 21 |
+| Z start 0 only | 1,388 | 473 | 357 | 558 | 84 |
+| Z start 1 only | 1,468 | 533 | 357 | 578 | 4 |
+
+GCC to hardened GCC change: -33.5% (baseline), -34.4% (fill 0), -33.1% (fill 0xFFFFFFFF), -24.5% (Z=0 only), -33.0% (Z=1 only).
+
+- Totals move by up to 5.7% with the fill value or Z start; the effect of hardening stays within -24.5% to -34.4%.
+- Hardened GCC totals do not depend on the Z start (357 in both Z-only variants). Plain GCC has 64 points that appear only when Z starts at 1.
+- The cause of the fill-value effect has not been investigated.
+
+## 16. Paper Status (19 Dec 2026)
+
+- Authors: Muniba Azam and Moeez Javed (supervisor). Target: IEEE conference format, about 7-8 pages (no official limit given).
+- Draft: `SkipIN IEEE Paper Draft.docx` (Word, two-column). Sections: Abstract, Introduction (with RQ1-RQ3), Related Work, Methodology, Results (RQ1, RQ2, RQ3, crashes, M3/M4, sensitivity), Discussion, Conclusion, 17 references.
+- Research questions (from the proposal): RQ1 compiler and optimization level; RQ2 assembly patterns behind vulnerable skips; RQ3 hardening flags (reworded to GCC flags only).
+- References were checked against publisher, DOI, arXiv or HAL records. Unverified items from an earlier Consensus search were left out.
+- Novelty wording: "to the best of our knowledge, based on a non-systematic search". Run the planned searches on Scopus, IEEE Xplore and Google Scholar before submission and record the dates.
+- Table III uses the function groups from `functions.sh` (A comparison 5, B flags 4, C verification 4, D counters 4, E multi-condition 4, F hand-hardened 4).
+- Related prior work to position against: ARMORY (Hoffmann et al., IEEE TIFS 2021) studies -O1 to -Os on ARM-M with one GCC version; Bréjon et al. studied -O0 and -O2 on VerifyPIN. The contribution here is the 25-function corpus, GCC hardening flags, Clang, five levels, and M3/M4.
