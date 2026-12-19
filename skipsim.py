@@ -32,6 +32,7 @@ STACK_TOP = 0x20008000
 FILL      = 0xA5A5A5A5      # value of unused registers and of the stack at start
 MAX_STEPS = 2000
 Z_FLAG    = 0x40000000      # bit 30 of CPSR
+LAST_INFO = {"end_pc": "", "end_kind": ""}   # how the most recent run() ended (extra logging)
 
 # used only if a function is not listed in functions.json
 FALLBACK = {"args": 2, "correct": [[1234, 1234], [0, 0]],
@@ -112,13 +113,17 @@ def run(code, args, z, core, skip_index=None):
               including each instruction inside an IT block
     outcome = granted / denied / crash / escaped / hang
     """
+    global LAST_INFO
+    LAST_INFO = {"end_pc": "", "end_kind": ""}
     uc = make_cpu(code, args, z, core)
     pc, trace, pending = CODE_BASE, [], []          # pending = conditions left in current IT block
     for _ in range(MAX_STEPS):
         if pc == RET_ADDR:
             r0 = uc.reg_read(UC_ARM_REG_R0)
+            LAST_INFO = {"end_pc": "", "end_kind": "returned"}
             return trace, ("granted" if r0 != 0 else "denied"), r0
         if not (CODE_BASE <= pc < CODE_BASE + len(code)):
+            LAST_INFO = {"end_pc": f"{pc - CODE_BASE:#06x}", "end_kind": "left_function"}
             return trace, "escaped", None            # ran outside the function
         ins = next(md.disasm(bytes(uc.mem_read(pc, 4)), pc))
         mn = ins.mnemonic
@@ -146,7 +151,9 @@ def run(code, args, z, core, skip_index=None):
         old_flags = cpsr & 0xF0000000
         try:
             uc.emu_start(pc | 1, 0, count=1)
-        except UcError:
+        except UcError as e:
+            LAST_INFO = {"end_pc": f"{pc - CODE_BASE:#06x}",
+                         "end_kind": "trap_udf" if mn == "udf" else f"other_fault:{e}"}
             return trace, "crash", None
         # 16-bit ALU instructions set flags outside an IT block but NOT inside one
         if cond is not None and ins.size == 2 and mn.endswith("s") and mn not in NO_FLAG_UPDATE_EXCEPTIONS:
@@ -218,7 +225,8 @@ def main():
             trace, _, _ = run(code, a, z, core)
             for i, (off, text, size) in enumerate(trace):
                 _, outcome, r0 = run(code, a, z, core,  skip_index=i)
-                rows.append([func, comp, core, lvl, off, text, " ".join(str(v) for v in a), z, outcome, r0])
+                rows.append([func, comp, core, lvl, off, text, " ".join(str(v) for v in a), z, outcome, r0,
+                             LAST_INFO["end_pc"], LAST_INFO["end_kind"]])
                 d = per_addr.setdefault(off, {"text": text, "granted": [], "total": 0})
                 d["total"] += 1
                 if outcome == "granted":
@@ -243,7 +251,7 @@ def main():
             w = csv.writer(f)
             if new:
                 w.writerow(["function", "compiler", "core", "level", "offset", "instruction",
-                            "inputs", "z_start", "outcome", "r0"])
+                            "inputs", "z_start", "outcome", "r0", "end_pc", "end_kind"])
             w.writerows(rows)
         say(f"Raw results appended to {args.csv}")
 
