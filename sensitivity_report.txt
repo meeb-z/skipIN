@@ -1,0 +1,12 @@
+Reproduction check vs summary.csv: 375 builds compared, 0 differ (expected 0 on a full run)
+variant  builds  vulnerable_total  gcc  gcchard  clang  mean_pct  builds_with_different_offset_set  builds_with_different_count  builds_with_different_total
+   base     375              1472  537      357    578     42.56                                 0                            0                            0
+  fill0     375              1544  587      385    572     44.17                                98                           93                            0
+ fillFF     375              1493  544      364    585     43.16                                21                           21                            0
+ z0only     375              1388  473      357    558     39.95                                84                           84                            0
+ z1only     375              1468  533      357    578     42.42                                 4                            4                            0
+base: GCC 537 -> hardened 357 (-33.5%)
+fill0: GCC 587 -> hardened 385 (-34.4%)
+fillFF: GCC 544 -> hardened 364 (-33.1%)
+z0only: GCC 473 -> hardened 357 (-24.5%)
+z1only: GCC 533 -> hardened 357 (-33.0%)

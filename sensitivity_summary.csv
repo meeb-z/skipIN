@@ -1,0 +1,6 @@
+variant,builds,vulnerable_total,gcc,gcchard,clang,mean_pct,builds_with_different_offset_set,builds_with_different_count,builds_with_different_total
+base,375,1472,537,357,578,42.56,0,0,0
+fill0,375,1544,587,385,572,44.17,98,93,0
+fillFF,375,1493,544,364,585,43.16,21,21,0
+z0only,375,1388,473,357,558,39.95,84,84,0
+z1only,375,1468,533,357,578,42.42,4,4,0

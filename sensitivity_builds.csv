@@ -1,0 +1,1876 @@
+variant,function,compiler,level,vulnerable,total,offsets,pct
+base,admin_mode,clang,O0,7,16,4 8 10 14 16 28 30,43.75
+base,admin_mode,clang,O1,5,8,2 6 8 10 14,62.5
+base,admin_mode,clang,O2,5,8,2 6 8 10 14,62.5
+base,admin_mode,clang,O3,5,8,2 6 8 10 14,62.5
+base,admin_mode,clang,Os,5,8,2 6 8 10 14,62.5
+base,admin_mode,gcc,O0,7,17,8 12 14 16 20 26 28,41.1764705882353
+base,admin_mode,gcc,O1,3,8,2 4 12,37.5
+base,admin_mode,gcc,O2,3,8,2 4 12,37.5
+base,admin_mode,gcc,O3,3,8,2 4 12,37.5
+base,admin_mode,gcc,Os,3,8,2 4 12,37.5
+base,admin_mode,gcchard,O0,3,25,8 54 56,12.0
+base,admin_mode,gcchard,O1,1,20,38,5.0
+base,admin_mode,gcchard,O2,3,18,22 28 40,16.666666666666668
+base,admin_mode,gcchard,O3,3,18,22 28 40,16.666666666666668
+base,admin_mode,gcchard,Os,3,19,24 26 38,15.789473684210526
+base,auth_flag,clang,O0,4,11,6 8 18 20,36.36363636363637
+base,auth_flag,clang,O1,3,4,0 2 6,75.0
+base,auth_flag,clang,O2,3,4,0 2 6,75.0
+base,auth_flag,clang,O3,3,4,0 2 6,75.0
+base,auth_flag,clang,Os,3,4,0 2 6,75.0
+base,auth_flag,gcc,O0,4,13,10 12 18 20,30.76923076923077
+base,auth_flag,gcc,O1,3,5,0 2 4,60.0
+base,auth_flag,gcc,O2,3,4,0 4 8,75.0
+base,auth_flag,gcc,O3,3,4,0 4 8,75.0
+base,auth_flag,gcc,Os,2,4,4 6,50.0
+base,auth_flag,gcchard,O0,2,16,32 34,12.5
+base,auth_flag,gcchard,O1,1,11,6,9.090909090909092
+base,auth_flag,gcchard,O2,2,10,6 12,20.0
+base,auth_flag,gcchard,O3,2,10,6 12,20.0
+base,auth_flag,gcchard,Os,2,10,6 8,20.0
+base,boot_verify_ok,clang,O0,4,12,10 12 22 24,33.333333333333336
+base,boot_verify_ok,clang,O1,3,5,4 6 10,60.0
+base,boot_verify_ok,clang,O2,3,5,4 6 10,60.0
+base,boot_verify_ok,clang,O3,3,5,4 6 10,60.0
+base,boot_verify_ok,clang,Os,3,5,4 6 10,60.0
+base,boot_verify_ok,gcc,O0,4,14,14 16 22 24,28.571428571428573
+base,boot_verify_ok,gcc,O1,3,6,4 6 8,50.0
+base,boot_verify_ok,gcc,O2,3,5,4 6 10,60.0
+base,boot_verify_ok,gcc,O3,3,5,4 6 10,60.0
+base,boot_verify_ok,gcc,Os,2,5,6 8,40.0
+base,boot_verify_ok,gcchard,O0,2,18,44 46,11.11111111111111
+base,boot_verify_ok,gcchard,O1,1,12,10,8.333333333333334
+base,boot_verify_ok,gcchard,O2,2,11,8 14,18.181818181818183
+base,boot_verify_ok,gcchard,O3,2,11,8 14,18.181818181818183
+base,boot_verify_ok,gcchard,Os,2,11,8 10,18.181818181818183
+base,compare_constant_time,clang,O0,13,27,10 16 20 24 28 32 36 40 44 48 52 54 58,48.148148148148145
+base,compare_constant_time,clang,O1,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+base,compare_constant_time,clang,O2,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+base,compare_constant_time,clang,O3,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+base,compare_constant_time,clang,Os,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+base,compare_constant_time,gcc,O0,20,42,14 20 22 24 26 30 34 36 40 44 46 50 54 56 60 64 66 70 72 76,47.61904761904762
+base,compare_constant_time,gcc,O1,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+base,compare_constant_time,gcc,O2,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+base,compare_constant_time,gcc,O3,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+base,compare_constant_time,gcc,Os,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+base,compare_constant_time,gcchard,O0,20,42,14 20 22 24 26 30 34 36 40 44 46 50 54 56 60 64 66 70 72 76,47.61904761904762
+base,compare_constant_time,gcchard,O1,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+base,compare_constant_time,gcchard,O2,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+base,compare_constant_time,gcchard,O3,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+base,compare_constant_time,gcchard,Os,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+base,complement_check,clang,O0,2,18,44 46,11.11111111111111
+base,complement_check,clang,O1,3,4,0 2 6,75.0
+base,complement_check,clang,O2,3,4,0 2 6,75.0
+base,complement_check,clang,O3,3,4,0 2 6,75.0
+base,complement_check,clang,Os,3,4,0 2 6,75.0
+base,complement_check,gcc,O0,2,20,42 44,10.0
+base,complement_check,gcc,O1,3,5,0 2 4,60.0
+base,complement_check,gcc,O2,3,4,0 2 6,75.0
+base,complement_check,gcc,O3,3,4,0 2 6,75.0
+base,complement_check,gcc,Os,2,4,2 4,50.0
+base,complement_check,gcchard,O0,2,25,78 80,8.0
+base,complement_check,gcchard,O1,1,12,8,8.333333333333334
+base,complement_check,gcchard,O2,2,11,6 12,18.181818181818183
+base,complement_check,gcchard,O3,2,11,6 12,18.181818181818183
+base,complement_check,gcchard,Os,2,11,6 8,18.181818181818183
+base,countdown_done,clang,O0,5,13,4 10 12 22 24,38.46153846153846
+base,countdown_done,clang,O1,3,5,0 2 6,60.0
+base,countdown_done,clang,O2,3,5,0 2 6,60.0
+base,countdown_done,clang,O3,3,5,0 2 6,60.0
+base,countdown_done,clang,Os,3,5,0 2 6,60.0
+base,countdown_done,gcc,O0,6,15,8 12 14 16 22 24,40.0
+base,countdown_done,gcc,O1,3,5,0 2 4,60.0
+base,countdown_done,gcc,O2,3,5,0 2 4,60.0
+base,countdown_done,gcc,O3,3,5,0 2 4,60.0
+base,countdown_done,gcc,Os,3,5,0 2 4,60.0
+base,countdown_done,gcchard,O0,3,20,8 40 42,15.0
+base,countdown_done,gcchard,O1,1,13,8,7.6923076923076925
+base,countdown_done,gcchard,O2,1,13,8,7.6923076923076925
+base,countdown_done,gcchard,O3,1,13,8,7.6923076923076925
+base,countdown_done,gcchard,Os,1,13,8,7.6923076923076925
+base,debug_allowed,clang,O0,5,14,4 8 14 24 26,35.714285714285715
+base,debug_allowed,clang,O1,5,7,0 4 6 8 12,71.42857142857143
+base,debug_allowed,clang,O2,5,7,0 4 6 8 12,71.42857142857143
+base,debug_allowed,clang,O3,5,7,0 4 6 8 12,71.42857142857143
+base,debug_allowed,clang,Os,5,7,0 4 6 8 12,71.42857142857143
+base,debug_allowed,gcc,O0,6,17,8 12 14 20 26 28,35.294117647058826
+base,debug_allowed,gcc,O1,3,8,2 4 12,37.5
+base,debug_allowed,gcc,O2,3,8,2 4 12,37.5
+base,debug_allowed,gcc,O3,3,8,2 4 12,37.5
+base,debug_allowed,gcc,Os,3,8,2 4 12,37.5
+base,debug_allowed,gcchard,O0,3,25,8 54 56,12.0
+base,debug_allowed,gcchard,O1,3,18,20 24 36,16.666666666666668
+base,debug_allowed,gcchard,O2,2,17,24 36,11.764705882352942
+base,debug_allowed,gcchard,O3,2,17,24 36,11.764705882352942
+base,debug_allowed,gcchard,Os,3,18,22 28 40,16.666666666666668
+base,double_check,clang,O0,2,13,34 36,15.384615384615385
+base,double_check,clang,O1,3,4,0 2 6,75.0
+base,double_check,clang,O2,3,4,0 2 6,75.0
+base,double_check,clang,O3,3,4,0 2 6,75.0
+base,double_check,clang,Os,3,4,0 2 6,75.0
+base,double_check,gcc,O0,2,15,30 32,13.333333333333334
+base,double_check,gcc,O1,3,5,0 2 4,60.0
+base,double_check,gcc,O2,3,4,0 2 6,75.0
+base,double_check,gcc,O3,3,4,0 2 6,75.0
+base,double_check,gcc,Os,2,4,2 4,50.0
+base,double_check,gcchard,O0,2,20,66 68,10.0
+base,double_check,gcchard,O1,1,12,8,8.333333333333334
+base,double_check,gcchard,O2,2,11,6 12,18.181818181818183
+base,double_check,gcchard,O3,2,11,6 12,18.181818181818183
+base,double_check,gcchard,Os,2,11,6 8,18.181818181818183
+base,inverted_compare,clang,O0,1,23,52,4.3478260869565215
+base,inverted_compare,clang,O1,3,4,0 2 6,75.0
+base,inverted_compare,clang,O2,3,4,0 2 6,75.0
+base,inverted_compare,clang,O3,3,4,0 2 6,75.0
+base,inverted_compare,clang,Os,3,4,0 2 6,75.0
+base,inverted_compare,gcc,O0,1,30,60,3.3333333333333335
+base,inverted_compare,gcc,O1,3,5,0 2 4,60.0
+base,inverted_compare,gcc,O2,3,4,0 2 6,75.0
+base,inverted_compare,gcc,O3,3,4,0 2 6,75.0
+base,inverted_compare,gcc,Os,2,4,2 4,50.0
+base,inverted_compare,gcchard,O0,1,55,136,1.8181818181818181
+base,inverted_compare,gcchard,O1,1,12,8,8.333333333333334
+base,inverted_compare,gcchard,O2,2,11,6 12,18.181818181818183
+base,inverted_compare,gcchard,O3,2,11,6 12,18.181818181818183
+base,inverted_compare,gcchard,Os,2,11,6 8,18.181818181818183
+base,lock_state_ready,clang,O0,6,16,8 10 16 18 28 30,37.5
+base,lock_state_ready,clang,O1,5,6,0 4 8 10 14,83.33333333333333
+base,lock_state_ready,clang,O2,5,6,0 4 8 10 14,83.33333333333333
+base,lock_state_ready,clang,O3,5,6,0 4 8 10 14,83.33333333333333
+base,lock_state_ready,clang,Os,5,6,0 4 8 10 14,83.33333333333333
+base,lock_state_ready,gcc,O0,6,17,12 14 18 20 26 28,35.294117647058826
+base,lock_state_ready,gcc,O1,4,7,0 2 4 10,57.142857142857146
+base,lock_state_ready,gcc,O2,4,7,0 2 4 10,57.142857142857146
+base,lock_state_ready,gcc,O3,4,7,0 2 4 10,57.142857142857146
+base,lock_state_ready,gcc,Os,4,7,0 2 4 10,57.142857142857146
+base,lock_state_ready,gcchard,O0,2,25,54 56,8.0
+base,lock_state_ready,gcchard,O1,2,22,26 40,9.090909090909092
+base,lock_state_ready,gcchard,O2,5,18,4 10 26 32 44,27.77777777777778
+base,lock_state_ready,gcchard,O3,5,18,4 10 26 32 44,27.77777777777778
+base,lock_state_ready,gcchard,Os,5,20,6 10 30 32 44,25.0
+base,lockout_check,clang,O0,9,19,2 6 12 14 16 18 26 28 30,47.36842105263158
+base,lockout_check,clang,O1,4,8,6 10 14 18,50.0
+base,lockout_check,clang,O2,4,8,6 10 14 18,50.0
+base,lockout_check,clang,O3,4,8,6 10 14 18,50.0
+base,lockout_check,clang,Os,4,8,6 10 14 18,50.0
+base,lockout_check,gcc,O0,9,20,6 12 16 18 20 22 26 28 32,45.0
+base,lockout_check,gcc,O1,4,7,0 2 4 10,57.142857142857146
+base,lockout_check,gcc,O2,4,7,0 2 4 10,57.142857142857146
+base,lockout_check,gcc,O3,4,7,0 2 4 10,57.142857142857146
+base,lockout_check,gcc,Os,4,7,0 2 4 10,57.142857142857146
+base,lockout_check,gcchard,O0,6,28,6 24 26 48 50 60,21.428571428571427
+base,lockout_check,gcchard,O1,3,21,6 28 40,14.285714285714286
+base,lockout_check,gcchard,O2,3,20,4 28 40,15.0
+base,lockout_check,gcchard,O3,3,20,4 28 40,15.0
+base,lockout_check,gcchard,Os,3,22,6 34 46,13.636363636363637
+base,loop_count_check,clang,O0,12,30,2 16 18 20 34 36 38 42 44 46 56 58,40.0
+base,loop_count_check,clang,O1,3,5,4 6 10,60.0
+base,loop_count_check,clang,O2,3,5,4 6 10,60.0
+base,loop_count_check,clang,O3,3,5,4 6 10,60.0
+base,loop_count_check,clang,Os,3,5,4 6 10,60.0
+base,loop_count_check,gcc,O0,13,30,6 20 28 30 32 34 36 38 42 44 46 52 54,43.333333333333336
+base,loop_count_check,gcc,O1,5,13,0 12 14 16 20,38.46153846153846
+base,loop_count_check,gcc,O2,3,5,4 6 10,60.0
+base,loop_count_check,gcc,O3,3,5,4 6 10,60.0
+base,loop_count_check,gcc,Os,2,5,6 8,40.0
+base,loop_count_check,gcchard,O0,6,42,6 26 34 36 88 90,14.285714285714286
+base,loop_count_check,gcchard,O1,1,31,52,3.225806451612903
+base,loop_count_check,gcchard,O2,2,12,10 16,16.666666666666668
+base,loop_count_check,gcchard,O3,2,12,10 16,16.666666666666668
+base,loop_count_check,gcchard,Os,2,12,10 12,16.666666666666668
+base,magic_success,clang,O0,4,13,10 12 24 26,30.76923076923077
+base,magic_success,clang,O1,3,5,0 2 6,60.0
+base,magic_success,clang,O2,3,5,0 2 6,60.0
+base,magic_success,clang,O3,3,5,0 2 6,60.0
+base,magic_success,clang,Os,3,5,0 2 6,60.0
+base,magic_success,gcc,O0,4,15,14 16 24 26,26.666666666666668
+base,magic_success,gcc,O1,2,5,0 8,40.0
+base,magic_success,gcc,O2,2,5,0 8,40.0
+base,magic_success,gcc,O3,2,5,0 8,40.0
+base,magic_success,gcc,Os,2,5,0 8,40.0
+base,magic_success,gcchard,O0,2,20,42 44,10.0
+base,magic_success,gcchard,O1,1,8,12,12.5
+base,magic_success,gcchard,O2,1,8,12,12.5
+base,magic_success,gcchard,O3,1,8,12,12.5
+base,magic_success,gcchard,Os,1,8,24,12.5
+base,or_check,clang,O0,4,16,8 18 28 30,25.0
+base,or_check,clang,O1,6,8,0 2 4 8 12 14,75.0
+base,or_check,clang,O2,6,8,0 2 4 8 12 14,75.0
+base,or_check,clang,O3,6,8,0 2 4 8 12 14,75.0
+base,or_check,clang,Os,6,8,0 2 4 8 12 14,75.0
+base,or_check,gcc,O0,4,17,12 20 26 28,23.529411764705884
+base,or_check,gcc,O1,2,7,0 10,28.571428571428573
+base,or_check,gcc,O2,2,7,0 10,28.571428571428573
+base,or_check,gcc,O3,2,7,0 10,28.571428571428573
+base,or_check,gcc,Os,2,7,0 10,28.571428571428573
+base,or_check,gcchard,O0,2,23,54 56,8.695652173913043
+base,or_check,gcchard,O1,2,22,6 26,9.090909090909092
+base,or_check,gcchard,O2,5,18,4 10 26 32 44,27.77777777777778
+base,or_check,gcchard,O3,5,18,4 10 26 32 44,27.77777777777778
+base,or_check,gcchard,Os,4,20,6 10 32 34,20.0
+base,password_early_exit,clang,O0,8,31,6 14 20 34 36 38 52 58,25.806451612903224
+base,password_early_exit,clang,O1,4,14,4 12 14 24,28.571428571428573
+base,password_early_exit,clang,O2,5,9,0 6 8 10 20,55.55555555555556
+base,password_early_exit,clang,O3,5,9,0 6 8 10 20,55.55555555555556
+base,password_early_exit,clang,Os,4,14,4 12 14 24,28.571428571428573
+base,password_early_exit,gcc,O0,8,33,18 20 28 30 44 52 54 58,24.242424242424242
+base,password_early_exit,gcc,O1,4,10,2 10 18 24,40.0
+base,password_early_exit,gcc,O2,4,10,2 12 16 22,40.0
+base,password_early_exit,gcc,O3,5,8,4 8 14 18 40,62.5
+base,password_early_exit,gcc,Os,4,10,2 8 20 26,40.0
+base,password_early_exit,gcchard,O0,8,41,22 24 26 28 42 44 64 86,19.51219512195122
+base,password_early_exit,gcchard,O1,1,17,36,5.882352941176471
+base,password_early_exit,gcchard,O2,1,18,46,5.555555555555555
+base,password_early_exit,gcchard,O3,4,16,12 66 68 70,25.0
+base,password_early_exit,gcchard,Os,2,18,4 46,11.11111111111111
+base,pin_4digit_loop,clang,O0,13,32,6 14 20 22 24 26 32 40 46 48 50 54 60,40.625
+base,pin_4digit_loop,clang,O1,7,13,0 8 14 16 22 24 28,53.84615384615385
+base,pin_4digit_loop,clang,O2,3,5,0 4 8,60.0
+base,pin_4digit_loop,clang,O3,3,5,0 4 8,60.0
+base,pin_4digit_loop,clang,Os,7,13,0 8 14 16 22 24 28,53.84615384615385
+base,pin_4digit_loop,gcc,O0,12,30,16 18 20 22 24 26 34 38 40 50 52 56,40.0
+base,pin_4digit_loop,gcc,O1,5,10,2 4 12 18 24,50.0
+base,pin_4digit_loop,gcc,O2,7,10,0 4 8 16 18 20 26,70.0
+base,pin_4digit_loop,gcc,O3,4,10,0 4 8 22,40.0
+base,pin_4digit_loop,gcc,Os,5,10,2 4 10 16 22,50.0
+base,pin_4digit_loop,gcchard,O0,9,38,22 24 26 28 30 32 52 54 84,23.68421052631579
+base,pin_4digit_loop,gcchard,O1,2,16,2 34,12.5
+base,pin_4digit_loop,gcchard,O2,2,17,0 44,11.764705882352942
+base,pin_4digit_loop,gcchard,O3,5,14,0 4 8 18 24,35.714285714285715
+base,pin_4digit_loop,gcchard,Os,3,18,4 6 48,16.666666666666668
+base,pin_check,clang,O0,4,13,10 12 22 24,30.76923076923077
+base,pin_check,clang,O1,3,4,0 2 6,75.0
+base,pin_check,clang,O2,3,4,0 2 6,75.0
+base,pin_check,clang,O3,3,4,0 2 6,75.0
+base,pin_check,clang,Os,3,4,0 2 6,75.0
+base,pin_check,gcc,O0,4,15,14 16 22 24,26.666666666666668
+base,pin_check,gcc,O1,3,5,0 2 4,60.0
+base,pin_check,gcc,O2,3,4,0 2 6,75.0
+base,pin_check,gcc,O3,3,4,0 2 6,75.0
+base,pin_check,gcc,Os,2,4,2 4,50.0
+base,pin_check,gcchard,O0,2,20,40 42,10.0
+base,pin_check,gcchard,O1,1,12,8,8.333333333333334
+base,pin_check,gcchard,O2,2,11,6 12,18.181818181818183
+base,pin_check,gcchard,O3,2,11,6 12,18.181818181818183
+base,pin_check,gcchard,Os,2,11,6 8,18.181818181818183
+base,range_check,clang,O0,6,19,4 12 14 24 34 36,31.57894736842105
+base,range_check,clang,O1,6,10,0 2 6 10 16 20,60.0
+base,range_check,clang,O2,6,10,0 2 6 10 16 20,60.0
+base,range_check,clang,O3,6,10,0 2 6 10 16 20,60.0
+base,range_check,clang,Os,6,10,0 2 6 10 16 20,60.0
+base,range_check,gcc,O0,8,20,8 12 14 16 18 26 32 34,40.0
+base,range_check,gcc,O1,4,9,2 4 6 14,44.44444444444444
+base,range_check,gcc,O2,4,9,2 4 6 14,44.44444444444444
+base,range_check,gcc,O3,4,9,2 4 6 14,44.44444444444444
+base,range_check,gcc,Os,4,9,2 4 6 14,44.44444444444444
+base,range_check,gcchard,O0,3,32,8 68 70,9.375
+base,range_check,gcchard,O1,2,26,32 48,7.6923076923076925
+base,range_check,gcchard,O2,2,24,32 48,8.333333333333334
+base,range_check,gcchard,O3,2,24,32 48,8.333333333333334
+base,range_check,gcchard,Os,2,26,32 50,7.6923076923076925
+base,retry_counter,clang,O0,8,18,2 4 14 16 18 20 22 34,44.44444444444444
+base,retry_counter,clang,O1,5,9,2 6 10 12 16,55.55555555555556
+base,retry_counter,clang,O2,5,9,2 6 10 12 16,55.55555555555556
+base,retry_counter,clang,O3,5,9,2 6 10 12 16,55.55555555555556
+base,retry_counter,clang,Os,5,9,2 6 10 12 16,55.55555555555556
+base,retry_counter,gcc,O0,10,19,6 8 10 12 16 18 20 22 24 32,52.63157894736842
+base,retry_counter,gcc,O1,4,8,0 2 4 12,50.0
+base,retry_counter,gcc,O2,4,8,0 2 4 12,50.0
+base,retry_counter,gcc,O3,4,8,0 2 4 12,50.0
+base,retry_counter,gcc,Os,4,8,0 2 4 12,50.0
+base,retry_counter,gcchard,O0,5,27,6 8 24 26 60,18.51851851851852
+base,retry_counter,gcchard,O1,2,21,24 40,9.523809523809524
+base,retry_counter,gcchard,O2,1,21,40,4.761904761904762
+base,retry_counter,gcchard,O3,1,21,40,4.761904761904762
+base,retry_counter,gcchard,Os,2,22,26 44,9.090909090909092
+base,short_circuit,clang,O0,6,21,10 12 18 28 38 40,28.571428571428573
+base,short_circuit,clang,O1,5,9,0 2 4 14 18,55.55555555555556
+base,short_circuit,clang,O2,5,9,0 2 4 14 18,55.55555555555556
+base,short_circuit,clang,O3,5,9,0 2 4 14 20,55.55555555555556
+base,short_circuit,clang,Os,5,9,0 2 4 14 18,55.55555555555556
+base,short_circuit,gcc,O0,6,21,14 16 20 28 34 36,28.571428571428573
+base,short_circuit,gcc,O1,5,11,0 4 8 14 16,45.45454545454545
+base,short_circuit,gcc,O2,4,10,0 4 8 16,40.0
+base,short_circuit,gcc,O3,4,10,0 4 8 16,40.0
+base,short_circuit,gcc,Os,6,10,0 2 4 10 12 16,60.0
+base,short_circuit,gcchard,O0,2,32,76 78,6.25
+base,short_circuit,gcchard,O1,1,25,10,4.0
+base,short_circuit,gcchard,O2,2,23,10 32,8.695652173913043
+base,short_circuit,gcchard,O3,2,23,10 32,8.695652173913043
+base,short_circuit,gcchard,Os,4,24,26 36 38 52,16.666666666666668
+base,signature_status,clang,O0,7,19,12 14 16 20 26 28 30,36.8421052631579
+base,signature_status,clang,O1,3,5,0 4 10,60.0
+base,signature_status,clang,O2,3,5,0 4 10,60.0
+base,signature_status,clang,O3,3,5,0 4 10,60.0
+base,signature_status,clang,Os,3,5,0 4 10,60.0
+base,signature_status,gcc,O0,7,20,12 16 18 22 26 28 32,35.0
+base,signature_status,gcc,O1,4,7,0 2 4 10,57.142857142857146
+base,signature_status,gcc,O2,4,7,0 2 4 10,57.142857142857146
+base,signature_status,gcc,O3,4,7,0 2 4 10,57.142857142857146
+base,signature_status,gcc,Os,4,7,0 2 4 10,57.142857142857146
+base,signature_status,gcchard,O0,4,28,24 26 48 60,14.285714285714286
+base,signature_status,gcchard,O1,2,20,26 38,10.0
+base,signature_status,gcchard,O2,5,17,4 10 22 28 40,29.41176470588235
+base,signature_status,gcchard,O3,5,17,4 10 22 28 40,29.41176470588235
+base,signature_status,gcchard,Os,4,19,4 6 28 40,21.05263157894737
+base,three_cond_and,clang,O0,8,21,10 12 18 20 26 28 38 40,38.095238095238095
+base,three_cond_and,clang,O1,6,8,0 4 8 10 14 20,75.0
+base,three_cond_and,clang,O2,6,8,0 4 8 10 14 20,75.0
+base,three_cond_and,clang,O3,6,8,0 4 8 10 14 20,75.0
+base,three_cond_and,clang,Os,6,8,0 4 8 10 14 20,75.0
+base,three_cond_and,gcc,O0,8,21,14 16 20 22 26 28 34 36,38.095238095238095
+base,three_cond_and,gcc,O1,9,13,0 4 6 8 12 14 16 18 20,69.23076923076923
+base,three_cond_and,gcc,O2,6,10,0 4 6 8 10 16,60.0
+base,three_cond_and,gcc,O3,6,10,0 4 6 8 10 16,60.0
+base,three_cond_and,gcc,Os,7,10,0 2 4 6 10 12 16,70.0
+base,three_cond_and,gcchard,O0,2,34,76 78,5.882352941176471
+base,three_cond_and,gcchard,O1,2,29,10 30,6.896551724137931
+base,three_cond_and,gcchard,O2,2,25,10 38,8.0
+base,three_cond_and,gcchard,O3,2,25,10 38,8.0
+base,three_cond_and,gcchard,Os,3,26,10 38 40,11.538461538461538
+base,two_factor,clang,O0,7,16,8 10 14 16 18 28 30,43.75
+base,two_factor,clang,O1,4,6,0 4 8 14,66.66666666666667
+base,two_factor,clang,O2,4,6,0 4 8 14,66.66666666666667
+base,two_factor,clang,O3,4,6,0 4 8 14,66.66666666666667
+base,two_factor,clang,Os,4,6,0 4 8 14,66.66666666666667
+base,two_factor,gcc,O0,7,17,12 14 16 18 20 26 28,41.1764705882353
+base,two_factor,gcc,O1,4,7,0 2 4 10,57.142857142857146
+base,two_factor,gcc,O2,4,7,0 2 4 10,57.142857142857146
+base,two_factor,gcc,O3,4,7,0 2 4 10,57.142857142857146
+base,two_factor,gcc,Os,4,7,0 2 4 10,57.142857142857146
+base,two_factor,gcchard,O0,2,25,54 56,8.0
+base,two_factor,gcchard,O1,1,22,40,4.545454545454546
+base,two_factor,gcchard,O2,5,18,4 10 26 32 44,27.77777777777778
+base,two_factor,gcchard,O3,5,18,4 10 26 32 44,27.77777777777778
+base,two_factor,gcchard,Os,5,20,6 10 30 32 44,25.0
+base,two_stage_verify,clang,O0,8,20,8 14 16 18 22 28 30 32,40.0
+base,two_stage_verify,clang,O1,5,6,0 4 8 10 14,83.33333333333333
+base,two_stage_verify,clang,O2,5,6,0 4 8 10 14,83.33333333333333
+base,two_stage_verify,clang,O3,5,6,0 4 8 10 14,83.33333333333333
+base,two_stage_verify,clang,Os,5,6,0 4 8 10 14,83.33333333333333
+base,two_stage_verify,gcc,O0,7,20,12 16 18 22 26 28 32,35.0
+base,two_stage_verify,gcc,O1,4,7,0 2 4 10,57.142857142857146
+base,two_stage_verify,gcc,O2,4,7,0 2 4 10,57.142857142857146
+base,two_stage_verify,gcc,O3,4,7,0 2 4 10,57.142857142857146
+base,two_stage_verify,gcc,Os,4,7,0 2 4 10,57.142857142857146
+base,two_stage_verify,gcchard,O0,3,28,24 48 60,10.714285714285714
+base,two_stage_verify,gcchard,O1,2,22,26 40,9.090909090909092
+base,two_stage_verify,gcchard,O2,3,18,4 32 44,16.666666666666668
+base,two_stage_verify,gcchard,O3,3,18,4 32 44,16.666666666666668
+base,two_stage_verify,gcchard,Os,4,20,6 10 34 46,20.0
+base,verify_error_code,clang,O0,3,11,10 12 14,27.272727272727273
+base,verify_error_code,clang,O1,2,3,0 4,66.66666666666667
+base,verify_error_code,clang,O2,2,3,0 4,66.66666666666667
+base,verify_error_code,clang,O3,2,3,0 4,66.66666666666667
+base,verify_error_code,clang,Os,2,3,0 4,66.66666666666667
+base,verify_error_code,gcc,O0,4,14,10 14 16 20,28.571428571428573
+base,verify_error_code,gcc,O1,2,3,0 4,66.66666666666667
+base,verify_error_code,gcc,O2,2,3,0 4,66.66666666666667
+base,verify_error_code,gcc,O3,2,3,0 4,66.66666666666667
+base,verify_error_code,gcc,Os,2,3,0 4,66.66666666666667
+base,verify_error_code,gcchard,O0,3,17,22 24 34,17.647058823529413
+base,verify_error_code,gcchard,O1,2,9,2 6,22.22222222222222
+base,verify_error_code,gcchard,O2,2,9,2 8,22.22222222222222
+base,verify_error_code,gcchard,O3,2,9,2 8,22.22222222222222
+base,verify_error_code,gcchard,Os,2,9,2 8,22.22222222222222
+fill0,admin_mode,clang,O0,5,16,8 10 14 16 28,31.25
+fill0,admin_mode,clang,O1,5,8,2 6 8 10 14,62.5
+fill0,admin_mode,clang,O2,5,8,2 6 8 10 14,62.5
+fill0,admin_mode,clang,O3,5,8,2 6 8 10 14,62.5
+fill0,admin_mode,clang,Os,5,8,2 6 8 10 14,62.5
+fill0,admin_mode,gcc,O0,6,17,12 14 16 20 26 28,35.294117647058826
+fill0,admin_mode,gcc,O1,3,8,2 4 12,37.5
+fill0,admin_mode,gcc,O2,3,8,2 4 12,37.5
+fill0,admin_mode,gcc,O3,3,8,2 4 12,37.5
+fill0,admin_mode,gcc,Os,3,8,2 4 12,37.5
+fill0,admin_mode,gcchard,O0,2,25,54 56,8.0
+fill0,admin_mode,gcchard,O1,1,20,38,5.0
+fill0,admin_mode,gcchard,O2,3,18,22 28 40,16.666666666666668
+fill0,admin_mode,gcchard,O3,3,18,22 28 40,16.666666666666668
+fill0,admin_mode,gcchard,Os,3,19,24 26 38,15.789473684210526
+fill0,auth_flag,clang,O0,3,11,6 8 18,27.272727272727273
+fill0,auth_flag,clang,O1,3,4,0 2 6,75.0
+fill0,auth_flag,clang,O2,3,4,0 2 6,75.0
+fill0,auth_flag,clang,O3,3,4,0 2 6,75.0
+fill0,auth_flag,clang,Os,3,4,0 2 6,75.0
+fill0,auth_flag,gcc,O0,4,13,10 12 18 20,30.76923076923077
+fill0,auth_flag,gcc,O1,3,5,0 2 4,60.0
+fill0,auth_flag,gcc,O2,3,4,0 4 8,75.0
+fill0,auth_flag,gcc,O3,3,4,0 4 8,75.0
+fill0,auth_flag,gcc,Os,3,4,0 4 6,75.0
+fill0,auth_flag,gcchard,O0,2,16,32 34,12.5
+fill0,auth_flag,gcchard,O1,1,11,6,9.090909090909092
+fill0,auth_flag,gcchard,O2,2,10,6 12,20.0
+fill0,auth_flag,gcchard,O3,2,10,6 12,20.0
+fill0,auth_flag,gcchard,Os,2,10,6 8,20.0
+fill0,boot_verify_ok,clang,O0,4,12,6 10 12 22,33.333333333333336
+fill0,boot_verify_ok,clang,O1,4,5,0 4 6 10,80.0
+fill0,boot_verify_ok,clang,O2,4,5,0 4 6 10,80.0
+fill0,boot_verify_ok,clang,O3,4,5,0 4 6 10,80.0
+fill0,boot_verify_ok,clang,Os,4,5,0 4 6 10,80.0
+fill0,boot_verify_ok,gcc,O0,5,14,10 14 16 22 24,35.714285714285715
+fill0,boot_verify_ok,gcc,O1,4,6,0 4 6 8,66.66666666666667
+fill0,boot_verify_ok,gcc,O2,4,5,0 4 6 10,80.0
+fill0,boot_verify_ok,gcc,O3,4,5,0 4 6 10,80.0
+fill0,boot_verify_ok,gcc,Os,3,5,0 6 8,60.0
+fill0,boot_verify_ok,gcchard,O0,2,18,44 46,11.11111111111111
+fill0,boot_verify_ok,gcchard,O1,2,12,2 10,16.666666666666668
+fill0,boot_verify_ok,gcchard,O2,3,11,0 8 14,27.272727272727273
+fill0,boot_verify_ok,gcchard,O3,3,11,0 8 14,27.272727272727273
+fill0,boot_verify_ok,gcchard,Os,3,11,0 8 10,27.272727272727273
+fill0,compare_constant_time,clang,O0,16,27,2 4 10 12 16 20 24 28 32 36 40 44 48 52 54 58,59.25925925925926
+fill0,compare_constant_time,clang,O1,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fill0,compare_constant_time,clang,O2,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fill0,compare_constant_time,clang,O3,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fill0,compare_constant_time,clang,Os,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fill0,compare_constant_time,gcc,O0,25,42,6 8 10 12 14 16 20 22 24 26 30 34 36 40 44 46 50 54 56 60 64 66 70 72 76,59.523809523809526
+fill0,compare_constant_time,gcc,O1,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fill0,compare_constant_time,gcc,O2,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fill0,compare_constant_time,gcc,O3,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fill0,compare_constant_time,gcc,Os,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fill0,compare_constant_time,gcchard,O0,25,42,6 8 10 12 14 16 20 22 24 26 30 34 36 40 44 46 50 54 56 60 64 66 70 72 76,59.523809523809526
+fill0,compare_constant_time,gcchard,O1,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fill0,compare_constant_time,gcchard,O2,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fill0,compare_constant_time,gcchard,O3,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fill0,compare_constant_time,gcchard,Os,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fill0,complement_check,clang,O0,3,18,2 4 44,16.666666666666668
+fill0,complement_check,clang,O1,3,4,0 2 6,75.0
+fill0,complement_check,clang,O2,3,4,0 2 6,75.0
+fill0,complement_check,clang,O3,3,4,0 2 6,75.0
+fill0,complement_check,clang,Os,3,4,0 2 6,75.0
+fill0,complement_check,gcc,O0,4,20,6 8 42 44,20.0
+fill0,complement_check,gcc,O1,3,5,0 2 4,60.0
+fill0,complement_check,gcc,O2,3,4,0 2 6,75.0
+fill0,complement_check,gcc,O3,3,4,0 2 6,75.0
+fill0,complement_check,gcc,Os,3,4,0 2 4,75.0
+fill0,complement_check,gcchard,O0,4,25,6 8 78 80,16.0
+fill0,complement_check,gcchard,O1,1,12,8,8.333333333333334
+fill0,complement_check,gcchard,O2,2,11,6 12,18.181818181818183
+fill0,complement_check,gcchard,O3,2,11,6 12,18.181818181818183
+fill0,complement_check,gcchard,Os,2,11,6 8,18.181818181818183
+fill0,countdown_done,clang,O0,4,13,4 10 12 22,30.76923076923077
+fill0,countdown_done,clang,O1,3,5,0 2 6,60.0
+fill0,countdown_done,clang,O2,3,5,0 2 6,60.0
+fill0,countdown_done,clang,O3,3,5,0 2 6,60.0
+fill0,countdown_done,clang,Os,3,5,0 2 6,60.0
+fill0,countdown_done,gcc,O0,6,15,8 12 14 16 22 24,40.0
+fill0,countdown_done,gcc,O1,3,5,0 2 4,60.0
+fill0,countdown_done,gcc,O2,3,5,0 2 4,60.0
+fill0,countdown_done,gcc,O3,3,5,0 2 4,60.0
+fill0,countdown_done,gcc,Os,3,5,0 2 4,60.0
+fill0,countdown_done,gcchard,O0,3,20,8 40 42,15.0
+fill0,countdown_done,gcchard,O1,1,13,8,7.6923076923076925
+fill0,countdown_done,gcchard,O2,1,13,8,7.6923076923076925
+fill0,countdown_done,gcchard,O3,1,13,8,7.6923076923076925
+fill0,countdown_done,gcchard,Os,1,13,8,7.6923076923076925
+fill0,debug_allowed,clang,O0,4,14,2 8 14 24,28.571428571428573
+fill0,debug_allowed,clang,O1,5,7,0 4 6 8 12,71.42857142857143
+fill0,debug_allowed,clang,O2,5,7,0 4 6 8 12,71.42857142857143
+fill0,debug_allowed,clang,O3,5,7,0 4 6 8 12,71.42857142857143
+fill0,debug_allowed,clang,Os,5,7,0 4 6 8 12,71.42857142857143
+fill0,debug_allowed,gcc,O0,7,17,6 10 12 14 20 26 28,41.1764705882353
+fill0,debug_allowed,gcc,O1,4,8,0 2 4 12,50.0
+fill0,debug_allowed,gcc,O2,4,8,0 2 4 12,50.0
+fill0,debug_allowed,gcc,O3,4,8,0 2 4 12,50.0
+fill0,debug_allowed,gcc,Os,4,8,0 2 4 12,50.0
+fill0,debug_allowed,gcchard,O0,3,25,6 54 56,12.0
+fill0,debug_allowed,gcchard,O1,3,18,20 24 36,16.666666666666668
+fill0,debug_allowed,gcchard,O2,2,17,24 36,11.764705882352942
+fill0,debug_allowed,gcchard,O3,2,17,24 36,11.764705882352942
+fill0,debug_allowed,gcchard,Os,3,18,22 28 40,16.666666666666668
+fill0,double_check,clang,O0,3,13,2 4 34,23.076923076923077
+fill0,double_check,clang,O1,3,4,0 2 6,75.0
+fill0,double_check,clang,O2,3,4,0 2 6,75.0
+fill0,double_check,clang,O3,3,4,0 2 6,75.0
+fill0,double_check,clang,Os,3,4,0 2 6,75.0
+fill0,double_check,gcc,O0,4,15,6 8 30 32,26.666666666666668
+fill0,double_check,gcc,O1,3,5,0 2 4,60.0
+fill0,double_check,gcc,O2,3,4,0 2 6,75.0
+fill0,double_check,gcc,O3,3,4,0 2 6,75.0
+fill0,double_check,gcc,Os,3,4,0 2 4,75.0
+fill0,double_check,gcchard,O0,4,20,6 8 66 68,20.0
+fill0,double_check,gcchard,O1,1,12,8,8.333333333333334
+fill0,double_check,gcchard,O2,2,11,6 12,18.181818181818183
+fill0,double_check,gcchard,O3,2,11,6 12,18.181818181818183
+fill0,double_check,gcchard,Os,2,11,6 8,18.181818181818183
+fill0,inverted_compare,clang,O0,2,23,2 4,8.695652173913043
+fill0,inverted_compare,clang,O1,3,4,0 2 6,75.0
+fill0,inverted_compare,clang,O2,3,4,0 2 6,75.0
+fill0,inverted_compare,clang,O3,3,4,0 2 6,75.0
+fill0,inverted_compare,clang,Os,3,4,0 2 6,75.0
+fill0,inverted_compare,gcc,O0,3,30,6 8 60,10.0
+fill0,inverted_compare,gcc,O1,3,5,0 2 4,60.0
+fill0,inverted_compare,gcc,O2,3,4,0 2 6,75.0
+fill0,inverted_compare,gcc,O3,3,4,0 2 6,75.0
+fill0,inverted_compare,gcc,Os,3,4,0 2 4,75.0
+fill0,inverted_compare,gcchard,O0,3,55,6 8 136,5.454545454545454
+fill0,inverted_compare,gcchard,O1,1,12,8,8.333333333333334
+fill0,inverted_compare,gcchard,O2,2,11,6 12,18.181818181818183
+fill0,inverted_compare,gcchard,O3,2,11,6 12,18.181818181818183
+fill0,inverted_compare,gcchard,Os,2,11,6 8,18.181818181818183
+fill0,lock_state_ready,clang,O0,5,16,8 10 16 18 28,31.25
+fill0,lock_state_ready,clang,O1,5,6,0 4 8 10 14,83.33333333333333
+fill0,lock_state_ready,clang,O2,5,6,0 4 8 10 14,83.33333333333333
+fill0,lock_state_ready,clang,O3,5,6,0 4 8 10 14,83.33333333333333
+fill0,lock_state_ready,clang,Os,5,6,0 4 8 10 14,83.33333333333333
+fill0,lock_state_ready,gcc,O0,6,17,12 14 18 20 26 28,35.294117647058826
+fill0,lock_state_ready,gcc,O1,4,7,0 2 4 10,57.142857142857146
+fill0,lock_state_ready,gcc,O2,4,7,0 2 4 10,57.142857142857146
+fill0,lock_state_ready,gcc,O3,4,7,0 2 4 10,57.142857142857146
+fill0,lock_state_ready,gcc,Os,4,7,0 2 4 10,57.142857142857146
+fill0,lock_state_ready,gcchard,O0,2,25,54 56,8.0
+fill0,lock_state_ready,gcchard,O1,2,22,26 40,9.090909090909092
+fill0,lock_state_ready,gcchard,O2,5,18,4 10 26 32 44,27.77777777777778
+fill0,lock_state_ready,gcchard,O3,5,18,4 10 26 32 44,27.77777777777778
+fill0,lock_state_ready,gcchard,Os,5,20,6 10 30 32 44,25.0
+fill0,lockout_check,clang,O0,8,19,2 4 6 12 16 18 26 30,42.10526315789474
+fill0,lockout_check,clang,O1,4,8,6 10 14 18,50.0
+fill0,lockout_check,clang,O2,4,8,6 10 14 18,50.0
+fill0,lockout_check,clang,O3,4,8,6 10 14 18,50.0
+fill0,lockout_check,clang,Os,4,8,6 10 14 18,50.0
+fill0,lockout_check,gcc,O0,11,20,6 8 10 12 16 18 20 22 26 28 32,55.0
+fill0,lockout_check,gcc,O1,4,7,0 2 4 10,57.142857142857146
+fill0,lockout_check,gcc,O2,4,7,0 2 4 10,57.142857142857146
+fill0,lockout_check,gcc,O3,4,7,0 2 4 10,57.142857142857146
+fill0,lockout_check,gcc,Os,4,7,0 2 4 10,57.142857142857146
+fill0,lockout_check,gcchard,O0,7,28,6 8 24 26 48 50 60,25.0
+fill0,lockout_check,gcchard,O1,3,21,6 28 40,14.285714285714286
+fill0,lockout_check,gcchard,O2,2,20,28 40,10.0
+fill0,lockout_check,gcchard,O3,2,20,28 40,10.0
+fill0,lockout_check,gcchard,Os,3,22,6 34 46,13.636363636363637
+fill0,loop_count_check,clang,O0,12,30,2 4 16 18 20 34 36 38 42 44 46 56,40.0
+fill0,loop_count_check,clang,O1,3,5,4 6 10,60.0
+fill0,loop_count_check,clang,O2,3,5,4 6 10,60.0
+fill0,loop_count_check,clang,O3,3,5,4 6 10,60.0
+fill0,loop_count_check,clang,Os,3,5,4 6 10,60.0
+fill0,loop_count_check,gcc,O0,14,30,6 8 20 28 30 32 34 36 38 42 44 46 52 54,46.666666666666664
+fill0,loop_count_check,gcc,O1,5,13,0 12 14 16 20,38.46153846153846
+fill0,loop_count_check,gcc,O2,3,5,4 6 10,60.0
+fill0,loop_count_check,gcc,O3,3,5,4 6 10,60.0
+fill0,loop_count_check,gcc,Os,3,5,4 6 8,60.0
+fill0,loop_count_check,gcchard,O0,7,42,6 8 26 34 36 88 90,16.666666666666668
+fill0,loop_count_check,gcchard,O1,1,31,52,3.225806451612903
+fill0,loop_count_check,gcchard,O2,2,12,10 16,16.666666666666668
+fill0,loop_count_check,gcchard,O3,2,12,10 16,16.666666666666668
+fill0,loop_count_check,gcchard,Os,2,12,10 12,16.666666666666668
+fill0,magic_success,clang,O0,5,13,2 4 10 12 24,38.46153846153846
+fill0,magic_success,clang,O1,3,5,0 2 6,60.0
+fill0,magic_success,clang,O2,3,5,0 2 6,60.0
+fill0,magic_success,clang,O3,3,5,0 2 6,60.0
+fill0,magic_success,clang,Os,3,5,0 2 6,60.0
+fill0,magic_success,gcc,O0,8,15,6 8 10 12 14 16 24 26,53.333333333333336
+fill0,magic_success,gcc,O1,2,5,0 8,40.0
+fill0,magic_success,gcc,O2,2,5,0 8,40.0
+fill0,magic_success,gcc,O3,2,5,0 8,40.0
+fill0,magic_success,gcc,Os,2,5,0 8,40.0
+fill0,magic_success,gcchard,O0,4,20,6 8 42 44,20.0
+fill0,magic_success,gcchard,O1,1,8,12,12.5
+fill0,magic_success,gcchard,O2,1,8,12,12.5
+fill0,magic_success,gcchard,O3,1,8,12,12.5
+fill0,magic_success,gcchard,Os,1,8,24,12.5
+fill0,or_check,clang,O0,3,16,8 18 28,18.75
+fill0,or_check,clang,O1,6,8,0 2 4 8 12 14,75.0
+fill0,or_check,clang,O2,6,8,0 2 4 8 12 14,75.0
+fill0,or_check,clang,O3,6,8,0 2 4 8 12 14,75.0
+fill0,or_check,clang,Os,6,8,0 2 4 8 12 14,75.0
+fill0,or_check,gcc,O0,4,17,12 20 26 28,23.529411764705884
+fill0,or_check,gcc,O1,2,7,0 10,28.571428571428573
+fill0,or_check,gcc,O2,2,7,0 10,28.571428571428573
+fill0,or_check,gcc,O3,2,7,0 10,28.571428571428573
+fill0,or_check,gcc,Os,2,7,0 10,28.571428571428573
+fill0,or_check,gcchard,O0,2,23,54 56,8.695652173913043
+fill0,or_check,gcchard,O1,2,22,6 26,9.090909090909092
+fill0,or_check,gcchard,O2,5,18,4 10 26 32 44,27.77777777777778
+fill0,or_check,gcchard,O3,5,18,4 10 26 32 44,27.77777777777778
+fill0,or_check,gcchard,Os,4,20,6 10 32 34,20.0
+fill0,password_early_exit,clang,O0,9,31,2 4 6 14 20 34 38 52 58,29.032258064516128
+fill0,password_early_exit,clang,O1,4,14,4 12 14 24,28.571428571428573
+fill0,password_early_exit,clang,O2,5,9,0 6 8 10 20,55.55555555555556
+fill0,password_early_exit,clang,O3,5,9,0 6 8 10 20,55.55555555555556
+fill0,password_early_exit,clang,Os,4,14,4 12 14 24,28.571428571428573
+fill0,password_early_exit,gcc,O0,11,33,6 8 16 18 20 28 30 44 52 54 58,33.333333333333336
+fill0,password_early_exit,gcc,O1,4,10,2 10 18 24,40.0
+fill0,password_early_exit,gcc,O2,4,10,2 12 16 22,40.0
+fill0,password_early_exit,gcc,O3,7,8,0 4 8 10 14 18 40,87.5
+fill0,password_early_exit,gcc,Os,4,10,2 8 20 26,40.0
+fill0,password_early_exit,gcchard,O0,10,41,6 8 22 24 26 28 42 44 64 86,24.390243902439025
+fill0,password_early_exit,gcchard,O1,3,17,0 4 36,17.647058823529413
+fill0,password_early_exit,gcchard,O2,3,18,0 4 46,16.666666666666668
+fill0,password_early_exit,gcchard,O3,4,16,0 12 66 70,25.0
+fill0,password_early_exit,gcchard,Os,2,18,4 46,11.11111111111111
+fill0,pin_4digit_loop,clang,O0,14,32,2 4 6 14 20 22 24 26 32 40 46 50 54 60,43.75
+fill0,pin_4digit_loop,clang,O1,8,13,0 4 8 14 16 22 24 28,61.53846153846154
+fill0,pin_4digit_loop,clang,O2,3,5,0 4 8,60.0
+fill0,pin_4digit_loop,clang,O3,3,5,0 4 8,60.0
+fill0,pin_4digit_loop,clang,Os,8,13,0 4 8 14 16 22 24 28,61.53846153846154
+fill0,pin_4digit_loop,gcc,O0,14,30,6 8 16 18 20 22 24 26 34 38 40 50 52 56,46.666666666666664
+fill0,pin_4digit_loop,gcc,O1,5,10,2 4 12 18 24,50.0
+fill0,pin_4digit_loop,gcc,O2,7,10,0 4 8 16 18 20 26,70.0
+fill0,pin_4digit_loop,gcc,O3,5,10,0 2 4 8 22,50.0
+fill0,pin_4digit_loop,gcc,Os,5,10,2 4 10 16 22,50.0
+fill0,pin_4digit_loop,gcchard,O0,11,38,6 8 22 24 26 28 30 32 52 54 84,28.94736842105263
+fill0,pin_4digit_loop,gcchard,O1,3,16,2 4 34,18.75
+fill0,pin_4digit_loop,gcchard,O2,3,17,0 4 44,17.647058823529413
+fill0,pin_4digit_loop,gcchard,O3,6,14,0 2 4 8 18 24,42.857142857142854
+fill0,pin_4digit_loop,gcchard,Os,3,18,4 6 48,16.666666666666668
+fill0,pin_check,clang,O0,5,13,2 4 10 12 22,38.46153846153846
+fill0,pin_check,clang,O1,3,4,0 2 6,75.0
+fill0,pin_check,clang,O2,3,4,0 2 6,75.0
+fill0,pin_check,clang,O3,3,4,0 2 6,75.0
+fill0,pin_check,clang,Os,3,4,0 2 6,75.0
+fill0,pin_check,gcc,O0,8,15,6 8 10 12 14 16 22 24,53.333333333333336
+fill0,pin_check,gcc,O1,3,5,0 2 4,60.0
+fill0,pin_check,gcc,O2,3,4,0 2 6,75.0
+fill0,pin_check,gcc,O3,3,4,0 2 6,75.0
+fill0,pin_check,gcc,Os,3,4,0 2 4,75.0
+fill0,pin_check,gcchard,O0,4,20,6 8 40 42,20.0
+fill0,pin_check,gcchard,O1,1,12,8,8.333333333333334
+fill0,pin_check,gcchard,O2,2,11,6 12,18.181818181818183
+fill0,pin_check,gcchard,O3,2,11,6 12,18.181818181818183
+fill0,pin_check,gcchard,Os,2,11,6 8,18.181818181818183
+fill0,range_check,clang,O0,5,19,4 12 14 24 34,26.31578947368421
+fill0,range_check,clang,O1,5,10,0 2 10 16 20,50.0
+fill0,range_check,clang,O2,5,10,0 2 10 16 20,50.0
+fill0,range_check,clang,O3,5,10,0 2 10 16 20,50.0
+fill0,range_check,clang,Os,5,10,0 2 10 16 20,50.0
+fill0,range_check,gcc,O0,8,20,8 12 14 16 18 26 32 34,40.0
+fill0,range_check,gcc,O1,4,9,2 4 6 14,44.44444444444444
+fill0,range_check,gcc,O2,4,9,2 4 6 14,44.44444444444444
+fill0,range_check,gcc,O3,4,9,2 4 6 14,44.44444444444444
+fill0,range_check,gcc,Os,4,9,2 4 6 14,44.44444444444444
+fill0,range_check,gcchard,O0,3,32,8 68 70,9.375
+fill0,range_check,gcchard,O1,2,26,32 48,7.6923076923076925
+fill0,range_check,gcchard,O2,2,24,32 48,8.333333333333334
+fill0,range_check,gcchard,O3,2,24,32 48,8.333333333333334
+fill0,range_check,gcchard,Os,2,26,32 50,7.6923076923076925
+fill0,retry_counter,clang,O0,5,18,2 14 18 20 22,27.77777777777778
+fill0,retry_counter,clang,O1,5,9,2 6 10 12 16,55.55555555555556
+fill0,retry_counter,clang,O2,5,9,2 6 10 12 16,55.55555555555556
+fill0,retry_counter,clang,O3,5,9,2 6 10 12 16,55.55555555555556
+fill0,retry_counter,clang,Os,5,9,2 6 10 12 16,55.55555555555556
+fill0,retry_counter,gcc,O0,9,19,6 10 12 16 18 20 22 24 32,47.36842105263158
+fill0,retry_counter,gcc,O1,4,8,0 2 4 12,50.0
+fill0,retry_counter,gcc,O2,4,8,0 2 4 12,50.0
+fill0,retry_counter,gcc,O3,4,8,0 2 4 12,50.0
+fill0,retry_counter,gcc,Os,4,8,0 2 4 12,50.0
+fill0,retry_counter,gcchard,O0,4,27,6 24 26 60,14.814814814814815
+fill0,retry_counter,gcchard,O1,2,21,24 40,9.523809523809524
+fill0,retry_counter,gcchard,O2,1,21,40,4.761904761904762
+fill0,retry_counter,gcchard,O3,1,21,40,4.761904761904762
+fill0,retry_counter,gcchard,Os,2,22,26 44,9.090909090909092
+fill0,short_circuit,clang,O0,5,21,10 12 18 28 38,23.80952380952381
+fill0,short_circuit,clang,O1,5,9,0 2 4 14 18,55.55555555555556
+fill0,short_circuit,clang,O2,5,9,0 2 4 14 18,55.55555555555556
+fill0,short_circuit,clang,O3,5,9,0 2 4 14 20,55.55555555555556
+fill0,short_circuit,clang,Os,5,9,0 2 4 14 18,55.55555555555556
+fill0,short_circuit,gcc,O0,6,21,14 16 20 28 34 36,28.571428571428573
+fill0,short_circuit,gcc,O1,5,11,0 4 8 14 16,45.45454545454545
+fill0,short_circuit,gcc,O2,4,10,0 4 8 16,40.0
+fill0,short_circuit,gcc,O3,4,10,0 4 8 16,40.0
+fill0,short_circuit,gcc,Os,7,10,0 2 4 8 10 12 16,70.0
+fill0,short_circuit,gcchard,O0,2,32,76 78,6.25
+fill0,short_circuit,gcchard,O1,1,25,10,4.0
+fill0,short_circuit,gcchard,O2,2,23,10 32,8.695652173913043
+fill0,short_circuit,gcchard,O3,2,23,10 32,8.695652173913043
+fill0,short_circuit,gcchard,Os,4,24,26 36 38 52,16.666666666666668
+fill0,signature_status,clang,O0,6,19,2 12 16 20 26 30,31.57894736842105
+fill0,signature_status,clang,O1,3,5,0 4 10,60.0
+fill0,signature_status,clang,O2,3,5,0 4 10,60.0
+fill0,signature_status,clang,O3,3,5,0 4 10,60.0
+fill0,signature_status,clang,Os,3,5,0 4 10,60.0
+fill0,signature_status,gcc,O0,9,20,6 10 12 16 18 22 26 28 32,45.0
+fill0,signature_status,gcc,O1,4,7,0 2 4 10,57.142857142857146
+fill0,signature_status,gcc,O2,4,7,0 2 4 10,57.142857142857146
+fill0,signature_status,gcc,O3,4,7,0 2 4 10,57.142857142857146
+fill0,signature_status,gcc,Os,4,7,0 2 4 10,57.142857142857146
+fill0,signature_status,gcchard,O0,5,28,6 24 26 48 60,17.857142857142858
+fill0,signature_status,gcchard,O1,2,20,26 38,10.0
+fill0,signature_status,gcchard,O2,4,17,4 10 28 40,23.529411764705884
+fill0,signature_status,gcchard,O3,4,17,4 10 28 40,23.529411764705884
+fill0,signature_status,gcchard,Os,4,19,4 6 28 40,21.05263157894737
+fill0,three_cond_and,clang,O0,7,21,10 12 18 20 26 28 38,33.333333333333336
+fill0,three_cond_and,clang,O1,6,8,0 4 8 10 14 20,75.0
+fill0,three_cond_and,clang,O2,6,8,0 4 8 10 14 20,75.0
+fill0,three_cond_and,clang,O3,6,8,0 4 8 10 14 20,75.0
+fill0,three_cond_and,clang,Os,6,8,0 4 8 10 14 20,75.0
+fill0,three_cond_and,gcc,O0,8,21,14 16 20 22 26 28 34 36,38.095238095238095
+fill0,three_cond_and,gcc,O1,9,13,0 4 6 8 12 14 16 18 20,69.23076923076923
+fill0,three_cond_and,gcc,O2,6,10,0 4 6 8 10 16,60.0
+fill0,three_cond_and,gcc,O3,6,10,0 4 6 8 10 16,60.0
+fill0,three_cond_and,gcc,Os,8,10,0 2 4 6 8 10 12 16,80.0
+fill0,three_cond_and,gcchard,O0,2,34,76 78,5.882352941176471
+fill0,three_cond_and,gcchard,O1,2,29,10 30,6.896551724137931
+fill0,three_cond_and,gcchard,O2,2,25,10 38,8.0
+fill0,three_cond_and,gcchard,O3,2,25,10 38,8.0
+fill0,three_cond_and,gcchard,Os,3,26,10 38 40,11.538461538461538
+fill0,two_factor,clang,O0,6,16,8 10 14 16 18 28,37.5
+fill0,two_factor,clang,O1,4,6,0 4 8 14,66.66666666666667
+fill0,two_factor,clang,O2,4,6,0 4 8 14,66.66666666666667
+fill0,two_factor,clang,O3,4,6,0 4 8 14,66.66666666666667
+fill0,two_factor,clang,Os,4,6,0 4 8 14,66.66666666666667
+fill0,two_factor,gcc,O0,7,17,12 14 16 18 20 26 28,41.1764705882353
+fill0,two_factor,gcc,O1,4,7,0 2 4 10,57.142857142857146
+fill0,two_factor,gcc,O2,4,7,0 2 4 10,57.142857142857146
+fill0,two_factor,gcc,O3,4,7,0 2 4 10,57.142857142857146
+fill0,two_factor,gcc,Os,4,7,0 2 4 10,57.142857142857146
+fill0,two_factor,gcchard,O0,2,25,54 56,8.0
+fill0,two_factor,gcchard,O1,1,22,40,4.545454545454546
+fill0,two_factor,gcchard,O2,5,18,4 10 26 32 44,27.77777777777778
+fill0,two_factor,gcchard,O3,5,18,4 10 26 32 44,27.77777777777778
+fill0,two_factor,gcchard,Os,5,20,6 10 30 32 44,25.0
+fill0,two_stage_verify,clang,O0,6,20,8 14 18 22 28 32,30.0
+fill0,two_stage_verify,clang,O1,5,6,0 4 8 10 14,83.33333333333333
+fill0,two_stage_verify,clang,O2,5,6,0 4 8 10 14,83.33333333333333
+fill0,two_stage_verify,clang,O3,5,6,0 4 8 10 14,83.33333333333333
+fill0,two_stage_verify,clang,Os,5,6,0 4 8 10 14,83.33333333333333
+fill0,two_stage_verify,gcc,O0,7,20,12 16 18 22 26 28 32,35.0
+fill0,two_stage_verify,gcc,O1,4,7,0 2 4 10,57.142857142857146
+fill0,two_stage_verify,gcc,O2,4,7,0 2 4 10,57.142857142857146
+fill0,two_stage_verify,gcc,O3,4,7,0 2 4 10,57.142857142857146
+fill0,two_stage_verify,gcc,Os,4,7,0 2 4 10,57.142857142857146
+fill0,two_stage_verify,gcchard,O0,3,28,24 48 60,10.714285714285714
+fill0,two_stage_verify,gcchard,O1,2,22,26 40,9.090909090909092
+fill0,two_stage_verify,gcchard,O2,3,18,4 32 44,16.666666666666668
+fill0,two_stage_verify,gcchard,O3,3,18,4 32 44,16.666666666666668
+fill0,two_stage_verify,gcchard,Os,4,20,6 10 34 46,20.0
+fill0,verify_error_code,clang,O0,3,11,2 10 14,27.272727272727273
+fill0,verify_error_code,clang,O1,2,3,0 4,66.66666666666667
+fill0,verify_error_code,clang,O2,2,3,0 4,66.66666666666667
+fill0,verify_error_code,clang,O3,2,3,0 4,66.66666666666667
+fill0,verify_error_code,clang,Os,2,3,0 4,66.66666666666667
+fill0,verify_error_code,gcc,O0,6,14,6 8 10 14 16 20,42.857142857142854
+fill0,verify_error_code,gcc,O1,2,3,0 4,66.66666666666667
+fill0,verify_error_code,gcc,O2,2,3,0 4,66.66666666666667
+fill0,verify_error_code,gcc,O3,2,3,0 4,66.66666666666667
+fill0,verify_error_code,gcc,Os,2,3,0 4,66.66666666666667
+fill0,verify_error_code,gcchard,O0,4,17,6 22 24 34,23.529411764705884
+fill0,verify_error_code,gcchard,O1,2,9,2 6,22.22222222222222
+fill0,verify_error_code,gcchard,O2,2,9,2 8,22.22222222222222
+fill0,verify_error_code,gcchard,O3,2,9,2 8,22.22222222222222
+fill0,verify_error_code,gcchard,Os,2,9,2 8,22.22222222222222
+fillFF,admin_mode,clang,O0,7,16,4 8 10 14 16 28 30,43.75
+fillFF,admin_mode,clang,O1,5,8,2 6 8 10 14,62.5
+fillFF,admin_mode,clang,O2,5,8,2 6 8 10 14,62.5
+fillFF,admin_mode,clang,O3,5,8,2 6 8 10 14,62.5
+fillFF,admin_mode,clang,Os,5,8,2 6 8 10 14,62.5
+fillFF,admin_mode,gcc,O0,7,17,8 12 14 16 20 26 28,41.1764705882353
+fillFF,admin_mode,gcc,O1,3,8,2 4 12,37.5
+fillFF,admin_mode,gcc,O2,3,8,2 4 12,37.5
+fillFF,admin_mode,gcc,O3,3,8,2 4 12,37.5
+fillFF,admin_mode,gcc,Os,3,8,2 4 12,37.5
+fillFF,admin_mode,gcchard,O0,3,25,8 54 56,12.0
+fillFF,admin_mode,gcchard,O1,1,20,38,5.0
+fillFF,admin_mode,gcchard,O2,3,18,22 28 40,16.666666666666668
+fillFF,admin_mode,gcchard,O3,3,18,22 28 40,16.666666666666668
+fillFF,admin_mode,gcchard,Os,3,19,24 26 38,15.789473684210526
+fillFF,auth_flag,clang,O0,4,11,6 8 18 20,36.36363636363637
+fillFF,auth_flag,clang,O1,3,4,0 2 6,75.0
+fillFF,auth_flag,clang,O2,3,4,0 2 6,75.0
+fillFF,auth_flag,clang,O3,3,4,0 2 6,75.0
+fillFF,auth_flag,clang,Os,3,4,0 2 6,75.0
+fillFF,auth_flag,gcc,O0,4,13,10 12 18 20,30.76923076923077
+fillFF,auth_flag,gcc,O1,3,5,0 2 4,60.0
+fillFF,auth_flag,gcc,O2,3,4,0 4 8,75.0
+fillFF,auth_flag,gcc,O3,3,4,0 4 8,75.0
+fillFF,auth_flag,gcc,Os,2,4,4 6,50.0
+fillFF,auth_flag,gcchard,O0,2,16,32 34,12.5
+fillFF,auth_flag,gcchard,O1,1,11,6,9.090909090909092
+fillFF,auth_flag,gcchard,O2,2,10,6 12,20.0
+fillFF,auth_flag,gcchard,O3,2,10,6 12,20.0
+fillFF,auth_flag,gcchard,Os,2,10,6 8,20.0
+fillFF,boot_verify_ok,clang,O0,5,12,6 10 12 22 24,41.666666666666664
+fillFF,boot_verify_ok,clang,O1,4,5,0 4 6 10,80.0
+fillFF,boot_verify_ok,clang,O2,4,5,0 4 6 10,80.0
+fillFF,boot_verify_ok,clang,O3,4,5,0 4 6 10,80.0
+fillFF,boot_verify_ok,clang,Os,4,5,0 4 6 10,80.0
+fillFF,boot_verify_ok,gcc,O0,5,14,10 14 16 22 24,35.714285714285715
+fillFF,boot_verify_ok,gcc,O1,4,6,0 4 6 8,66.66666666666667
+fillFF,boot_verify_ok,gcc,O2,4,5,0 4 6 10,80.0
+fillFF,boot_verify_ok,gcc,O3,4,5,0 4 6 10,80.0
+fillFF,boot_verify_ok,gcc,Os,3,5,0 6 8,60.0
+fillFF,boot_verify_ok,gcchard,O0,2,18,44 46,11.11111111111111
+fillFF,boot_verify_ok,gcchard,O1,2,12,2 10,16.666666666666668
+fillFF,boot_verify_ok,gcchard,O2,3,11,0 8 14,27.272727272727273
+fillFF,boot_verify_ok,gcchard,O3,3,11,0 8 14,27.272727272727273
+fillFF,boot_verify_ok,gcchard,Os,3,11,0 8 10,27.272727272727273
+fillFF,compare_constant_time,clang,O0,14,27,4 10 16 20 24 28 32 36 40 44 48 52 54 58,51.851851851851855
+fillFF,compare_constant_time,clang,O1,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fillFF,compare_constant_time,clang,O2,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fillFF,compare_constant_time,clang,O3,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fillFF,compare_constant_time,clang,Os,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fillFF,compare_constant_time,gcc,O0,22,42,8 12 14 20 22 24 26 30 34 36 40 44 46 50 54 56 60 64 66 70 72 76,52.38095238095238
+fillFF,compare_constant_time,gcc,O1,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fillFF,compare_constant_time,gcc,O2,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fillFF,compare_constant_time,gcc,O3,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fillFF,compare_constant_time,gcc,Os,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fillFF,compare_constant_time,gcchard,O0,22,42,8 12 14 20 22 24 26 30 34 36 40 44 46 50 54 56 60 64 66 70 72 76,52.38095238095238
+fillFF,compare_constant_time,gcchard,O1,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fillFF,compare_constant_time,gcchard,O2,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fillFF,compare_constant_time,gcchard,O3,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fillFF,compare_constant_time,gcchard,Os,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+fillFF,complement_check,clang,O0,2,18,44 46,11.11111111111111
+fillFF,complement_check,clang,O1,3,4,0 2 6,75.0
+fillFF,complement_check,clang,O2,3,4,0 2 6,75.0
+fillFF,complement_check,clang,O3,3,4,0 2 6,75.0
+fillFF,complement_check,clang,Os,3,4,0 2 6,75.0
+fillFF,complement_check,gcc,O0,2,20,42 44,10.0
+fillFF,complement_check,gcc,O1,3,5,0 2 4,60.0
+fillFF,complement_check,gcc,O2,3,4,0 2 6,75.0
+fillFF,complement_check,gcc,O3,3,4,0 2 6,75.0
+fillFF,complement_check,gcc,Os,2,4,2 4,50.0
+fillFF,complement_check,gcchard,O0,2,25,78 80,8.0
+fillFF,complement_check,gcchard,O1,1,12,8,8.333333333333334
+fillFF,complement_check,gcchard,O2,2,11,6 12,18.181818181818183
+fillFF,complement_check,gcchard,O3,2,11,6 12,18.181818181818183
+fillFF,complement_check,gcchard,Os,2,11,6 8,18.181818181818183
+fillFF,countdown_done,clang,O0,5,13,4 10 12 22 24,38.46153846153846
+fillFF,countdown_done,clang,O1,3,5,0 2 6,60.0
+fillFF,countdown_done,clang,O2,3,5,0 2 6,60.0
+fillFF,countdown_done,clang,O3,3,5,0 2 6,60.0
+fillFF,countdown_done,clang,Os,3,5,0 2 6,60.0
+fillFF,countdown_done,gcc,O0,6,15,8 12 14 16 22 24,40.0
+fillFF,countdown_done,gcc,O1,3,5,0 2 4,60.0
+fillFF,countdown_done,gcc,O2,3,5,0 2 4,60.0
+fillFF,countdown_done,gcc,O3,3,5,0 2 4,60.0
+fillFF,countdown_done,gcc,Os,3,5,0 2 4,60.0
+fillFF,countdown_done,gcchard,O0,3,20,8 40 42,15.0
+fillFF,countdown_done,gcchard,O1,1,13,8,7.6923076923076925
+fillFF,countdown_done,gcchard,O2,1,13,8,7.6923076923076925
+fillFF,countdown_done,gcchard,O3,1,13,8,7.6923076923076925
+fillFF,countdown_done,gcchard,Os,1,13,8,7.6923076923076925
+fillFF,debug_allowed,clang,O0,5,14,4 8 14 24 26,35.714285714285715
+fillFF,debug_allowed,clang,O1,5,7,0 4 6 8 12,71.42857142857143
+fillFF,debug_allowed,clang,O2,5,7,0 4 6 8 12,71.42857142857143
+fillFF,debug_allowed,clang,O3,5,7,0 4 6 8 12,71.42857142857143
+fillFF,debug_allowed,clang,Os,5,7,0 4 6 8 12,71.42857142857143
+fillFF,debug_allowed,gcc,O0,6,17,8 12 14 20 26 28,35.294117647058826
+fillFF,debug_allowed,gcc,O1,3,8,2 4 12,37.5
+fillFF,debug_allowed,gcc,O2,3,8,2 4 12,37.5
+fillFF,debug_allowed,gcc,O3,3,8,2 4 12,37.5
+fillFF,debug_allowed,gcc,Os,3,8,2 4 12,37.5
+fillFF,debug_allowed,gcchard,O0,3,25,8 54 56,12.0
+fillFF,debug_allowed,gcchard,O1,3,18,20 24 36,16.666666666666668
+fillFF,debug_allowed,gcchard,O2,2,17,24 36,11.764705882352942
+fillFF,debug_allowed,gcchard,O3,2,17,24 36,11.764705882352942
+fillFF,debug_allowed,gcchard,Os,3,18,22 28 40,16.666666666666668
+fillFF,double_check,clang,O0,2,13,34 36,15.384615384615385
+fillFF,double_check,clang,O1,3,4,0 2 6,75.0
+fillFF,double_check,clang,O2,3,4,0 2 6,75.0
+fillFF,double_check,clang,O3,3,4,0 2 6,75.0
+fillFF,double_check,clang,Os,3,4,0 2 6,75.0
+fillFF,double_check,gcc,O0,2,15,30 32,13.333333333333334
+fillFF,double_check,gcc,O1,3,5,0 2 4,60.0
+fillFF,double_check,gcc,O2,3,4,0 2 6,75.0
+fillFF,double_check,gcc,O3,3,4,0 2 6,75.0
+fillFF,double_check,gcc,Os,2,4,2 4,50.0
+fillFF,double_check,gcchard,O0,2,20,66 68,10.0
+fillFF,double_check,gcchard,O1,1,12,8,8.333333333333334
+fillFF,double_check,gcchard,O2,2,11,6 12,18.181818181818183
+fillFF,double_check,gcchard,O3,2,11,6 12,18.181818181818183
+fillFF,double_check,gcchard,Os,2,11,6 8,18.181818181818183
+fillFF,inverted_compare,clang,O0,1,23,52,4.3478260869565215
+fillFF,inverted_compare,clang,O1,3,4,0 2 6,75.0
+fillFF,inverted_compare,clang,O2,3,4,0 2 6,75.0
+fillFF,inverted_compare,clang,O3,3,4,0 2 6,75.0
+fillFF,inverted_compare,clang,Os,3,4,0 2 6,75.0
+fillFF,inverted_compare,gcc,O0,1,30,60,3.3333333333333335
+fillFF,inverted_compare,gcc,O1,3,5,0 2 4,60.0
+fillFF,inverted_compare,gcc,O2,3,4,0 2 6,75.0
+fillFF,inverted_compare,gcc,O3,3,4,0 2 6,75.0
+fillFF,inverted_compare,gcc,Os,2,4,2 4,50.0
+fillFF,inverted_compare,gcchard,O0,1,55,136,1.8181818181818181
+fillFF,inverted_compare,gcchard,O1,1,12,8,8.333333333333334
+fillFF,inverted_compare,gcchard,O2,2,11,6 12,18.181818181818183
+fillFF,inverted_compare,gcchard,O3,2,11,6 12,18.181818181818183
+fillFF,inverted_compare,gcchard,Os,2,11,6 8,18.181818181818183
+fillFF,lock_state_ready,clang,O0,6,16,8 10 16 18 28 30,37.5
+fillFF,lock_state_ready,clang,O1,5,6,0 4 8 10 14,83.33333333333333
+fillFF,lock_state_ready,clang,O2,5,6,0 4 8 10 14,83.33333333333333
+fillFF,lock_state_ready,clang,O3,5,6,0 4 8 10 14,83.33333333333333
+fillFF,lock_state_ready,clang,Os,5,6,0 4 8 10 14,83.33333333333333
+fillFF,lock_state_ready,gcc,O0,6,17,12 14 18 20 26 28,35.294117647058826
+fillFF,lock_state_ready,gcc,O1,4,7,0 2 4 10,57.142857142857146
+fillFF,lock_state_ready,gcc,O2,4,7,0 2 4 10,57.142857142857146
+fillFF,lock_state_ready,gcc,O3,4,7,0 2 4 10,57.142857142857146
+fillFF,lock_state_ready,gcc,Os,4,7,0 2 4 10,57.142857142857146
+fillFF,lock_state_ready,gcchard,O0,2,25,54 56,8.0
+fillFF,lock_state_ready,gcchard,O1,2,22,26 40,9.090909090909092
+fillFF,lock_state_ready,gcchard,O2,5,18,4 10 26 32 44,27.77777777777778
+fillFF,lock_state_ready,gcchard,O3,5,18,4 10 26 32 44,27.77777777777778
+fillFF,lock_state_ready,gcchard,Os,5,20,6 10 30 32 44,25.0
+fillFF,lockout_check,clang,O0,9,19,2 6 12 14 16 18 26 28 30,47.36842105263158
+fillFF,lockout_check,clang,O1,4,8,6 10 14 18,50.0
+fillFF,lockout_check,clang,O2,4,8,6 10 14 18,50.0
+fillFF,lockout_check,clang,O3,4,8,6 10 14 18,50.0
+fillFF,lockout_check,clang,Os,4,8,6 10 14 18,50.0
+fillFF,lockout_check,gcc,O0,9,20,6 12 16 18 20 22 26 28 32,45.0
+fillFF,lockout_check,gcc,O1,4,7,0 2 4 10,57.142857142857146
+fillFF,lockout_check,gcc,O2,4,7,0 2 4 10,57.142857142857146
+fillFF,lockout_check,gcc,O3,4,7,0 2 4 10,57.142857142857146
+fillFF,lockout_check,gcc,Os,4,7,0 2 4 10,57.142857142857146
+fillFF,lockout_check,gcchard,O0,6,28,6 24 26 48 50 60,21.428571428571427
+fillFF,lockout_check,gcchard,O1,3,21,6 28 40,14.285714285714286
+fillFF,lockout_check,gcchard,O2,3,20,4 28 40,15.0
+fillFF,lockout_check,gcchard,O3,3,20,4 28 40,15.0
+fillFF,lockout_check,gcchard,Os,3,22,6 34 46,13.636363636363637
+fillFF,loop_count_check,clang,O0,13,30,2 10 16 18 20 34 36 38 42 44 46 56 58,43.333333333333336
+fillFF,loop_count_check,clang,O1,3,5,4 6 10,60.0
+fillFF,loop_count_check,clang,O2,3,5,4 6 10,60.0
+fillFF,loop_count_check,clang,O3,3,5,4 6 10,60.0
+fillFF,loop_count_check,clang,Os,3,5,4 6 10,60.0
+fillFF,loop_count_check,gcc,O0,14,30,6 16 20 28 30 32 34 36 38 42 44 46 52 54,46.666666666666664
+fillFF,loop_count_check,gcc,O1,5,13,0 12 14 16 20,38.46153846153846
+fillFF,loop_count_check,gcc,O2,3,5,4 6 10,60.0
+fillFF,loop_count_check,gcc,O3,3,5,4 6 10,60.0
+fillFF,loop_count_check,gcc,Os,2,5,6 8,40.0
+fillFF,loop_count_check,gcchard,O0,7,42,6 16 26 34 36 88 90,16.666666666666668
+fillFF,loop_count_check,gcchard,O1,1,31,52,3.225806451612903
+fillFF,loop_count_check,gcchard,O2,2,12,10 16,16.666666666666668
+fillFF,loop_count_check,gcchard,O3,2,12,10 16,16.666666666666668
+fillFF,loop_count_check,gcchard,Os,2,12,10 12,16.666666666666668
+fillFF,magic_success,clang,O0,4,13,10 12 24 26,30.76923076923077
+fillFF,magic_success,clang,O1,3,5,0 2 6,60.0
+fillFF,magic_success,clang,O2,3,5,0 2 6,60.0
+fillFF,magic_success,clang,O3,3,5,0 2 6,60.0
+fillFF,magic_success,clang,Os,3,5,0 2 6,60.0
+fillFF,magic_success,gcc,O0,4,15,14 16 24 26,26.666666666666668
+fillFF,magic_success,gcc,O1,2,5,0 8,40.0
+fillFF,magic_success,gcc,O2,2,5,0 8,40.0
+fillFF,magic_success,gcc,O3,2,5,0 8,40.0
+fillFF,magic_success,gcc,Os,2,5,0 8,40.0
+fillFF,magic_success,gcchard,O0,2,20,42 44,10.0
+fillFF,magic_success,gcchard,O1,1,8,12,12.5
+fillFF,magic_success,gcchard,O2,1,8,12,12.5
+fillFF,magic_success,gcchard,O3,1,8,12,12.5
+fillFF,magic_success,gcchard,Os,1,8,24,12.5
+fillFF,or_check,clang,O0,4,16,8 18 28 30,25.0
+fillFF,or_check,clang,O1,6,8,0 2 4 8 12 14,75.0
+fillFF,or_check,clang,O2,6,8,0 2 4 8 12 14,75.0
+fillFF,or_check,clang,O3,6,8,0 2 4 8 12 14,75.0
+fillFF,or_check,clang,Os,6,8,0 2 4 8 12 14,75.0
+fillFF,or_check,gcc,O0,4,17,12 20 26 28,23.529411764705884
+fillFF,or_check,gcc,O1,2,7,0 10,28.571428571428573
+fillFF,or_check,gcc,O2,2,7,0 10,28.571428571428573
+fillFF,or_check,gcc,O3,2,7,0 10,28.571428571428573
+fillFF,or_check,gcc,Os,2,7,0 10,28.571428571428573
+fillFF,or_check,gcchard,O0,2,23,54 56,8.695652173913043
+fillFF,or_check,gcchard,O1,2,22,6 26,9.090909090909092
+fillFF,or_check,gcchard,O2,5,18,4 10 26 32 44,27.77777777777778
+fillFF,or_check,gcchard,O3,5,18,4 10 26 32 44,27.77777777777778
+fillFF,or_check,gcchard,Os,4,20,6 10 32 34,20.0
+fillFF,password_early_exit,clang,O0,8,31,6 14 20 34 36 38 52 58,25.806451612903224
+fillFF,password_early_exit,clang,O1,4,14,4 12 14 24,28.571428571428573
+fillFF,password_early_exit,clang,O2,5,9,0 6 8 10 20,55.55555555555556
+fillFF,password_early_exit,clang,O3,5,9,0 6 8 10 20,55.55555555555556
+fillFF,password_early_exit,clang,Os,4,14,4 12 14 24,28.571428571428573
+fillFF,password_early_exit,gcc,O0,8,33,18 20 28 30 44 52 54 58,24.242424242424242
+fillFF,password_early_exit,gcc,O1,4,10,2 10 18 24,40.0
+fillFF,password_early_exit,gcc,O2,4,10,2 12 16 22,40.0
+fillFF,password_early_exit,gcc,O3,5,8,4 8 14 18 40,62.5
+fillFF,password_early_exit,gcc,Os,4,10,2 8 20 26,40.0
+fillFF,password_early_exit,gcchard,O0,8,41,22 24 26 28 42 44 64 86,19.51219512195122
+fillFF,password_early_exit,gcchard,O1,1,17,36,5.882352941176471
+fillFF,password_early_exit,gcchard,O2,1,18,46,5.555555555555555
+fillFF,password_early_exit,gcchard,O3,4,16,12 66 68 70,25.0
+fillFF,password_early_exit,gcchard,Os,2,18,4 46,11.11111111111111
+fillFF,pin_4digit_loop,clang,O0,13,32,6 14 20 22 24 26 32 40 46 48 50 54 60,40.625
+fillFF,pin_4digit_loop,clang,O1,7,13,0 8 14 16 22 24 28,53.84615384615385
+fillFF,pin_4digit_loop,clang,O2,3,5,0 4 8,60.0
+fillFF,pin_4digit_loop,clang,O3,3,5,0 4 8,60.0
+fillFF,pin_4digit_loop,clang,Os,7,13,0 8 14 16 22 24 28,53.84615384615385
+fillFF,pin_4digit_loop,gcc,O0,11,30,18 20 22 24 26 34 38 40 50 52 56,36.666666666666664
+fillFF,pin_4digit_loop,gcc,O1,5,10,2 4 12 18 24,50.0
+fillFF,pin_4digit_loop,gcc,O2,7,10,0 4 8 16 18 20 26,70.0
+fillFF,pin_4digit_loop,gcc,O3,4,10,0 4 8 22,40.0
+fillFF,pin_4digit_loop,gcc,Os,5,10,2 4 10 16 22,50.0
+fillFF,pin_4digit_loop,gcchard,O0,9,38,22 24 26 28 30 32 52 54 84,23.68421052631579
+fillFF,pin_4digit_loop,gcchard,O1,2,16,2 34,12.5
+fillFF,pin_4digit_loop,gcchard,O2,2,17,0 44,11.764705882352942
+fillFF,pin_4digit_loop,gcchard,O3,5,14,0 4 8 18 24,35.714285714285715
+fillFF,pin_4digit_loop,gcchard,Os,3,18,4 6 48,16.666666666666668
+fillFF,pin_check,clang,O0,4,13,10 12 22 24,30.76923076923077
+fillFF,pin_check,clang,O1,3,4,0 2 6,75.0
+fillFF,pin_check,clang,O2,3,4,0 2 6,75.0
+fillFF,pin_check,clang,O3,3,4,0 2 6,75.0
+fillFF,pin_check,clang,Os,3,4,0 2 6,75.0
+fillFF,pin_check,gcc,O0,4,15,14 16 22 24,26.666666666666668
+fillFF,pin_check,gcc,O1,3,5,0 2 4,60.0
+fillFF,pin_check,gcc,O2,3,4,0 2 6,75.0
+fillFF,pin_check,gcc,O3,3,4,0 2 6,75.0
+fillFF,pin_check,gcc,Os,2,4,2 4,50.0
+fillFF,pin_check,gcchard,O0,2,20,40 42,10.0
+fillFF,pin_check,gcchard,O1,1,12,8,8.333333333333334
+fillFF,pin_check,gcchard,O2,2,11,6 12,18.181818181818183
+fillFF,pin_check,gcchard,O3,2,11,6 12,18.181818181818183
+fillFF,pin_check,gcchard,Os,2,11,6 8,18.181818181818183
+fillFF,range_check,clang,O0,6,19,4 12 14 24 34 36,31.57894736842105
+fillFF,range_check,clang,O1,6,10,0 2 6 10 16 20,60.0
+fillFF,range_check,clang,O2,6,10,0 2 6 10 16 20,60.0
+fillFF,range_check,clang,O3,6,10,0 2 6 10 16 20,60.0
+fillFF,range_check,clang,Os,6,10,0 2 6 10 16 20,60.0
+fillFF,range_check,gcc,O0,8,20,8 12 14 16 18 26 32 34,40.0
+fillFF,range_check,gcc,O1,4,9,2 4 6 14,44.44444444444444
+fillFF,range_check,gcc,O2,4,9,2 4 6 14,44.44444444444444
+fillFF,range_check,gcc,O3,4,9,2 4 6 14,44.44444444444444
+fillFF,range_check,gcc,Os,4,9,2 4 6 14,44.44444444444444
+fillFF,range_check,gcchard,O0,3,32,8 68 70,9.375
+fillFF,range_check,gcchard,O1,2,26,32 48,7.6923076923076925
+fillFF,range_check,gcchard,O2,2,24,32 48,8.333333333333334
+fillFF,range_check,gcchard,O3,2,24,32 48,8.333333333333334
+fillFF,range_check,gcchard,Os,2,26,32 50,7.6923076923076925
+fillFF,retry_counter,clang,O0,8,18,2 4 14 16 18 20 22 34,44.44444444444444
+fillFF,retry_counter,clang,O1,5,9,2 6 10 12 16,55.55555555555556
+fillFF,retry_counter,clang,O2,5,9,2 6 10 12 16,55.55555555555556
+fillFF,retry_counter,clang,O3,5,9,2 6 10 12 16,55.55555555555556
+fillFF,retry_counter,clang,Os,5,9,2 6 10 12 16,55.55555555555556
+fillFF,retry_counter,gcc,O0,10,19,6 8 10 12 16 18 20 22 24 32,52.63157894736842
+fillFF,retry_counter,gcc,O1,4,8,0 2 4 12,50.0
+fillFF,retry_counter,gcc,O2,4,8,0 2 4 12,50.0
+fillFF,retry_counter,gcc,O3,4,8,0 2 4 12,50.0
+fillFF,retry_counter,gcc,Os,4,8,0 2 4 12,50.0
+fillFF,retry_counter,gcchard,O0,5,27,6 8 24 26 60,18.51851851851852
+fillFF,retry_counter,gcchard,O1,2,21,24 40,9.523809523809524
+fillFF,retry_counter,gcchard,O2,1,21,40,4.761904761904762
+fillFF,retry_counter,gcchard,O3,1,21,40,4.761904761904762
+fillFF,retry_counter,gcchard,Os,2,22,26 44,9.090909090909092
+fillFF,short_circuit,clang,O0,6,21,10 12 18 28 38 40,28.571428571428573
+fillFF,short_circuit,clang,O1,5,9,0 2 4 14 18,55.55555555555556
+fillFF,short_circuit,clang,O2,5,9,0 2 4 14 18,55.55555555555556
+fillFF,short_circuit,clang,O3,5,9,0 2 4 14 20,55.55555555555556
+fillFF,short_circuit,clang,Os,5,9,0 2 4 14 18,55.55555555555556
+fillFF,short_circuit,gcc,O0,6,21,14 16 20 28 34 36,28.571428571428573
+fillFF,short_circuit,gcc,O1,5,11,0 4 8 14 16,45.45454545454545
+fillFF,short_circuit,gcc,O2,4,10,0 4 8 16,40.0
+fillFF,short_circuit,gcc,O3,4,10,0 4 8 16,40.0
+fillFF,short_circuit,gcc,Os,6,10,0 2 4 10 12 16,60.0
+fillFF,short_circuit,gcchard,O0,2,32,76 78,6.25
+fillFF,short_circuit,gcchard,O1,1,25,10,4.0
+fillFF,short_circuit,gcchard,O2,2,23,10 32,8.695652173913043
+fillFF,short_circuit,gcchard,O3,2,23,10 32,8.695652173913043
+fillFF,short_circuit,gcchard,Os,4,24,26 36 38 52,16.666666666666668
+fillFF,signature_status,clang,O0,7,19,12 14 16 20 26 28 30,36.8421052631579
+fillFF,signature_status,clang,O1,3,5,0 4 10,60.0
+fillFF,signature_status,clang,O2,3,5,0 4 10,60.0
+fillFF,signature_status,clang,O3,3,5,0 4 10,60.0
+fillFF,signature_status,clang,Os,3,5,0 4 10,60.0
+fillFF,signature_status,gcc,O0,7,20,12 16 18 22 26 28 32,35.0
+fillFF,signature_status,gcc,O1,4,7,0 2 4 10,57.142857142857146
+fillFF,signature_status,gcc,O2,4,7,0 2 4 10,57.142857142857146
+fillFF,signature_status,gcc,O3,4,7,0 2 4 10,57.142857142857146
+fillFF,signature_status,gcc,Os,4,7,0 2 4 10,57.142857142857146
+fillFF,signature_status,gcchard,O0,4,28,24 26 48 60,14.285714285714286
+fillFF,signature_status,gcchard,O1,2,20,26 38,10.0
+fillFF,signature_status,gcchard,O2,5,17,4 10 22 28 40,29.41176470588235
+fillFF,signature_status,gcchard,O3,5,17,4 10 22 28 40,29.41176470588235
+fillFF,signature_status,gcchard,Os,4,19,4 6 28 40,21.05263157894737
+fillFF,three_cond_and,clang,O0,8,21,10 12 18 20 26 28 38 40,38.095238095238095
+fillFF,three_cond_and,clang,O1,6,8,0 4 8 10 14 20,75.0
+fillFF,three_cond_and,clang,O2,6,8,0 4 8 10 14 20,75.0
+fillFF,three_cond_and,clang,O3,6,8,0 4 8 10 14 20,75.0
+fillFF,three_cond_and,clang,Os,6,8,0 4 8 10 14 20,75.0
+fillFF,three_cond_and,gcc,O0,8,21,14 16 20 22 26 28 34 36,38.095238095238095
+fillFF,three_cond_and,gcc,O1,9,13,0 4 6 8 12 14 16 18 20,69.23076923076923
+fillFF,three_cond_and,gcc,O2,6,10,0 4 6 8 10 16,60.0
+fillFF,three_cond_and,gcc,O3,6,10,0 4 6 8 10 16,60.0
+fillFF,three_cond_and,gcc,Os,7,10,0 2 4 6 10 12 16,70.0
+fillFF,three_cond_and,gcchard,O0,2,34,76 78,5.882352941176471
+fillFF,three_cond_and,gcchard,O1,2,29,10 30,6.896551724137931
+fillFF,three_cond_and,gcchard,O2,2,25,10 38,8.0
+fillFF,three_cond_and,gcchard,O3,2,25,10 38,8.0
+fillFF,three_cond_and,gcchard,Os,3,26,10 38 40,11.538461538461538
+fillFF,two_factor,clang,O0,7,16,8 10 14 16 18 28 30,43.75
+fillFF,two_factor,clang,O1,4,6,0 4 8 14,66.66666666666667
+fillFF,two_factor,clang,O2,4,6,0 4 8 14,66.66666666666667
+fillFF,two_factor,clang,O3,4,6,0 4 8 14,66.66666666666667
+fillFF,two_factor,clang,Os,4,6,0 4 8 14,66.66666666666667
+fillFF,two_factor,gcc,O0,7,17,12 14 16 18 20 26 28,41.1764705882353
+fillFF,two_factor,gcc,O1,4,7,0 2 4 10,57.142857142857146
+fillFF,two_factor,gcc,O2,4,7,0 2 4 10,57.142857142857146
+fillFF,two_factor,gcc,O3,4,7,0 2 4 10,57.142857142857146
+fillFF,two_factor,gcc,Os,4,7,0 2 4 10,57.142857142857146
+fillFF,two_factor,gcchard,O0,2,25,54 56,8.0
+fillFF,two_factor,gcchard,O1,1,22,40,4.545454545454546
+fillFF,two_factor,gcchard,O2,5,18,4 10 26 32 44,27.77777777777778
+fillFF,two_factor,gcchard,O3,5,18,4 10 26 32 44,27.77777777777778
+fillFF,two_factor,gcchard,Os,5,20,6 10 30 32 44,25.0
+fillFF,two_stage_verify,clang,O0,8,20,8 14 16 18 22 28 30 32,40.0
+fillFF,two_stage_verify,clang,O1,5,6,0 4 8 10 14,83.33333333333333
+fillFF,two_stage_verify,clang,O2,5,6,0 4 8 10 14,83.33333333333333
+fillFF,two_stage_verify,clang,O3,5,6,0 4 8 10 14,83.33333333333333
+fillFF,two_stage_verify,clang,Os,5,6,0 4 8 10 14,83.33333333333333
+fillFF,two_stage_verify,gcc,O0,7,20,12 16 18 22 26 28 32,35.0
+fillFF,two_stage_verify,gcc,O1,4,7,0 2 4 10,57.142857142857146
+fillFF,two_stage_verify,gcc,O2,4,7,0 2 4 10,57.142857142857146
+fillFF,two_stage_verify,gcc,O3,4,7,0 2 4 10,57.142857142857146
+fillFF,two_stage_verify,gcc,Os,4,7,0 2 4 10,57.142857142857146
+fillFF,two_stage_verify,gcchard,O0,3,28,24 48 60,10.714285714285714
+fillFF,two_stage_verify,gcchard,O1,2,22,26 40,9.090909090909092
+fillFF,two_stage_verify,gcchard,O2,3,18,4 32 44,16.666666666666668
+fillFF,two_stage_verify,gcchard,O3,3,18,4 32 44,16.666666666666668
+fillFF,two_stage_verify,gcchard,Os,4,20,6 10 34 46,20.0
+fillFF,verify_error_code,clang,O0,3,11,10 12 14,27.272727272727273
+fillFF,verify_error_code,clang,O1,2,3,0 4,66.66666666666667
+fillFF,verify_error_code,clang,O2,2,3,0 4,66.66666666666667
+fillFF,verify_error_code,clang,O3,2,3,0 4,66.66666666666667
+fillFF,verify_error_code,clang,Os,2,3,0 4,66.66666666666667
+fillFF,verify_error_code,gcc,O0,4,14,10 14 16 20,28.571428571428573
+fillFF,verify_error_code,gcc,O1,2,3,0 4,66.66666666666667
+fillFF,verify_error_code,gcc,O2,2,3,0 4,66.66666666666667
+fillFF,verify_error_code,gcc,O3,2,3,0 4,66.66666666666667
+fillFF,verify_error_code,gcc,Os,2,3,0 4,66.66666666666667
+fillFF,verify_error_code,gcchard,O0,3,17,22 24 34,17.647058823529413
+fillFF,verify_error_code,gcchard,O1,2,9,2 6,22.22222222222222
+fillFF,verify_error_code,gcchard,O2,2,9,2 8,22.22222222222222
+fillFF,verify_error_code,gcchard,O3,2,9,2 8,22.22222222222222
+fillFF,verify_error_code,gcchard,Os,2,9,2 8,22.22222222222222
+z0only,admin_mode,clang,O0,6,16,4 10 14 16 28 30,37.5
+z0only,admin_mode,clang,O1,5,8,2 6 8 10 14,62.5
+z0only,admin_mode,clang,O2,5,8,2 6 8 10 14,62.5
+z0only,admin_mode,clang,O3,5,8,2 6 8 10 14,62.5
+z0only,admin_mode,clang,Os,5,8,2 6 8 10 14,62.5
+z0only,admin_mode,gcc,O0,6,17,8 14 16 20 26 28,35.294117647058826
+z0only,admin_mode,gcc,O1,3,8,2 4 12,37.5
+z0only,admin_mode,gcc,O2,3,8,2 4 12,37.5
+z0only,admin_mode,gcc,O3,3,8,2 4 12,37.5
+z0only,admin_mode,gcc,Os,3,8,2 4 12,37.5
+z0only,admin_mode,gcchard,O0,3,25,8 54 56,12.0
+z0only,admin_mode,gcchard,O1,1,20,38,5.0
+z0only,admin_mode,gcchard,O2,3,18,22 28 40,16.666666666666668
+z0only,admin_mode,gcchard,O3,3,18,22 28 40,16.666666666666668
+z0only,admin_mode,gcchard,Os,3,19,24 26 38,15.789473684210526
+z0only,auth_flag,clang,O0,3,11,8 18 20,27.272727272727273
+z0only,auth_flag,clang,O1,3,4,0 2 6,75.0
+z0only,auth_flag,clang,O2,3,4,0 2 6,75.0
+z0only,auth_flag,clang,O3,3,4,0 2 6,75.0
+z0only,auth_flag,clang,Os,3,4,0 2 6,75.0
+z0only,auth_flag,gcc,O0,3,13,12 18 20,23.076923076923077
+z0only,auth_flag,gcc,O1,2,5,2 4,40.0
+z0only,auth_flag,gcc,O2,3,4,0 4 8,75.0
+z0only,auth_flag,gcc,O3,3,4,0 4 8,75.0
+z0only,auth_flag,gcc,Os,2,4,4 6,50.0
+z0only,auth_flag,gcchard,O0,2,16,32 34,12.5
+z0only,auth_flag,gcchard,O1,1,11,6,9.090909090909092
+z0only,auth_flag,gcchard,O2,2,10,6 12,20.0
+z0only,auth_flag,gcchard,O3,2,10,6 12,20.0
+z0only,auth_flag,gcchard,Os,2,10,6 8,20.0
+z0only,boot_verify_ok,clang,O0,3,12,12 22 24,25.0
+z0only,boot_verify_ok,clang,O1,3,5,4 6 10,60.0
+z0only,boot_verify_ok,clang,O2,3,5,4 6 10,60.0
+z0only,boot_verify_ok,clang,O3,3,5,4 6 10,60.0
+z0only,boot_verify_ok,clang,Os,3,5,4 6 10,60.0
+z0only,boot_verify_ok,gcc,O0,3,14,16 22 24,21.428571428571427
+z0only,boot_verify_ok,gcc,O1,2,6,6 8,33.333333333333336
+z0only,boot_verify_ok,gcc,O2,3,5,4 6 10,60.0
+z0only,boot_verify_ok,gcc,O3,3,5,4 6 10,60.0
+z0only,boot_verify_ok,gcc,Os,2,5,6 8,40.0
+z0only,boot_verify_ok,gcchard,O0,2,18,44 46,11.11111111111111
+z0only,boot_verify_ok,gcchard,O1,1,12,10,8.333333333333334
+z0only,boot_verify_ok,gcchard,O2,2,11,8 14,18.181818181818183
+z0only,boot_verify_ok,gcchard,O3,2,11,8 14,18.181818181818183
+z0only,boot_verify_ok,gcchard,Os,2,11,8 10,18.181818181818183
+z0only,compare_constant_time,clang,O0,13,27,10 16 20 24 28 32 36 40 44 48 52 54 58,48.148148148148145
+z0only,compare_constant_time,clang,O1,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z0only,compare_constant_time,clang,O2,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z0only,compare_constant_time,clang,O3,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z0only,compare_constant_time,clang,Os,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z0only,compare_constant_time,gcc,O0,20,42,14 20 22 24 26 30 34 36 40 44 46 50 54 56 60 64 66 70 72 76,47.61904761904762
+z0only,compare_constant_time,gcc,O1,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z0only,compare_constant_time,gcc,O2,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z0only,compare_constant_time,gcc,O3,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z0only,compare_constant_time,gcc,Os,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z0only,compare_constant_time,gcchard,O0,20,42,14 20 22 24 26 30 34 36 40 44 46 50 54 56 60 64 66 70 72 76,47.61904761904762
+z0only,compare_constant_time,gcchard,O1,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z0only,compare_constant_time,gcchard,O2,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z0only,compare_constant_time,gcchard,O3,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z0only,compare_constant_time,gcchard,Os,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z0only,complement_check,clang,O0,2,18,44 46,11.11111111111111
+z0only,complement_check,clang,O1,3,4,0 2 6,75.0
+z0only,complement_check,clang,O2,3,4,0 2 6,75.0
+z0only,complement_check,clang,O3,3,4,0 2 6,75.0
+z0only,complement_check,clang,Os,3,4,0 2 6,75.0
+z0only,complement_check,gcc,O0,2,20,42 44,10.0
+z0only,complement_check,gcc,O1,2,5,2 4,40.0
+z0only,complement_check,gcc,O2,3,4,0 2 6,75.0
+z0only,complement_check,gcc,O3,3,4,0 2 6,75.0
+z0only,complement_check,gcc,Os,2,4,2 4,50.0
+z0only,complement_check,gcchard,O0,2,25,78 80,8.0
+z0only,complement_check,gcchard,O1,1,12,8,8.333333333333334
+z0only,complement_check,gcchard,O2,2,11,6 12,18.181818181818183
+z0only,complement_check,gcchard,O3,2,11,6 12,18.181818181818183
+z0only,complement_check,gcchard,Os,2,11,6 8,18.181818181818183
+z0only,countdown_done,clang,O0,5,13,4 10 12 22 24,38.46153846153846
+z0only,countdown_done,clang,O1,3,5,0 2 6,60.0
+z0only,countdown_done,clang,O2,3,5,0 2 6,60.0
+z0only,countdown_done,clang,O3,3,5,0 2 6,60.0
+z0only,countdown_done,clang,Os,3,5,0 2 6,60.0
+z0only,countdown_done,gcc,O0,6,15,8 12 14 16 22 24,40.0
+z0only,countdown_done,gcc,O1,3,5,0 2 4,60.0
+z0only,countdown_done,gcc,O2,3,5,0 2 4,60.0
+z0only,countdown_done,gcc,O3,3,5,0 2 4,60.0
+z0only,countdown_done,gcc,Os,3,5,0 2 4,60.0
+z0only,countdown_done,gcchard,O0,3,20,8 40 42,15.0
+z0only,countdown_done,gcchard,O1,1,13,8,7.6923076923076925
+z0only,countdown_done,gcchard,O2,1,13,8,7.6923076923076925
+z0only,countdown_done,gcchard,O3,1,13,8,7.6923076923076925
+z0only,countdown_done,gcchard,Os,1,13,8,7.6923076923076925
+z0only,debug_allowed,clang,O0,5,14,4 8 14 24 26,35.714285714285715
+z0only,debug_allowed,clang,O1,5,7,0 4 6 8 12,71.42857142857143
+z0only,debug_allowed,clang,O2,5,7,0 4 6 8 12,71.42857142857143
+z0only,debug_allowed,clang,O3,5,7,0 4 6 8 12,71.42857142857143
+z0only,debug_allowed,clang,Os,5,7,0 4 6 8 12,71.42857142857143
+z0only,debug_allowed,gcc,O0,5,17,8 14 20 26 28,29.41176470588235
+z0only,debug_allowed,gcc,O1,3,8,2 4 12,37.5
+z0only,debug_allowed,gcc,O2,3,8,2 4 12,37.5
+z0only,debug_allowed,gcc,O3,3,8,2 4 12,37.5
+z0only,debug_allowed,gcc,Os,3,8,2 4 12,37.5
+z0only,debug_allowed,gcchard,O0,3,25,8 54 56,12.0
+z0only,debug_allowed,gcchard,O1,3,18,20 24 36,16.666666666666668
+z0only,debug_allowed,gcchard,O2,2,17,24 36,11.764705882352942
+z0only,debug_allowed,gcchard,O3,2,17,24 36,11.764705882352942
+z0only,debug_allowed,gcchard,Os,3,18,22 28 40,16.666666666666668
+z0only,double_check,clang,O0,2,13,34 36,15.384615384615385
+z0only,double_check,clang,O1,3,4,0 2 6,75.0
+z0only,double_check,clang,O2,3,4,0 2 6,75.0
+z0only,double_check,clang,O3,3,4,0 2 6,75.0
+z0only,double_check,clang,Os,3,4,0 2 6,75.0
+z0only,double_check,gcc,O0,2,15,30 32,13.333333333333334
+z0only,double_check,gcc,O1,2,5,2 4,40.0
+z0only,double_check,gcc,O2,3,4,0 2 6,75.0
+z0only,double_check,gcc,O3,3,4,0 2 6,75.0
+z0only,double_check,gcc,Os,2,4,2 4,50.0
+z0only,double_check,gcchard,O0,2,20,66 68,10.0
+z0only,double_check,gcchard,O1,1,12,8,8.333333333333334
+z0only,double_check,gcchard,O2,2,11,6 12,18.181818181818183
+z0only,double_check,gcchard,O3,2,11,6 12,18.181818181818183
+z0only,double_check,gcchard,Os,2,11,6 8,18.181818181818183
+z0only,inverted_compare,clang,O0,1,23,52,4.3478260869565215
+z0only,inverted_compare,clang,O1,3,4,0 2 6,75.0
+z0only,inverted_compare,clang,O2,3,4,0 2 6,75.0
+z0only,inverted_compare,clang,O3,3,4,0 2 6,75.0
+z0only,inverted_compare,clang,Os,3,4,0 2 6,75.0
+z0only,inverted_compare,gcc,O0,1,30,60,3.3333333333333335
+z0only,inverted_compare,gcc,O1,2,5,2 4,40.0
+z0only,inverted_compare,gcc,O2,3,4,0 2 6,75.0
+z0only,inverted_compare,gcc,O3,3,4,0 2 6,75.0
+z0only,inverted_compare,gcc,Os,2,4,2 4,50.0
+z0only,inverted_compare,gcchard,O0,1,55,136,1.8181818181818181
+z0only,inverted_compare,gcchard,O1,1,12,8,8.333333333333334
+z0only,inverted_compare,gcchard,O2,2,11,6 12,18.181818181818183
+z0only,inverted_compare,gcchard,O3,2,11,6 12,18.181818181818183
+z0only,inverted_compare,gcchard,Os,2,11,6 8,18.181818181818183
+z0only,lock_state_ready,clang,O0,5,16,10 16 18 28 30,31.25
+z0only,lock_state_ready,clang,O1,5,6,0 4 8 10 14,83.33333333333333
+z0only,lock_state_ready,clang,O2,5,6,0 4 8 10 14,83.33333333333333
+z0only,lock_state_ready,clang,O3,5,6,0 4 8 10 14,83.33333333333333
+z0only,lock_state_ready,clang,Os,5,6,0 4 8 10 14,83.33333333333333
+z0only,lock_state_ready,gcc,O0,5,17,14 18 20 26 28,29.41176470588235
+z0only,lock_state_ready,gcc,O1,3,7,2 4 10,42.857142857142854
+z0only,lock_state_ready,gcc,O2,3,7,2 4 10,42.857142857142854
+z0only,lock_state_ready,gcc,O3,3,7,2 4 10,42.857142857142854
+z0only,lock_state_ready,gcc,Os,3,7,2 4 10,42.857142857142854
+z0only,lock_state_ready,gcchard,O0,2,25,54 56,8.0
+z0only,lock_state_ready,gcchard,O1,2,22,26 40,9.090909090909092
+z0only,lock_state_ready,gcchard,O2,5,18,4 10 26 32 44,27.77777777777778
+z0only,lock_state_ready,gcchard,O3,5,18,4 10 26 32 44,27.77777777777778
+z0only,lock_state_ready,gcchard,Os,5,20,6 10 30 32 44,25.0
+z0only,lockout_check,clang,O0,9,19,2 6 12 14 16 18 26 28 30,47.36842105263158
+z0only,lockout_check,clang,O1,4,8,6 10 14 18,50.0
+z0only,lockout_check,clang,O2,4,8,6 10 14 18,50.0
+z0only,lockout_check,clang,O3,4,8,6 10 14 18,50.0
+z0only,lockout_check,clang,Os,4,8,6 10 14 18,50.0
+z0only,lockout_check,gcc,O0,8,20,6 16 18 20 22 26 28 32,40.0
+z0only,lockout_check,gcc,O1,3,7,2 4 10,42.857142857142854
+z0only,lockout_check,gcc,O2,3,7,2 4 10,42.857142857142854
+z0only,lockout_check,gcc,O3,3,7,2 4 10,42.857142857142854
+z0only,lockout_check,gcc,Os,3,7,2 4 10,42.857142857142854
+z0only,lockout_check,gcchard,O0,6,28,6 24 26 48 50 60,21.428571428571427
+z0only,lockout_check,gcchard,O1,3,21,6 28 40,14.285714285714286
+z0only,lockout_check,gcchard,O2,3,20,4 28 40,15.0
+z0only,lockout_check,gcchard,O3,3,20,4 28 40,15.0
+z0only,lockout_check,gcchard,Os,3,22,6 34 46,13.636363636363637
+z0only,loop_count_check,clang,O0,12,30,2 16 18 20 34 36 38 42 44 46 56 58,40.0
+z0only,loop_count_check,clang,O1,3,5,4 6 10,60.0
+z0only,loop_count_check,clang,O2,3,5,4 6 10,60.0
+z0only,loop_count_check,clang,O3,3,5,4 6 10,60.0
+z0only,loop_count_check,clang,Os,3,5,4 6 10,60.0
+z0only,loop_count_check,gcc,O0,13,30,6 20 28 30 32 34 36 38 42 44 46 52 54,43.333333333333336
+z0only,loop_count_check,gcc,O1,4,13,12 14 16 20,30.76923076923077
+z0only,loop_count_check,gcc,O2,3,5,4 6 10,60.0
+z0only,loop_count_check,gcc,O3,3,5,4 6 10,60.0
+z0only,loop_count_check,gcc,Os,2,5,6 8,40.0
+z0only,loop_count_check,gcchard,O0,6,42,6 26 34 36 88 90,14.285714285714286
+z0only,loop_count_check,gcchard,O1,1,31,52,3.225806451612903
+z0only,loop_count_check,gcchard,O2,2,12,10 16,16.666666666666668
+z0only,loop_count_check,gcchard,O3,2,12,10 16,16.666666666666668
+z0only,loop_count_check,gcchard,Os,2,12,10 12,16.666666666666668
+z0only,magic_success,clang,O0,3,13,12 24 26,23.076923076923077
+z0only,magic_success,clang,O1,2,5,2 6,40.0
+z0only,magic_success,clang,O2,2,5,2 6,40.0
+z0only,magic_success,clang,O3,2,5,2 6,40.0
+z0only,magic_success,clang,Os,2,5,2 6,40.0
+z0only,magic_success,gcc,O0,3,15,16 24 26,20.0
+z0only,magic_success,gcc,O1,1,5,8,20.0
+z0only,magic_success,gcc,O2,1,5,8,20.0
+z0only,magic_success,gcc,O3,1,5,8,20.0
+z0only,magic_success,gcc,Os,1,5,8,20.0
+z0only,magic_success,gcchard,O0,2,20,42 44,10.0
+z0only,magic_success,gcchard,O1,1,8,12,12.5
+z0only,magic_success,gcchard,O2,1,8,12,12.5
+z0only,magic_success,gcchard,O3,1,8,12,12.5
+z0only,magic_success,gcchard,Os,1,8,24,12.5
+z0only,or_check,clang,O0,3,16,18 28 30,18.75
+z0only,or_check,clang,O1,6,8,0 2 4 8 12 14,75.0
+z0only,or_check,clang,O2,6,8,0 2 4 8 12 14,75.0
+z0only,or_check,clang,O3,6,8,0 2 4 8 12 14,75.0
+z0only,or_check,clang,Os,6,8,0 2 4 8 12 14,75.0
+z0only,or_check,gcc,O0,3,17,20 26 28,17.647058823529413
+z0only,or_check,gcc,O1,1,7,10,14.285714285714286
+z0only,or_check,gcc,O2,1,7,10,14.285714285714286
+z0only,or_check,gcc,O3,1,7,10,14.285714285714286
+z0only,or_check,gcc,Os,1,7,10,14.285714285714286
+z0only,or_check,gcchard,O0,2,23,54 56,8.695652173913043
+z0only,or_check,gcchard,O1,2,22,6 26,9.090909090909092
+z0only,or_check,gcchard,O2,5,18,4 10 26 32 44,27.77777777777778
+z0only,or_check,gcchard,O3,5,18,4 10 26 32 44,27.77777777777778
+z0only,or_check,gcchard,Os,4,20,6 10 32 34,20.0
+z0only,password_early_exit,clang,O0,8,31,6 14 20 34 36 38 52 58,25.806451612903224
+z0only,password_early_exit,clang,O1,4,14,4 12 14 24,28.571428571428573
+z0only,password_early_exit,clang,O2,5,9,0 6 8 10 20,55.55555555555556
+z0only,password_early_exit,clang,O3,5,9,0 6 8 10 20,55.55555555555556
+z0only,password_early_exit,clang,Os,4,14,4 12 14 24,28.571428571428573
+z0only,password_early_exit,gcc,O0,8,33,18 20 28 30 44 52 54 58,24.242424242424242
+z0only,password_early_exit,gcc,O1,4,10,2 10 18 24,40.0
+z0only,password_early_exit,gcc,O2,4,10,2 12 16 22,40.0
+z0only,password_early_exit,gcc,O3,4,8,8 14 18 40,50.0
+z0only,password_early_exit,gcc,Os,4,10,2 8 20 26,40.0
+z0only,password_early_exit,gcchard,O0,8,41,22 24 26 28 42 44 64 86,19.51219512195122
+z0only,password_early_exit,gcchard,O1,1,17,36,5.882352941176471
+z0only,password_early_exit,gcchard,O2,1,18,46,5.555555555555555
+z0only,password_early_exit,gcchard,O3,4,16,12 66 68 70,25.0
+z0only,password_early_exit,gcchard,Os,2,18,4 46,11.11111111111111
+z0only,pin_4digit_loop,clang,O0,13,32,6 14 20 22 24 26 32 40 46 48 50 54 60,40.625
+z0only,pin_4digit_loop,clang,O1,7,13,0 8 14 16 22 24 28,53.84615384615385
+z0only,pin_4digit_loop,clang,O2,3,5,0 4 8,60.0
+z0only,pin_4digit_loop,clang,O3,3,5,0 4 8,60.0
+z0only,pin_4digit_loop,clang,Os,7,13,0 8 14 16 22 24 28,53.84615384615385
+z0only,pin_4digit_loop,gcc,O0,12,30,16 18 20 22 24 26 34 38 40 50 52 56,40.0
+z0only,pin_4digit_loop,gcc,O1,5,10,2 4 12 18 24,50.0
+z0only,pin_4digit_loop,gcc,O2,7,10,0 4 8 16 18 20 26,70.0
+z0only,pin_4digit_loop,gcc,O3,4,10,0 4 8 22,40.0
+z0only,pin_4digit_loop,gcc,Os,5,10,2 4 10 16 22,50.0
+z0only,pin_4digit_loop,gcchard,O0,9,38,22 24 26 28 30 32 52 54 84,23.68421052631579
+z0only,pin_4digit_loop,gcchard,O1,2,16,2 34,12.5
+z0only,pin_4digit_loop,gcchard,O2,2,17,0 44,11.764705882352942
+z0only,pin_4digit_loop,gcchard,O3,5,14,0 4 8 18 24,35.714285714285715
+z0only,pin_4digit_loop,gcchard,Os,3,18,4 6 48,16.666666666666668
+z0only,pin_check,clang,O0,3,13,12 22 24,23.076923076923077
+z0only,pin_check,clang,O1,3,4,0 2 6,75.0
+z0only,pin_check,clang,O2,3,4,0 2 6,75.0
+z0only,pin_check,clang,O3,3,4,0 2 6,75.0
+z0only,pin_check,clang,Os,3,4,0 2 6,75.0
+z0only,pin_check,gcc,O0,3,15,16 22 24,20.0
+z0only,pin_check,gcc,O1,2,5,2 4,40.0
+z0only,pin_check,gcc,O2,3,4,0 2 6,75.0
+z0only,pin_check,gcc,O3,3,4,0 2 6,75.0
+z0only,pin_check,gcc,Os,2,4,2 4,50.0
+z0only,pin_check,gcchard,O0,2,20,40 42,10.0
+z0only,pin_check,gcchard,O1,1,12,8,8.333333333333334
+z0only,pin_check,gcchard,O2,2,11,6 12,18.181818181818183
+z0only,pin_check,gcchard,O3,2,11,6 12,18.181818181818183
+z0only,pin_check,gcchard,Os,2,11,6 8,18.181818181818183
+z0only,range_check,clang,O0,6,19,4 12 14 24 34 36,31.57894736842105
+z0only,range_check,clang,O1,6,10,0 2 6 10 16 20,60.0
+z0only,range_check,clang,O2,6,10,0 2 6 10 16 20,60.0
+z0only,range_check,clang,O3,6,10,0 2 6 10 16 20,60.0
+z0only,range_check,clang,Os,6,10,0 2 6 10 16 20,60.0
+z0only,range_check,gcc,O0,8,20,8 12 14 16 18 26 32 34,40.0
+z0only,range_check,gcc,O1,3,9,4 6 14,33.333333333333336
+z0only,range_check,gcc,O2,3,9,4 6 14,33.333333333333336
+z0only,range_check,gcc,O3,3,9,4 6 14,33.333333333333336
+z0only,range_check,gcc,Os,3,9,4 6 14,33.333333333333336
+z0only,range_check,gcchard,O0,3,32,8 68 70,9.375
+z0only,range_check,gcchard,O1,2,26,32 48,7.6923076923076925
+z0only,range_check,gcchard,O2,2,24,32 48,8.333333333333334
+z0only,range_check,gcchard,O3,2,24,32 48,8.333333333333334
+z0only,range_check,gcchard,Os,2,26,32 50,7.6923076923076925
+z0only,retry_counter,clang,O0,8,18,2 4 14 16 18 20 22 34,44.44444444444444
+z0only,retry_counter,clang,O1,5,9,2 6 10 12 16,55.55555555555556
+z0only,retry_counter,clang,O2,5,9,2 6 10 12 16,55.55555555555556
+z0only,retry_counter,clang,O3,5,9,2 6 10 12 16,55.55555555555556
+z0only,retry_counter,clang,Os,5,9,2 6 10 12 16,55.55555555555556
+z0only,retry_counter,gcc,O0,9,19,6 8 10 16 18 20 22 24 32,47.36842105263158
+z0only,retry_counter,gcc,O1,4,8,0 2 4 12,50.0
+z0only,retry_counter,gcc,O2,4,8,0 2 4 12,50.0
+z0only,retry_counter,gcc,O3,4,8,0 2 4 12,50.0
+z0only,retry_counter,gcc,Os,4,8,0 2 4 12,50.0
+z0only,retry_counter,gcchard,O0,5,27,6 8 24 26 60,18.51851851851852
+z0only,retry_counter,gcchard,O1,2,21,24 40,9.523809523809524
+z0only,retry_counter,gcchard,O2,1,21,40,4.761904761904762
+z0only,retry_counter,gcchard,O3,1,21,40,4.761904761904762
+z0only,retry_counter,gcchard,Os,2,22,26 44,9.090909090909092
+z0only,short_circuit,clang,O0,5,21,12 18 28 38 40,23.80952380952381
+z0only,short_circuit,clang,O1,4,9,2 4 14 18,44.44444444444444
+z0only,short_circuit,clang,O2,4,9,2 4 14 18,44.44444444444444
+z0only,short_circuit,clang,O3,4,9,2 4 14 20,44.44444444444444
+z0only,short_circuit,clang,Os,4,9,2 4 14 18,44.44444444444444
+z0only,short_circuit,gcc,O0,5,21,16 20 28 34 36,23.80952380952381
+z0only,short_circuit,gcc,O1,4,11,4 8 14 16,36.36363636363637
+z0only,short_circuit,gcc,O2,3,10,4 8 16,30.0
+z0only,short_circuit,gcc,O3,3,10,4 8 16,30.0
+z0only,short_circuit,gcc,Os,5,10,2 4 10 12 16,50.0
+z0only,short_circuit,gcchard,O0,2,32,76 78,6.25
+z0only,short_circuit,gcchard,O1,1,25,10,4.0
+z0only,short_circuit,gcchard,O2,2,23,10 32,8.695652173913043
+z0only,short_circuit,gcchard,O3,2,23,10 32,8.695652173913043
+z0only,short_circuit,gcchard,Os,4,24,26 36 38 52,16.666666666666668
+z0only,signature_status,clang,O0,6,19,12 14 16 26 28 30,31.57894736842105
+z0only,signature_status,clang,O1,3,5,0 4 10,60.0
+z0only,signature_status,clang,O2,3,5,0 4 10,60.0
+z0only,signature_status,clang,O3,3,5,0 4 10,60.0
+z0only,signature_status,clang,Os,3,5,0 4 10,60.0
+z0only,signature_status,gcc,O0,6,20,16 18 22 26 28 32,30.0
+z0only,signature_status,gcc,O1,3,7,2 4 10,42.857142857142854
+z0only,signature_status,gcc,O2,3,7,2 4 10,42.857142857142854
+z0only,signature_status,gcc,O3,3,7,2 4 10,42.857142857142854
+z0only,signature_status,gcc,Os,3,7,2 4 10,42.857142857142854
+z0only,signature_status,gcchard,O0,4,28,24 26 48 60,14.285714285714286
+z0only,signature_status,gcchard,O1,2,20,26 38,10.0
+z0only,signature_status,gcchard,O2,5,17,4 10 22 28 40,29.41176470588235
+z0only,signature_status,gcchard,O3,5,17,4 10 22 28 40,29.41176470588235
+z0only,signature_status,gcchard,Os,4,19,4 6 28 40,21.05263157894737
+z0only,three_cond_and,clang,O0,7,21,12 18 20 26 28 38 40,33.333333333333336
+z0only,three_cond_and,clang,O1,6,8,0 4 8 10 14 20,75.0
+z0only,three_cond_and,clang,O2,6,8,0 4 8 10 14 20,75.0
+z0only,three_cond_and,clang,O3,6,8,0 4 8 10 14 20,75.0
+z0only,three_cond_and,clang,Os,6,8,0 4 8 10 14 20,75.0
+z0only,three_cond_and,gcc,O0,7,21,16 20 22 26 28 34 36,33.333333333333336
+z0only,three_cond_and,gcc,O1,8,13,4 6 8 12 14 16 18 20,61.53846153846154
+z0only,three_cond_and,gcc,O2,5,10,4 6 8 10 16,50.0
+z0only,three_cond_and,gcc,O3,5,10,4 6 8 10 16,50.0
+z0only,three_cond_and,gcc,Os,6,10,2 4 6 10 12 16,60.0
+z0only,three_cond_and,gcchard,O0,2,34,76 78,5.882352941176471
+z0only,three_cond_and,gcchard,O1,2,29,10 30,6.896551724137931
+z0only,three_cond_and,gcchard,O2,2,25,10 38,8.0
+z0only,three_cond_and,gcchard,O3,2,25,10 38,8.0
+z0only,three_cond_and,gcchard,Os,3,26,10 38 40,11.538461538461538
+z0only,two_factor,clang,O0,6,16,10 14 16 18 28 30,37.5
+z0only,two_factor,clang,O1,4,6,0 4 8 14,66.66666666666667
+z0only,two_factor,clang,O2,4,6,0 4 8 14,66.66666666666667
+z0only,two_factor,clang,O3,4,6,0 4 8 14,66.66666666666667
+z0only,two_factor,clang,Os,4,6,0 4 8 14,66.66666666666667
+z0only,two_factor,gcc,O0,6,17,14 16 18 20 26 28,35.294117647058826
+z0only,two_factor,gcc,O1,3,7,2 4 10,42.857142857142854
+z0only,two_factor,gcc,O2,3,7,2 4 10,42.857142857142854
+z0only,two_factor,gcc,O3,3,7,2 4 10,42.857142857142854
+z0only,two_factor,gcc,Os,3,7,2 4 10,42.857142857142854
+z0only,two_factor,gcchard,O0,2,25,54 56,8.0
+z0only,two_factor,gcchard,O1,1,22,40,4.545454545454546
+z0only,two_factor,gcchard,O2,5,18,4 10 26 32 44,27.77777777777778
+z0only,two_factor,gcchard,O3,5,18,4 10 26 32 44,27.77777777777778
+z0only,two_factor,gcchard,Os,5,20,6 10 30 32 44,25.0
+z0only,two_stage_verify,clang,O0,7,20,14 16 18 22 28 30 32,35.0
+z0only,two_stage_verify,clang,O1,5,6,0 4 8 10 14,83.33333333333333
+z0only,two_stage_verify,clang,O2,5,6,0 4 8 10 14,83.33333333333333
+z0only,two_stage_verify,clang,O3,5,6,0 4 8 10 14,83.33333333333333
+z0only,two_stage_verify,clang,Os,5,6,0 4 8 10 14,83.33333333333333
+z0only,two_stage_verify,gcc,O0,6,20,16 18 22 26 28 32,30.0
+z0only,two_stage_verify,gcc,O1,3,7,2 4 10,42.857142857142854
+z0only,two_stage_verify,gcc,O2,3,7,2 4 10,42.857142857142854
+z0only,two_stage_verify,gcc,O3,3,7,2 4 10,42.857142857142854
+z0only,two_stage_verify,gcc,Os,3,7,2 4 10,42.857142857142854
+z0only,two_stage_verify,gcchard,O0,3,28,24 48 60,10.714285714285714
+z0only,two_stage_verify,gcchard,O1,2,22,26 40,9.090909090909092
+z0only,two_stage_verify,gcchard,O2,3,18,4 32 44,16.666666666666668
+z0only,two_stage_verify,gcchard,O3,3,18,4 32 44,16.666666666666668
+z0only,two_stage_verify,gcchard,Os,4,20,6 10 34 46,20.0
+z0only,verify_error_code,clang,O0,3,11,10 12 14,27.272727272727273
+z0only,verify_error_code,clang,O1,2,3,0 4,66.66666666666667
+z0only,verify_error_code,clang,O2,2,3,0 4,66.66666666666667
+z0only,verify_error_code,clang,O3,2,3,0 4,66.66666666666667
+z0only,verify_error_code,clang,Os,2,3,0 4,66.66666666666667
+z0only,verify_error_code,gcc,O0,3,14,14 16 20,21.428571428571427
+z0only,verify_error_code,gcc,O1,2,3,0 4,66.66666666666667
+z0only,verify_error_code,gcc,O2,2,3,0 4,66.66666666666667
+z0only,verify_error_code,gcc,O3,2,3,0 4,66.66666666666667
+z0only,verify_error_code,gcc,Os,2,3,0 4,66.66666666666667
+z0only,verify_error_code,gcchard,O0,3,17,22 24 34,17.647058823529413
+z0only,verify_error_code,gcchard,O1,2,9,2 6,22.22222222222222
+z0only,verify_error_code,gcchard,O2,2,9,2 8,22.22222222222222
+z0only,verify_error_code,gcchard,O3,2,9,2 8,22.22222222222222
+z0only,verify_error_code,gcchard,Os,2,9,2 8,22.22222222222222
+z1only,admin_mode,clang,O0,7,16,4 8 10 14 16 28 30,43.75
+z1only,admin_mode,clang,O1,5,8,2 6 8 10 14,62.5
+z1only,admin_mode,clang,O2,5,8,2 6 8 10 14,62.5
+z1only,admin_mode,clang,O3,5,8,2 6 8 10 14,62.5
+z1only,admin_mode,clang,Os,5,8,2 6 8 10 14,62.5
+z1only,admin_mode,gcc,O0,7,17,8 12 14 16 20 26 28,41.1764705882353
+z1only,admin_mode,gcc,O1,3,8,2 4 12,37.5
+z1only,admin_mode,gcc,O2,3,8,2 4 12,37.5
+z1only,admin_mode,gcc,O3,3,8,2 4 12,37.5
+z1only,admin_mode,gcc,Os,3,8,2 4 12,37.5
+z1only,admin_mode,gcchard,O0,3,25,8 54 56,12.0
+z1only,admin_mode,gcchard,O1,1,20,38,5.0
+z1only,admin_mode,gcchard,O2,3,18,22 28 40,16.666666666666668
+z1only,admin_mode,gcchard,O3,3,18,22 28 40,16.666666666666668
+z1only,admin_mode,gcchard,Os,3,19,24 26 38,15.789473684210526
+z1only,auth_flag,clang,O0,4,11,6 8 18 20,36.36363636363637
+z1only,auth_flag,clang,O1,3,4,0 2 6,75.0
+z1only,auth_flag,clang,O2,3,4,0 2 6,75.0
+z1only,auth_flag,clang,O3,3,4,0 2 6,75.0
+z1only,auth_flag,clang,Os,3,4,0 2 6,75.0
+z1only,auth_flag,gcc,O0,4,13,10 12 18 20,30.76923076923077
+z1only,auth_flag,gcc,O1,3,5,0 2 4,60.0
+z1only,auth_flag,gcc,O2,3,4,0 4 8,75.0
+z1only,auth_flag,gcc,O3,3,4,0 4 8,75.0
+z1only,auth_flag,gcc,Os,2,4,4 6,50.0
+z1only,auth_flag,gcchard,O0,2,16,32 34,12.5
+z1only,auth_flag,gcchard,O1,1,11,6,9.090909090909092
+z1only,auth_flag,gcchard,O2,2,10,6 12,20.0
+z1only,auth_flag,gcchard,O3,2,10,6 12,20.0
+z1only,auth_flag,gcchard,Os,2,10,6 8,20.0
+z1only,boot_verify_ok,clang,O0,4,12,10 12 22 24,33.333333333333336
+z1only,boot_verify_ok,clang,O1,3,5,4 6 10,60.0
+z1only,boot_verify_ok,clang,O2,3,5,4 6 10,60.0
+z1only,boot_verify_ok,clang,O3,3,5,4 6 10,60.0
+z1only,boot_verify_ok,clang,Os,3,5,4 6 10,60.0
+z1only,boot_verify_ok,gcc,O0,4,14,14 16 22 24,28.571428571428573
+z1only,boot_verify_ok,gcc,O1,3,6,4 6 8,50.0
+z1only,boot_verify_ok,gcc,O2,3,5,4 6 10,60.0
+z1only,boot_verify_ok,gcc,O3,3,5,4 6 10,60.0
+z1only,boot_verify_ok,gcc,Os,2,5,6 8,40.0
+z1only,boot_verify_ok,gcchard,O0,2,18,44 46,11.11111111111111
+z1only,boot_verify_ok,gcchard,O1,1,12,10,8.333333333333334
+z1only,boot_verify_ok,gcchard,O2,2,11,8 14,18.181818181818183
+z1only,boot_verify_ok,gcchard,O3,2,11,8 14,18.181818181818183
+z1only,boot_verify_ok,gcchard,Os,2,11,8 10,18.181818181818183
+z1only,compare_constant_time,clang,O0,13,27,10 16 20 24 28 32 36 40 44 48 52 54 58,48.148148148148145
+z1only,compare_constant_time,clang,O1,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z1only,compare_constant_time,clang,O2,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z1only,compare_constant_time,clang,O3,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z1only,compare_constant_time,clang,Os,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z1only,compare_constant_time,gcc,O0,20,42,14 20 22 24 26 30 34 36 40 44 46 50 54 56 60 64 66 70 72 76,47.61904761904762
+z1only,compare_constant_time,gcc,O1,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z1only,compare_constant_time,gcc,O2,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z1only,compare_constant_time,gcc,O3,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z1only,compare_constant_time,gcc,Os,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z1only,compare_constant_time,gcchard,O0,20,42,14 20 22 24 26 30 34 36 40 44 46 50 54 56 60 64 66 70 72 76,47.61904761904762
+z1only,compare_constant_time,gcchard,O1,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z1only,compare_constant_time,gcchard,O2,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z1only,compare_constant_time,gcchard,O3,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z1only,compare_constant_time,gcchard,Os,8,9,0 2 6 10 14 18 22 24,88.88888888888889
+z1only,complement_check,clang,O0,2,18,44 46,11.11111111111111
+z1only,complement_check,clang,O1,3,4,0 2 6,75.0
+z1only,complement_check,clang,O2,3,4,0 2 6,75.0
+z1only,complement_check,clang,O3,3,4,0 2 6,75.0
+z1only,complement_check,clang,Os,3,4,0 2 6,75.0
+z1only,complement_check,gcc,O0,2,20,42 44,10.0
+z1only,complement_check,gcc,O1,3,5,0 2 4,60.0
+z1only,complement_check,gcc,O2,3,4,0 2 6,75.0
+z1only,complement_check,gcc,O3,3,4,0 2 6,75.0
+z1only,complement_check,gcc,Os,2,4,2 4,50.0
+z1only,complement_check,gcchard,O0,2,25,78 80,8.0
+z1only,complement_check,gcchard,O1,1,12,8,8.333333333333334
+z1only,complement_check,gcchard,O2,2,11,6 12,18.181818181818183
+z1only,complement_check,gcchard,O3,2,11,6 12,18.181818181818183
+z1only,complement_check,gcchard,Os,2,11,6 8,18.181818181818183
+z1only,countdown_done,clang,O0,5,13,4 10 12 22 24,38.46153846153846
+z1only,countdown_done,clang,O1,3,5,0 2 6,60.0
+z1only,countdown_done,clang,O2,3,5,0 2 6,60.0
+z1only,countdown_done,clang,O3,3,5,0 2 6,60.0
+z1only,countdown_done,clang,Os,3,5,0 2 6,60.0
+z1only,countdown_done,gcc,O0,6,15,8 12 14 16 22 24,40.0
+z1only,countdown_done,gcc,O1,3,5,0 2 4,60.0
+z1only,countdown_done,gcc,O2,3,5,0 2 4,60.0
+z1only,countdown_done,gcc,O3,3,5,0 2 4,60.0
+z1only,countdown_done,gcc,Os,3,5,0 2 4,60.0
+z1only,countdown_done,gcchard,O0,3,20,8 40 42,15.0
+z1only,countdown_done,gcchard,O1,1,13,8,7.6923076923076925
+z1only,countdown_done,gcchard,O2,1,13,8,7.6923076923076925
+z1only,countdown_done,gcchard,O3,1,13,8,7.6923076923076925
+z1only,countdown_done,gcchard,Os,1,13,8,7.6923076923076925
+z1only,debug_allowed,clang,O0,5,14,4 8 14 24 26,35.714285714285715
+z1only,debug_allowed,clang,O1,5,7,0 4 6 8 12,71.42857142857143
+z1only,debug_allowed,clang,O2,5,7,0 4 6 8 12,71.42857142857143
+z1only,debug_allowed,clang,O3,5,7,0 4 6 8 12,71.42857142857143
+z1only,debug_allowed,clang,Os,5,7,0 4 6 8 12,71.42857142857143
+z1only,debug_allowed,gcc,O0,6,17,8 12 14 20 26 28,35.294117647058826
+z1only,debug_allowed,gcc,O1,2,8,4 12,25.0
+z1only,debug_allowed,gcc,O2,2,8,4 12,25.0
+z1only,debug_allowed,gcc,O3,2,8,4 12,25.0
+z1only,debug_allowed,gcc,Os,2,8,4 12,25.0
+z1only,debug_allowed,gcchard,O0,3,25,8 54 56,12.0
+z1only,debug_allowed,gcchard,O1,3,18,20 24 36,16.666666666666668
+z1only,debug_allowed,gcchard,O2,2,17,24 36,11.764705882352942
+z1only,debug_allowed,gcchard,O3,2,17,24 36,11.764705882352942
+z1only,debug_allowed,gcchard,Os,3,18,22 28 40,16.666666666666668
+z1only,double_check,clang,O0,2,13,34 36,15.384615384615385
+z1only,double_check,clang,O1,3,4,0 2 6,75.0
+z1only,double_check,clang,O2,3,4,0 2 6,75.0
+z1only,double_check,clang,O3,3,4,0 2 6,75.0
+z1only,double_check,clang,Os,3,4,0 2 6,75.0
+z1only,double_check,gcc,O0,2,15,30 32,13.333333333333334
+z1only,double_check,gcc,O1,3,5,0 2 4,60.0
+z1only,double_check,gcc,O2,3,4,0 2 6,75.0
+z1only,double_check,gcc,O3,3,4,0 2 6,75.0
+z1only,double_check,gcc,Os,2,4,2 4,50.0
+z1only,double_check,gcchard,O0,2,20,66 68,10.0
+z1only,double_check,gcchard,O1,1,12,8,8.333333333333334
+z1only,double_check,gcchard,O2,2,11,6 12,18.181818181818183
+z1only,double_check,gcchard,O3,2,11,6 12,18.181818181818183
+z1only,double_check,gcchard,Os,2,11,6 8,18.181818181818183
+z1only,inverted_compare,clang,O0,1,23,52,4.3478260869565215
+z1only,inverted_compare,clang,O1,3,4,0 2 6,75.0
+z1only,inverted_compare,clang,O2,3,4,0 2 6,75.0
+z1only,inverted_compare,clang,O3,3,4,0 2 6,75.0
+z1only,inverted_compare,clang,Os,3,4,0 2 6,75.0
+z1only,inverted_compare,gcc,O0,1,30,60,3.3333333333333335
+z1only,inverted_compare,gcc,O1,3,5,0 2 4,60.0
+z1only,inverted_compare,gcc,O2,3,4,0 2 6,75.0
+z1only,inverted_compare,gcc,O3,3,4,0 2 6,75.0
+z1only,inverted_compare,gcc,Os,2,4,2 4,50.0
+z1only,inverted_compare,gcchard,O0,1,55,136,1.8181818181818181
+z1only,inverted_compare,gcchard,O1,1,12,8,8.333333333333334
+z1only,inverted_compare,gcchard,O2,2,11,6 12,18.181818181818183
+z1only,inverted_compare,gcchard,O3,2,11,6 12,18.181818181818183
+z1only,inverted_compare,gcchard,Os,2,11,6 8,18.181818181818183
+z1only,lock_state_ready,clang,O0,6,16,8 10 16 18 28 30,37.5
+z1only,lock_state_ready,clang,O1,5,6,0 4 8 10 14,83.33333333333333
+z1only,lock_state_ready,clang,O2,5,6,0 4 8 10 14,83.33333333333333
+z1only,lock_state_ready,clang,O3,5,6,0 4 8 10 14,83.33333333333333
+z1only,lock_state_ready,clang,Os,5,6,0 4 8 10 14,83.33333333333333
+z1only,lock_state_ready,gcc,O0,6,17,12 14 18 20 26 28,35.294117647058826
+z1only,lock_state_ready,gcc,O1,4,7,0 2 4 10,57.142857142857146
+z1only,lock_state_ready,gcc,O2,4,7,0 2 4 10,57.142857142857146
+z1only,lock_state_ready,gcc,O3,4,7,0 2 4 10,57.142857142857146
+z1only,lock_state_ready,gcc,Os,4,7,0 2 4 10,57.142857142857146
+z1only,lock_state_ready,gcchard,O0,2,25,54 56,8.0
+z1only,lock_state_ready,gcchard,O1,2,22,26 40,9.090909090909092
+z1only,lock_state_ready,gcchard,O2,5,18,4 10 26 32 44,27.77777777777778
+z1only,lock_state_ready,gcchard,O3,5,18,4 10 26 32 44,27.77777777777778
+z1only,lock_state_ready,gcchard,Os,5,20,6 10 30 32 44,25.0
+z1only,lockout_check,clang,O0,9,19,2 6 12 14 16 18 26 28 30,47.36842105263158
+z1only,lockout_check,clang,O1,4,8,6 10 14 18,50.0
+z1only,lockout_check,clang,O2,4,8,6 10 14 18,50.0
+z1only,lockout_check,clang,O3,4,8,6 10 14 18,50.0
+z1only,lockout_check,clang,Os,4,8,6 10 14 18,50.0
+z1only,lockout_check,gcc,O0,9,20,6 12 16 18 20 22 26 28 32,45.0
+z1only,lockout_check,gcc,O1,4,7,0 2 4 10,57.142857142857146
+z1only,lockout_check,gcc,O2,4,7,0 2 4 10,57.142857142857146
+z1only,lockout_check,gcc,O3,4,7,0 2 4 10,57.142857142857146
+z1only,lockout_check,gcc,Os,4,7,0 2 4 10,57.142857142857146
+z1only,lockout_check,gcchard,O0,6,28,6 24 26 48 50 60,21.428571428571427
+z1only,lockout_check,gcchard,O1,3,21,6 28 40,14.285714285714286
+z1only,lockout_check,gcchard,O2,3,20,4 28 40,15.0
+z1only,lockout_check,gcchard,O3,3,20,4 28 40,15.0
+z1only,lockout_check,gcchard,Os,3,22,6 34 46,13.636363636363637
+z1only,loop_count_check,clang,O0,12,30,2 16 18 20 34 36 38 42 44 46 56 58,40.0
+z1only,loop_count_check,clang,O1,3,5,4 6 10,60.0
+z1only,loop_count_check,clang,O2,3,5,4 6 10,60.0
+z1only,loop_count_check,clang,O3,3,5,4 6 10,60.0
+z1only,loop_count_check,clang,Os,3,5,4 6 10,60.0
+z1only,loop_count_check,gcc,O0,13,30,6 20 28 30 32 34 36 38 42 44 46 52 54,43.333333333333336
+z1only,loop_count_check,gcc,O1,5,13,0 12 14 16 20,38.46153846153846
+z1only,loop_count_check,gcc,O2,3,5,4 6 10,60.0
+z1only,loop_count_check,gcc,O3,3,5,4 6 10,60.0
+z1only,loop_count_check,gcc,Os,2,5,6 8,40.0
+z1only,loop_count_check,gcchard,O0,6,42,6 26 34 36 88 90,14.285714285714286
+z1only,loop_count_check,gcchard,O1,1,31,52,3.225806451612903
+z1only,loop_count_check,gcchard,O2,2,12,10 16,16.666666666666668
+z1only,loop_count_check,gcchard,O3,2,12,10 16,16.666666666666668
+z1only,loop_count_check,gcchard,Os,2,12,10 12,16.666666666666668
+z1only,magic_success,clang,O0,4,13,10 12 24 26,30.76923076923077
+z1only,magic_success,clang,O1,3,5,0 2 6,60.0
+z1only,magic_success,clang,O2,3,5,0 2 6,60.0
+z1only,magic_success,clang,O3,3,5,0 2 6,60.0
+z1only,magic_success,clang,Os,3,5,0 2 6,60.0
+z1only,magic_success,gcc,O0,4,15,14 16 24 26,26.666666666666668
+z1only,magic_success,gcc,O1,2,5,0 8,40.0
+z1only,magic_success,gcc,O2,2,5,0 8,40.0
+z1only,magic_success,gcc,O3,2,5,0 8,40.0
+z1only,magic_success,gcc,Os,2,5,0 8,40.0
+z1only,magic_success,gcchard,O0,2,20,42 44,10.0
+z1only,magic_success,gcchard,O1,1,8,12,12.5
+z1only,magic_success,gcchard,O2,1,8,12,12.5
+z1only,magic_success,gcchard,O3,1,8,12,12.5
+z1only,magic_success,gcchard,Os,1,8,24,12.5
+z1only,or_check,clang,O0,4,16,8 18 28 30,25.0
+z1only,or_check,clang,O1,6,8,0 2 4 8 12 14,75.0
+z1only,or_check,clang,O2,6,8,0 2 4 8 12 14,75.0
+z1only,or_check,clang,O3,6,8,0 2 4 8 12 14,75.0
+z1only,or_check,clang,Os,6,8,0 2 4 8 12 14,75.0
+z1only,or_check,gcc,O0,4,17,12 20 26 28,23.529411764705884
+z1only,or_check,gcc,O1,2,7,0 10,28.571428571428573
+z1only,or_check,gcc,O2,2,7,0 10,28.571428571428573
+z1only,or_check,gcc,O3,2,7,0 10,28.571428571428573
+z1only,or_check,gcc,Os,2,7,0 10,28.571428571428573
+z1only,or_check,gcchard,O0,2,23,54 56,8.695652173913043
+z1only,or_check,gcchard,O1,2,22,6 26,9.090909090909092
+z1only,or_check,gcchard,O2,5,18,4 10 26 32 44,27.77777777777778
+z1only,or_check,gcchard,O3,5,18,4 10 26 32 44,27.77777777777778
+z1only,or_check,gcchard,Os,4,20,6 10 32 34,20.0
+z1only,password_early_exit,clang,O0,8,31,6 14 20 34 36 38 52 58,25.806451612903224
+z1only,password_early_exit,clang,O1,4,14,4 12 14 24,28.571428571428573
+z1only,password_early_exit,clang,O2,5,9,0 6 8 10 20,55.55555555555556
+z1only,password_early_exit,clang,O3,5,9,0 6 8 10 20,55.55555555555556
+z1only,password_early_exit,clang,Os,4,14,4 12 14 24,28.571428571428573
+z1only,password_early_exit,gcc,O0,8,33,18 20 28 30 44 52 54 58,24.242424242424242
+z1only,password_early_exit,gcc,O1,4,10,2 10 18 24,40.0
+z1only,password_early_exit,gcc,O2,4,10,2 12 16 22,40.0
+z1only,password_early_exit,gcc,O3,5,8,4 8 14 18 40,62.5
+z1only,password_early_exit,gcc,Os,4,10,2 8 20 26,40.0
+z1only,password_early_exit,gcchard,O0,8,41,22 24 26 28 42 44 64 86,19.51219512195122
+z1only,password_early_exit,gcchard,O1,1,17,36,5.882352941176471
+z1only,password_early_exit,gcchard,O2,1,18,46,5.555555555555555
+z1only,password_early_exit,gcchard,O3,4,16,12 66 68 70,25.0
+z1only,password_early_exit,gcchard,Os,2,18,4 46,11.11111111111111
+z1only,pin_4digit_loop,clang,O0,13,32,6 14 20 22 24 26 32 40 46 48 50 54 60,40.625
+z1only,pin_4digit_loop,clang,O1,7,13,0 8 14 16 22 24 28,53.84615384615385
+z1only,pin_4digit_loop,clang,O2,3,5,0 4 8,60.0
+z1only,pin_4digit_loop,clang,O3,3,5,0 4 8,60.0
+z1only,pin_4digit_loop,clang,Os,7,13,0 8 14 16 22 24 28,53.84615384615385
+z1only,pin_4digit_loop,gcc,O0,12,30,16 18 20 22 24 26 34 38 40 50 52 56,40.0
+z1only,pin_4digit_loop,gcc,O1,5,10,2 4 12 18 24,50.0
+z1only,pin_4digit_loop,gcc,O2,7,10,0 4 8 16 18 20 26,70.0
+z1only,pin_4digit_loop,gcc,O3,4,10,0 4 8 22,40.0
+z1only,pin_4digit_loop,gcc,Os,5,10,2 4 10 16 22,50.0
+z1only,pin_4digit_loop,gcchard,O0,9,38,22 24 26 28 30 32 52 54 84,23.68421052631579
+z1only,pin_4digit_loop,gcchard,O1,2,16,2 34,12.5
+z1only,pin_4digit_loop,gcchard,O2,2,17,0 44,11.764705882352942
+z1only,pin_4digit_loop,gcchard,O3,5,14,0 4 8 18 24,35.714285714285715
+z1only,pin_4digit_loop,gcchard,Os,3,18,4 6 48,16.666666666666668
+z1only,pin_check,clang,O0,4,13,10 12 22 24,30.76923076923077
+z1only,pin_check,clang,O1,3,4,0 2 6,75.0
+z1only,pin_check,clang,O2,3,4,0 2 6,75.0
+z1only,pin_check,clang,O3,3,4,0 2 6,75.0
+z1only,pin_check,clang,Os,3,4,0 2 6,75.0
+z1only,pin_check,gcc,O0,4,15,14 16 22 24,26.666666666666668
+z1only,pin_check,gcc,O1,3,5,0 2 4,60.0
+z1only,pin_check,gcc,O2,3,4,0 2 6,75.0
+z1only,pin_check,gcc,O3,3,4,0 2 6,75.0
+z1only,pin_check,gcc,Os,2,4,2 4,50.0
+z1only,pin_check,gcchard,O0,2,20,40 42,10.0
+z1only,pin_check,gcchard,O1,1,12,8,8.333333333333334
+z1only,pin_check,gcchard,O2,2,11,6 12,18.181818181818183
+z1only,pin_check,gcchard,O3,2,11,6 12,18.181818181818183
+z1only,pin_check,gcchard,Os,2,11,6 8,18.181818181818183
+z1only,range_check,clang,O0,6,19,4 12 14 24 34 36,31.57894736842105
+z1only,range_check,clang,O1,6,10,0 2 6 10 16 20,60.0
+z1only,range_check,clang,O2,6,10,0 2 6 10 16 20,60.0
+z1only,range_check,clang,O3,6,10,0 2 6 10 16 20,60.0
+z1only,range_check,clang,Os,6,10,0 2 6 10 16 20,60.0
+z1only,range_check,gcc,O0,8,20,8 12 14 16 18 26 32 34,40.0
+z1only,range_check,gcc,O1,4,9,2 4 6 14,44.44444444444444
+z1only,range_check,gcc,O2,4,9,2 4 6 14,44.44444444444444
+z1only,range_check,gcc,O3,4,9,2 4 6 14,44.44444444444444
+z1only,range_check,gcc,Os,4,9,2 4 6 14,44.44444444444444
+z1only,range_check,gcchard,O0,3,32,8 68 70,9.375
+z1only,range_check,gcchard,O1,2,26,32 48,7.6923076923076925
+z1only,range_check,gcchard,O2,2,24,32 48,8.333333333333334
+z1only,range_check,gcchard,O3,2,24,32 48,8.333333333333334
+z1only,range_check,gcchard,Os,2,26,32 50,7.6923076923076925
+z1only,retry_counter,clang,O0,8,18,2 4 14 16 18 20 22 34,44.44444444444444
+z1only,retry_counter,clang,O1,5,9,2 6 10 12 16,55.55555555555556
+z1only,retry_counter,clang,O2,5,9,2 6 10 12 16,55.55555555555556
+z1only,retry_counter,clang,O3,5,9,2 6 10 12 16,55.55555555555556
+z1only,retry_counter,clang,Os,5,9,2 6 10 12 16,55.55555555555556
+z1only,retry_counter,gcc,O0,10,19,6 8 10 12 16 18 20 22 24 32,52.63157894736842
+z1only,retry_counter,gcc,O1,4,8,0 2 4 12,50.0
+z1only,retry_counter,gcc,O2,4,8,0 2 4 12,50.0
+z1only,retry_counter,gcc,O3,4,8,0 2 4 12,50.0
+z1only,retry_counter,gcc,Os,4,8,0 2 4 12,50.0
+z1only,retry_counter,gcchard,O0,5,27,6 8 24 26 60,18.51851851851852
+z1only,retry_counter,gcchard,O1,2,21,24 40,9.523809523809524
+z1only,retry_counter,gcchard,O2,1,21,40,4.761904761904762
+z1only,retry_counter,gcchard,O3,1,21,40,4.761904761904762
+z1only,retry_counter,gcchard,Os,2,22,26 44,9.090909090909092
+z1only,short_circuit,clang,O0,6,21,10 12 18 28 38 40,28.571428571428573
+z1only,short_circuit,clang,O1,5,9,0 2 4 14 18,55.55555555555556
+z1only,short_circuit,clang,O2,5,9,0 2 4 14 18,55.55555555555556
+z1only,short_circuit,clang,O3,5,9,0 2 4 14 20,55.55555555555556
+z1only,short_circuit,clang,Os,5,9,0 2 4 14 18,55.55555555555556
+z1only,short_circuit,gcc,O0,6,21,14 16 20 28 34 36,28.571428571428573
+z1only,short_circuit,gcc,O1,5,11,0 4 8 14 16,45.45454545454545
+z1only,short_circuit,gcc,O2,4,10,0 4 8 16,40.0
+z1only,short_circuit,gcc,O3,4,10,0 4 8 16,40.0
+z1only,short_circuit,gcc,Os,6,10,0 2 4 10 12 16,60.0
+z1only,short_circuit,gcchard,O0,2,32,76 78,6.25
+z1only,short_circuit,gcchard,O1,1,25,10,4.0
+z1only,short_circuit,gcchard,O2,2,23,10 32,8.695652173913043
+z1only,short_circuit,gcchard,O3,2,23,10 32,8.695652173913043
+z1only,short_circuit,gcchard,Os,4,24,26 36 38 52,16.666666666666668
+z1only,signature_status,clang,O0,7,19,12 14 16 20 26 28 30,36.8421052631579
+z1only,signature_status,clang,O1,3,5,0 4 10,60.0
+z1only,signature_status,clang,O2,3,5,0 4 10,60.0
+z1only,signature_status,clang,O3,3,5,0 4 10,60.0
+z1only,signature_status,clang,Os,3,5,0 4 10,60.0
+z1only,signature_status,gcc,O0,7,20,12 16 18 22 26 28 32,35.0
+z1only,signature_status,gcc,O1,4,7,0 2 4 10,57.142857142857146
+z1only,signature_status,gcc,O2,4,7,0 2 4 10,57.142857142857146
+z1only,signature_status,gcc,O3,4,7,0 2 4 10,57.142857142857146
+z1only,signature_status,gcc,Os,4,7,0 2 4 10,57.142857142857146
+z1only,signature_status,gcchard,O0,4,28,24 26 48 60,14.285714285714286
+z1only,signature_status,gcchard,O1,2,20,26 38,10.0
+z1only,signature_status,gcchard,O2,5,17,4 10 22 28 40,29.41176470588235
+z1only,signature_status,gcchard,O3,5,17,4 10 22 28 40,29.41176470588235
+z1only,signature_status,gcchard,Os,4,19,4 6 28 40,21.05263157894737
+z1only,three_cond_and,clang,O0,8,21,10 12 18 20 26 28 38 40,38.095238095238095
+z1only,three_cond_and,clang,O1,6,8,0 4 8 10 14 20,75.0
+z1only,three_cond_and,clang,O2,6,8,0 4 8 10 14 20,75.0
+z1only,three_cond_and,clang,O3,6,8,0 4 8 10 14 20,75.0
+z1only,three_cond_and,clang,Os,6,8,0 4 8 10 14 20,75.0
+z1only,three_cond_and,gcc,O0,8,21,14 16 20 22 26 28 34 36,38.095238095238095
+z1only,three_cond_and,gcc,O1,9,13,0 4 6 8 12 14 16 18 20,69.23076923076923
+z1only,three_cond_and,gcc,O2,6,10,0 4 6 8 10 16,60.0
+z1only,three_cond_and,gcc,O3,6,10,0 4 6 8 10 16,60.0
+z1only,three_cond_and,gcc,Os,7,10,0 2 4 6 10 12 16,70.0
+z1only,three_cond_and,gcchard,O0,2,34,76 78,5.882352941176471
+z1only,three_cond_and,gcchard,O1,2,29,10 30,6.896551724137931
+z1only,three_cond_and,gcchard,O2,2,25,10 38,8.0
+z1only,three_cond_and,gcchard,O3,2,25,10 38,8.0
+z1only,three_cond_and,gcchard,Os,3,26,10 38 40,11.538461538461538
+z1only,two_factor,clang,O0,7,16,8 10 14 16 18 28 30,43.75
+z1only,two_factor,clang,O1,4,6,0 4 8 14,66.66666666666667
+z1only,two_factor,clang,O2,4,6,0 4 8 14,66.66666666666667
+z1only,two_factor,clang,O3,4,6,0 4 8 14,66.66666666666667
+z1only,two_factor,clang,Os,4,6,0 4 8 14,66.66666666666667
+z1only,two_factor,gcc,O0,7,17,12 14 16 18 20 26 28,41.1764705882353
+z1only,two_factor,gcc,O1,4,7,0 2 4 10,57.142857142857146
+z1only,two_factor,gcc,O2,4,7,0 2 4 10,57.142857142857146
+z1only,two_factor,gcc,O3,4,7,0 2 4 10,57.142857142857146
+z1only,two_factor,gcc,Os,4,7,0 2 4 10,57.142857142857146
+z1only,two_factor,gcchard,O0,2,25,54 56,8.0
+z1only,two_factor,gcchard,O1,1,22,40,4.545454545454546
+z1only,two_factor,gcchard,O2,5,18,4 10 26 32 44,27.77777777777778
+z1only,two_factor,gcchard,O3,5,18,4 10 26 32 44,27.77777777777778
+z1only,two_factor,gcchard,Os,5,20,6 10 30 32 44,25.0
+z1only,two_stage_verify,clang,O0,8,20,8 14 16 18 22 28 30 32,40.0
+z1only,two_stage_verify,clang,O1,5,6,0 4 8 10 14,83.33333333333333
+z1only,two_stage_verify,clang,O2,5,6,0 4 8 10 14,83.33333333333333
+z1only,two_stage_verify,clang,O3,5,6,0 4 8 10 14,83.33333333333333
+z1only,two_stage_verify,clang,Os,5,6,0 4 8 10 14,83.33333333333333
+z1only,two_stage_verify,gcc,O0,7,20,12 16 18 22 26 28 32,35.0
+z1only,two_stage_verify,gcc,O1,4,7,0 2 4 10,57.142857142857146
+z1only,two_stage_verify,gcc,O2,4,7,0 2 4 10,57.142857142857146
+z1only,two_stage_verify,gcc,O3,4,7,0 2 4 10,57.142857142857146
+z1only,two_stage_verify,gcc,Os,4,7,0 2 4 10,57.142857142857146
+z1only,two_stage_verify,gcchard,O0,3,28,24 48 60,10.714285714285714
+z1only,two_stage_verify,gcchard,O1,2,22,26 40,9.090909090909092
+z1only,two_stage_verify,gcchard,O2,3,18,4 32 44,16.666666666666668
+z1only,two_stage_verify,gcchard,O3,3,18,4 32 44,16.666666666666668
+z1only,two_stage_verify,gcchard,Os,4,20,6 10 34 46,20.0
+z1only,verify_error_code,clang,O0,3,11,10 12 14,27.272727272727273
+z1only,verify_error_code,clang,O1,2,3,0 4,66.66666666666667
+z1only,verify_error_code,clang,O2,2,3,0 4,66.66666666666667
+z1only,verify_error_code,clang,O3,2,3,0 4,66.66666666666667
+z1only,verify_error_code,clang,Os,2,3,0 4,66.66666666666667
+z1only,verify_error_code,gcc,O0,4,14,10 14 16 20,28.571428571428573
+z1only,verify_error_code,gcc,O1,2,3,0 4,66.66666666666667
+z1only,verify_error_code,gcc,O2,2,3,0 4,66.66666666666667
+z1only,verify_error_code,gcc,O3,2,3,0 4,66.66666666666667
+z1only,verify_error_code,gcc,Os,2,3,0 4,66.66666666666667
+z1only,verify_error_code,gcchard,O0,3,17,22 24 34,17.647058823529413
+z1only,verify_error_code,gcchard,O1,2,9,2 6,22.22222222222222
+z1only,verify_error_code,gcchard,O2,2,9,2 8,22.22222222222222
+z1only,verify_error_code,gcchard,O3,2,9,2 8,22.22222222222222
+z1only,verify_error_code,gcchard,Os,2,9,2 8,22.22222222222222
